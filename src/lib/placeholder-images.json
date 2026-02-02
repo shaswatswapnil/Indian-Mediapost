@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "world-summit",
+      "description": "Leaders at a world summit.",
+      "imageUrl": "https://images.unsplash.com/photo-1670998837853-22e9d1a286ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3b3JsZCUyMHN1bW1pdHxlbnwwfHx8fDE3NzAwMTAwMjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "world summit"
+    },
+    {
+      "id": "global-protest",
+      "description": "A large crowd at a peaceful protest.",
+      "imageUrl": "https://images.unsplash.com/photo-1660305637761-2fac69ca49fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwZWFjZWZ1bCUyMHByb3Rlc3R8ZW58MHx8fHwxNzcwMDEwMDIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "peaceful protest"
+    },
+    {
+      "id": "stock-market",
+      "description": "A screen showing stock market data.",
+      "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdG9jayUyMG1hcmtldHxlbnwwfHx8fDE3Njk5NTExMzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stock market"
+    },
+    {
+      "id": "corporate-merger",
+      "description": "Business people shaking hands.",
+      "imageUrl": "https://images.unsplash.com/photo-1612550761236-e813928f7271?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxidXNpbmVzcyUyMGhhbmRzaGFrZXxlbnwwfHx8fDE3Njk5MDQ5NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "business handshake"
+    },
+    {
+      "id": "ai-chip",
+      "description": "A close-up of a new AI processor.",
+      "imageUrl": "https://images.unsplash.com/photo-1750365919878-2735d30fa3d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJvY2Vzc29yJTIwY2hpcHxlbnwwfHx8fDE3Njk5MjQ0ODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "processor chip"
+    },
+    {
+      "id": "vr-headset",
+      "description": "A person using a futuristic VR headset.",
+      "imageUrl": "https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2ciUyMGhlYWRzZXR8ZW58MHx8fHwxNzY5OTc4OTA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vr headset"
+    },
+    {
+      "id": "basketball-finals",
+      "description": "A basketball player scoring a slam dunk.",
+      "imageUrl": "https://images.unsplash.com/photo-1525914813433-886dc018469d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxiYXNrZXRiYWxsJTIwZHVua3xlbnwwfHx8fDE3Njk5NTk3MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "basketball dunk"
+    },
+    {
+      "id": "soccer-champion",
+      "description": "A soccer team celebrating with a trophy.",
+      "imageUrl": "https://images.unsplash.com/photo-1607417307259-afd87bdf92a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzb2NjZXIlMjBjZWxlYnJhdGlvbnxlbnwwfHx8fDE3Njk5NjcxNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soccer celebration"
+    },
+    {
+      "id": "election-day",
+      "description": "A person casting a vote in a ballot box.",
+      "imageUrl": "https://images.unsplash.com/photo-1604525925032-c28f963e8cbd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx2b3RpbmclMjBiYWxsb3R8ZW58MHx8fHwxNzcwMDEwMDIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "voting ballot"
+    },
+    {
+      "id": "parliament-debate",
+      "description": "Interior of a parliament during a heated debate.",
+      "imageUrl": "https://images.unsplash.com/photo-1742252306330-453455bd7526?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYXJsaWFtZW50JTIwZGViYXRlfGVufDB8fHx8MTc3MDAxMDAyMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "parliament debate"
+    }
+  ]
 }
