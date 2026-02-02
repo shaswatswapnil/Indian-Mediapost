@@ -1,6 +1,5 @@
 import { Search, Menu } from 'lucide-react';
 import Link from 'next/link';
-import { Button } from '@/components/ui/button';
 
 export function Header() {
   const today = new Date();
@@ -43,9 +42,6 @@ export function Header() {
             <Link href="#" className='hover:underline'>Canada</Link>
             <Link href="#" className='hover:underline'>Español</Link>
             <Link href="#" className='hover:underline'>中文</Link>
-          </div>
-          <div className="flex items-center gap-2">
-            <Button variant="outline" size="sm" className="rounded-none h-auto py-1 px-3 border-2 border-primary text-primary font-bold">LOG IN</Button>
           </div>
         </div>
         <div className="flex flex-col md:flex-row items-center justify-between py-4">
