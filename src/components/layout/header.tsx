@@ -45,7 +45,6 @@ export function Header() {
             <Link href="#" className='hover:underline'>中文</Link>
           </div>
           <div className="flex items-center gap-2">
-            <Button variant="outline" size="sm" className="rounded-none h-auto py-1 px-3 border-2 border-primary text-primary font-bold">SUBSCRIBE</Button>
             <Button variant="outline" size="sm" className="rounded-none h-auto py-1 px-3 border-2 border-primary text-primary font-bold">LOG IN</Button>
           </div>
         </div>
