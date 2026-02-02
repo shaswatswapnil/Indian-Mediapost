@@ -48,7 +48,7 @@ export function Header() {
                 <h1 className="font-headline text-5xl md:text-6xl font-black tracking-tighter">The Indian Mediapost</h1>
             </div>
             <div className="text-sm hidden md:block text-right">
-                <span>72°F</span><br/><span>New York, N.Y.</span>
+                <span>32°C</span><br/><span>New Delhi, India</span>
             </div>
         </div>
       </div>
