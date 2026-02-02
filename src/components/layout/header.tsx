@@ -11,6 +11,24 @@ export function Header() {
     day: 'numeric',
   });
 
+  const categories = [
+    'TOP NEWS',
+    'INTERNATIONAL',
+    'NATIONAL',
+    'STATE',
+    'SPORTS',
+    'BUSINESS',
+    'TECH',
+    'FILM',
+    'LIFESTYLE',
+    'HEALTH',
+    'BUREAUCRACY',
+    'IMP ORIGINAL',
+    'VIEWS AND ANALYSIS',
+    'ORIGINAL VIDEOS',
+    'VIRAL VIDEOS',
+  ];
+
   return (
     <header className="border-b">
       <div className="container mx-auto px-4 md:px-6">
@@ -45,7 +63,7 @@ export function Header() {
         <div className="container mx-auto px-4 md:px-6">
             <nav className="flex justify-center items-center h-12">
               <ul className="flex gap-x-6 text-sm font-semibold overflow-x-auto">
-                {['World', 'U.S.', 'Politics', 'N.Y.', 'Business', 'Opinion', 'Tech', 'Science', 'Health', 'Sports', 'Arts', 'Books', 'Style', 'Food', 'Travel'].map(item => (
+                {categories.map(item => (
                   <li key={item} className='flex-shrink-0'><Link href="#" className="hover:underline">{item}</Link></li>
                 ))}
               </ul>
