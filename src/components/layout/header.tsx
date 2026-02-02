@@ -34,7 +34,7 @@ export function Header() {
         <div className="flex flex-col md:flex-row items-center justify-between py-4">
             <div className="text-sm hidden md:block">{date}<br/>Today’s Paper</div>
             <div className="text-center order-first md:order-none">
-                <h1 className="font-headline text-5xl md:text-6xl font-black tracking-tighter">The Veritas Times</h1>
+                <h1 className="font-headline text-5xl md:text-6xl font-black tracking-tighter">The Indian Mediapost</h1>
             </div>
             <div className="text-sm hidden md:block text-right">
                 <span>72°F</span><br/><span>New York, N.Y.</span>

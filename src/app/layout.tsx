@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'The Veritas Times',
+  title: 'The Indian Mediapost',
   description: 'Your daily dose of news.',
 };
 

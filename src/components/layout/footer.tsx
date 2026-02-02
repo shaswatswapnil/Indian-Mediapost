@@ -16,7 +16,7 @@ export function Footer() {
       <div className="container mx-auto px-4 py-8 md:px-6">
         <div className="text-center mb-6 border-b pb-6">
           <Link href="/" className="font-headline text-3xl font-black tracking-tighter">
-            The Veritas Times
+            The Indian Mediapost
           </Link>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 text-sm mb-8">
@@ -34,7 +34,7 @@ export function Footer() {
         <Separator />
         <div className="pt-4 text-center text-xs text-muted-foreground">
           <div className="flex flex-wrap justify-center gap-x-4 gap-y-2">
-            <span>&copy; {new Date().getFullYear()} The Veritas Company</span>
+            <span>&copy; {new Date().getFullYear()} The Indian Mediapost Company</span>
             <Link href="#" className="hover:underline">NYTCo</Link>
             <Link href="#" className="hover:underline">Contact Us</Link>
             <Link href="#" className="hover:underline">Accessibility</Link>
