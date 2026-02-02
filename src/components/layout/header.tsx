@@ -37,11 +37,9 @@ export function Header() {
             <button><Search className="h-5 w-5" /></button>
           </div>
           <div className="hidden md:flex items-center gap-4">
-            <Link href="#" className='hover:underline'>U.S.</Link>
+            <Link href="#" className='hover:underline'>English</Link>
+            <Link href="#" className='hover:underline'>Hindi</Link>
             <Link href="#" className='hover:underline'>International</Link>
-            <Link href="#" className='hover:underline'>Canada</Link>
-            <Link href="#" className='hover:underline'>Español</Link>
-            <Link href="#" className='hover:underline'>中文</Link>
           </div>
         </div>
         <div className="flex flex-col md:flex-row items-center justify-between py-4">
