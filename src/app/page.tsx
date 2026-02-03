@@ -21,7 +21,7 @@ export default function Home() {
             <section className="grid grid-cols-1 gap-8 md:grid-cols-2">
               <div className="md:col-span-2 border-b pb-8">
                 <h2 className="font-headline text-4xl font-bold hover:underline">
-                  <Link href="#">{mainArticle.title}</Link>
+                  <Link href={`/article/${mainArticle.id}`}>{mainArticle.title}</Link>
                 </h2>
                 <p className="mt-2 text-lg text-muted-foreground">{mainArticle.content.substring(0, 150)}...</p>
                 <div className="mt-4 relative h-[32rem] w-full">

@@ -25,7 +25,7 @@ export function Footer() {
                     <h3 className="font-bold mb-2">{section.name}</h3>
                     <ul className="space-y-2 text-muted-foreground">
                         {section.items.map(item => (
-                            <li key={item}><Link href="#" className="hover:underline">{item}</Link></li>
+                            <li key={item}><Link href="/" className="hover:underline">{item}</Link></li>
                         ))}
                     </ul>
                 </div>
@@ -35,19 +35,19 @@ export function Footer() {
         <div className="pt-4 text-center text-xs text-muted-foreground">
           <div className="flex flex-wrap justify-center gap-x-4 gap-y-2">
             <span>&copy; {new Date().getFullYear()} The Indian Mediapost Company</span>
-            <Link href="#" className="hover:underline">NYTCo</Link>
-            <Link href="#" className="hover:underline">Contact Us</Link>
-            <Link href="#" className="hover:underline">Accessibility</Link>
-            <Link href="#" className="hover:underline">Work with us</Link>
-            <Link href="#" className="hover:underline">Advertise</Link>
-            <Link href="#" className="hover:underline">T Brand Studio</Link>
-            <Link href="#" className="hover:underline">Your Ad Choices</Link>
-            <Link href="#" className="hover:underline">Privacy Policy</Link>
-            <Link href="#" className="hover:underline">Terms of Service</Link>
-            <Link href="#" className="hover:underline">Terms of Sale</Link>
-            <Link href="#" className="hover:underline">Site Map</Link>
-            <Link href="#" className="hover:underline">Help</Link>
-            <Link href="#" className="hover:underline">Subscriptions</Link>
+            <Link href="/" className="hover:underline">NYTCo</Link>
+            <Link href="/" className="hover:underline">Contact Us</Link>
+            <Link href="/" className="hover:underline">Accessibility</Link>
+            <Link href="/" className="hover:underline">Work with us</Link>
+            <Link href="/" className="hover:underline">Advertise</Link>
+            <Link href="/" className="hover:underline">T Brand Studio</Link>
+            <Link href="/" className="hover:underline">Your Ad Choices</Link>
+            <Link href="/" className="hover:underline">Privacy Policy</Link>
+            <Link href="/" className="hover:underline">Terms of Service</Link>
+            <Link href="/" className="hover:underline">Terms of Sale</Link>
+            <Link href="/" className="hover:underline">Site Map</Link>
+            <Link href="/" className="hover:underline">Help</Link>
+            <Link href="/" className="hover:underline">Subscriptions</Link>
           </div>
         </div>
       </div>

@@ -19,7 +19,7 @@ export function ArticleCard({ article, variant = 'default', showImage = true }: 
         <div className="col-span-2">
           <p className="text-sm font-semibold">{article.author}</p>
           <h3 className="font-headline text-lg font-bold hover:underline">
-            <Link href="#">{article.title}</Link>
+            <Link href={`/article/${article.id}`}>{article.title}</Link>
           </h3>
         </div>
         {showImage && (
@@ -35,7 +35,7 @@ export function ArticleCard({ article, variant = 'default', showImage = true }: 
      return (
         <div className="border-b pb-3">
            <h3 className="font-headline text-md font-bold hover:underline leading-tight">
-              <Link href="#">{article.title}</Link>
+              <Link href={`/article/${article.id}`}>{article.title}</Link>
             </h3>
             <p className="mt-1 text-sm text-muted-foreground line-clamp-2">{article.content}</p>
         </div>
@@ -50,7 +50,7 @@ export function ArticleCard({ article, variant = 'default', showImage = true }: 
         </div>
       )}
       <h3 className="font-headline text-xl font-bold hover:underline leading-tight">
-        <Link href="#">{article.title}</Link>
+        <Link href={`/article/${article.id}`}>{article.title}</Link>
       </h3>
       <p className="mt-2 text-sm text-muted-foreground line-clamp-3">{article.content}</p>
       <p className="mt-2 text-xs text-muted-foreground">{new Date(article.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric' })}</p>
