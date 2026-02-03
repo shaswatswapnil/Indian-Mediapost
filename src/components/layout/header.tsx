@@ -1,6 +1,24 @@
 import { Search, Menu } from 'lucide-react';
 import Link from 'next/link';
 
+export const categories = [
+  { name: 'TOP NEWS', href: '/' },
+  { name: 'INTERNATIONAL', href: '/category/world' },
+  { name: 'NATIONAL', href: '/category/national' },
+  { name: 'STATE', href: '/category/state' },
+  { name: 'SPORTS', href: '/category/sports' },
+  { name: 'BUSINESS', href: '/category/business' },
+  { name: 'TECH', href: '/category/technology' },
+  { name: 'FILM', href: '/category/film' },
+  { name: 'LIFESTYLE', href: '/category/lifestyle' },
+  { name: 'HEALTH', href: '/category/health' },
+  { name: 'BUREAUCRACY', href: '/category/bureaucracy' },
+  { name: 'IMP ORIGINAL', href: '/category/original' },
+  { name: 'VIEWS AND ANALYSIS', href: '/category/opinion' },
+  { name: 'ORIGINAL VIDEOS', href: '/' },
+  { name: 'VIRAL VIDEOS', href: '/' },
+];
+
 export function Header() {
   const today = new Date();
   const date = today.toLocaleDateString('en-US', {
@@ -9,24 +27,6 @@ export function Header() {
     month: 'long',
     day: 'numeric',
   });
-
-  const categories = [
-    { name: 'TOP NEWS', href: '/' },
-    { name: 'INTERNATIONAL', href: '/category/world' },
-    { name: 'NATIONAL', href: '/category/national' },
-    { name: 'STATE', href: '/category/state' },
-    { name: 'SPORTS', href: '/category/sports' },
-    { name: 'BUSINESS', href: '/category/business' },
-    { name: 'TECH', href: '/category/technology' },
-    { name: 'FILM', href: '/category/film' },
-    { name: 'LIFESTYLE', href: '/category/lifestyle' },
-    { name: 'HEALTH', href: '/category/health' },
-    { name: 'BUREAUCRACY', href: '/category/bureaucracy' },
-    { name: 'IMP ORIGINAL', href: '/category/original' },
-    { name: 'VIEWS AND ANALYSIS', href: '/category/opinion' },
-    { name: 'ORIGINAL VIDEOS', href: '/' },
-    { name: 'VIRAL VIDEOS', href: '/' },
-  ];
 
   return (
     <header className="border-b">
