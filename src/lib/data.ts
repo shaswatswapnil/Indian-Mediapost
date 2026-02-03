@@ -188,5 +188,113 @@ export const articles: Article[] = [
     imageId: 'wildlife-sanctuary',
     author: 'Bittu Sahgal',
     date: '2024-07-13'
+  },
+  {
+    id: '21',
+    title: 'Coalition Talks Begin After Hung Verdict in State Elections',
+    category: 'Politics',
+    content: 'Following a fractured mandate in the recent state assembly elections, major political parties have begun negotiations to form a coalition government. No single party secured a majority, leading to a period of political uncertainty. The next few days will be crucial in determining the state\'s leadership for the next five years.',
+    imageId: 'political-rally-2',
+    author: 'Sagarika Ghose',
+    date: '2024-07-28'
+  },
+  {
+    id: '22',
+    title: 'Mumbai-Ahmedabad Bullet Train Project Faces New Delays',
+    category: 'National',
+    content: 'The ambitious Mumbai-Ahmedabad bullet train project is facing further delays due to land acquisition issues and rising costs. The project, a cornerstone of the government\'s infrastructure push, is now not expected to be completed until at least 2028. Officials are working to resolve the bottlenecks and get the project back on track.',
+    imageId: 'delhi-metro',
+    author: 'Sanjeev Sharma',
+    date: '2024-07-27'
+  },
+  {
+    id: '23',
+    title: 'Tensions Rise in South China Sea After Naval Standoff',
+    category: 'World',
+    content: 'A tense naval standoff between Chinese and Philippine vessels in a disputed area of the South China Sea has raised fears of a wider conflict. The incident occurred near the Second Thomas Shoal, a submerged reef claimed by both nations. International diplomats are calling for de-escalation and a peaceful resolution through dialogue.',
+    imageId: 'european-politics',
+    author: 'David Chen',
+    date: '2024-07-26'
+  },
+  {
+    id: '24',
+    title: 'Indian Startups Raise Record Funding in Q3',
+    category: 'Business',
+    content: 'The Indian startup ecosystem continues to thrive, with companies raising a record $15 billion in the third quarter of 2024. The funding was led by investments in fintech, e-commerce, and SaaS sectors. The boom is creating thousands of new jobs and cementing India\'s position as a global startup hub.',
+    imageId: 'startup-funding',
+    author: 'Pankaj Mishra',
+    date: '2024-07-25'
+  },
+  {
+    id: '25',
+    title: 'Government Proposes New Data Privacy Framework',
+    category: 'Technology',
+    content: 'The Ministry of Electronics and Information Technology has released a draft of the new Digital Personal Data Protection Bill. The proposed framework aims to give citizens more control over their personal data and imposes stricter compliance requirements on tech companies. The bill is now open for public consultation.',
+    imageId: 'data-privacy',
+    author: 'Apar Gupta',
+    date: '2024-07-24'
+  },
+  {
+    id: '26',
+    title: 'Indian Women\'s Cricket Team Wins Asia Cup',
+    category: 'Sports',
+    content: 'The Indian women\'s cricket team has clinched the Asia Cup title for a record eighth time, defeating Sri Lanka in a one-sided final. Captain Harmanpreet Kaur was named player of the series for her outstanding all-round performance. The victory is a major boost for women\'s cricket in the country.',
+    imageId: 'women-cricket',
+    author: 'Anjum Chopra',
+    date: '2024-07-23'
+  },
+  {
+    id: '27',
+    title: 'The Two-Party System is Failing Us',
+    category: 'Opinion',
+    content: 'The increasing polarization and political gridlock in many democracies suggest that the traditional two-party system is no longer fit for purpose. It often forces voters into a binary choice, stifles diverse viewpoints, and leads to legislative paralysis. It is time to explore alternative models, such as proportional representation, to create a more inclusive and effective political system.',
+    imageId: 'political-cartoon',
+    author: 'Gurcharan Das',
+    date: '2024-07-22'
+  },
+  {
+    id: '28',
+    title: 'The Great Indian Wedding is Getting Smaller, and That\'s a Good Thing',
+    category: 'Lifestyle',
+    content: 'A growing trend among millennials and Gen Z in India is the shift towards smaller, more intimate weddings. Couples are opting for meaningful celebrations over extravagant, multi-day events. This change is not only more sustainable and less stressful but also allows for a more personal experience for the couple and their loved ones.',
+    imageId: 'indian-wedding',
+    author: 'Bandana Tewari',
+    date: '2024-07-21'
+  },
+  {
+    id: '29',
+    title: 'Yoga and Ayurveda Gain Global Recognition for Holistic Wellness',
+    category: 'Health',
+    content: 'Ancient Indian practices of yoga and Ayurveda are gaining widespread acceptance globally as effective systems for holistic health and wellness. From corporate wellness programs to integrative medicine, these practices are being embraced for their ability to reduce stress, improve physical health, and promote mental clarity. This renewed interest is also boosting wellness tourism in India.',
+    imageId: 'yoga-retreat',
+    author: 'Dr. Ishan Sharma',
+    date: '2024-07-20'
+  },
+  {
+    id: '30',
+    title: 'The Rise of Independent Cinema in India',
+    category: 'Film',
+    content: 'Beyond the glitz and glamour of Bollywood, a vibrant independent film scene is flourishing in India. Armed with small budgets and powerful stories, a new generation of filmmakers is challenging conventions and winning critical acclaim at international film festivals. These films offer a more nuanced and realistic portrayal of Indian society.',
+    imageId: 'indie-cinema',
+    author: 'Anupama Chopra',
+    date: '2024-07-19'
+  },
+  {
+    id: '31',
+    title: 'Clean Ganga Project Shows Promising Results in Varanasi',
+    category: 'National',
+    content: 'The "Namami Gange" programme, a flagship initiative to clean the Ganges river, is showing tangible results in the holy city of Varanasi. Water quality has significantly improved, and the ghats are visibly cleaner. While challenges remain, the progress in Varanasi is a beacon of hope for the rejuvenation of India\'s most sacred river.',
+    imageId: 'ganges-river',
+    author: 'Vikram Singh',
+    date: '2024-07-18'
+  },
+  {
+    id: '32',
+    title: 'Social Media: A Double-Edged Sword for Modern Society',
+    category: 'Opinion',
+    content: 'Social media has connected the world in unprecedented ways, fostering social movements and giving a voice to the marginalized. However, it has also become a breeding ground for misinformation, polarization, and mental health issues. As a society, we must grapple with how to harness its power for good while mitigating its significant harms. The path forward requires a combination of platform accountability, digital literacy, and individual responsibility.',
+    imageId: 'social-media-impact',
+    author: 'Shashi Tharoor',
+    date: '2024-07-17'
   }
 ];

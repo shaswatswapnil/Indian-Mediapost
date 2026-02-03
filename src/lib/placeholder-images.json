@@ -131,6 +131,78 @@
       "description": "A person in a hoodie representing a hacker.",
       "imageUrl": "https://images.unsplash.com/photo-1548092372-0d1d4007e74d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjeWJlciUyMHNlY3VyaXR5fGVufDB8fHx8MTc3MjAzNjU2NXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "cyber security"
+    },
+    {
+      "id": "political-rally-2",
+      "description": "Politician speaking at a rally.",
+      "imageUrl": "https://images.unsplash.com/photo-1541872335991-331289b4b0a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwb2xpdGljYWwlMjByYWxseXxlbnwwfHx8fDE3NzIxOTU1NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "political rally"
+    },
+    {
+      "id": "delhi-metro",
+      "description": "A metro train at a station in Delhi.",
+      "imageUrl": "https://images.unsplash.com/photo-1621280126294-f2a44f23b726?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkZWxoaSUyMG1ldHJvfGVufDB8fHx8fDE3NzIxOTU1ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "delhi metro"
+    },
+    {
+      "id": "european-politics",
+      "description": "The European Parliament building.",
+      "imageUrl": "https://images.unsplash.com/photo-1590497003423-855a9e3489ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlbGVjdGlvbnxlbnwwfHx8fDE3NzIxOTU2MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "election government"
+    },
+    {
+      "id": "startup-funding",
+      "description": "People in a modern office collaborating.",
+      "imageUrl": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdGFydHVwJTIwb2ZmaWNlfGVufDB8fHx8fDE3NzIxOTU2NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "startup office"
+    },
+    {
+      "id": "data-privacy",
+      "description": "A padlock on a keyboard symbolizing data privacy.",
+      "imageUrl": "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwcml2YWN5fGVufDB8fHx8fDE3NzIxOTU2Njd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "privacy security"
+    },
+    {
+      "id": "women-cricket",
+      "description": "A female cricketer batting during a match.",
+      "imageUrl": "https://images.unsplash.com/photo-1629280164220-c69584314a53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b21lbiUyMGNyaWNrZXR8ZW58MHx8fHwxNzcyMTk1NjkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "women cricket"
+    },
+    {
+      "id": "political-cartoon",
+      "description": "A hand drawing a political cartoon.",
+      "imageUrl": "https://images.unsplash.com/photo-1589792945199-69319b7f5733?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwb2xpdGljYWwlMjBjYXJ0b29ufGVufDB8fHx8fDE3NzIxOTU3MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "political cartoon"
+    },
+    {
+      "id": "indian-wedding",
+      "description": "An Indian bride and groom during a wedding ceremony.",
+      "imageUrl": "https://images.unsplash.com/photo-1616164282229-87a7d79b441a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjB3ZWRkaW5nfGVufDB8fHx8fDE3NzIxOTU3NDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "indian wedding"
+    },
+    {
+      "id": "yoga-retreat",
+      "description": "People doing yoga outdoors in a serene location.",
+      "imageUrl": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx5b2dhfGVufDB8fHx8fDE3NzIxOTU3Njh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "yoga health"
+    },
+    {
+      "id": "indie-cinema",
+      "description": "An old-style cinema marquee.",
+      "imageUrl": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaW5lbWF8ZW58MHx8fHwxNzcyMTk1Nzk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cinema film"
+    },
+    {
+      "id": "ganges-river",
+      "description": "Boats on the Ganges river in Varanasi at sunrise.",
+      "imageUrl": "https://images.unsplash.com/photo-1567425486515-a745c9115b74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2YXJhbmFzaXxlbnwwfHx8fDE3NzIxOTU4MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "varanasi ganges"
+    },
+    {
+      "id": "social-media-impact",
+      "description": "A person scrolling through a social media feed on a phone.",
+      "imageUrl": "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb2NpYWwlMjBtZWRpYXxlbnwwfHx8fDE3NzIxOTU4NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "social media"
     }
   ]
 }
