@@ -26,7 +26,7 @@ export const articles: Article[] = [
     title: 'Tech Giants Announce Landmark Merger',
     category: 'Business',
     content:
-      'In a move that is set to reshape the tech industry, Innovate Corp and Future Systems have announced a $200 billion merger. The deal, one of the largest in history, is expected to create a powerhouse in artificial intelligence and cloud computing. However, the announcement has already drawn scrutiny from regulators in both the US and Europe, who are concerned about the potential for a monopoly and the impact on consumer choice and data privacy.',
+      'In a move that is set to reshape the tech industry, Innovate Corp and Future Systems have announced a $200 billion merger. The deal, one of the largest in history, is expected to create a powerhouse in artificial intelligence and cloud computing. However, the announcement has already been drawn scrutiny from regulators in both the US and Europe, who are concerned about the potential for a monopoly and the impact on consumer choice and data privacy.',
     imageId: 'corporate-merger',
     author: 'John Miller',
     date: '2024-07-28',
@@ -65,7 +65,7 @@ export const articles: Article[] = [
     title: 'Why We Need to Rethink Urban Development',
     category: 'Opinion',
     content: 'Our cities are growing at an unsustainable rate. Congestion, pollution, and a lack of affordable housing are problems that cannot be ignored. A radical shift in urban planning is needed, one that prioritizes green spaces, public transportation, and community-centric design over endless expansion.',
-    imageId: 'new-delhi-smog',
+    imageId: 'urban-development',
     author: 'Rohan Gupta',
     date: '2024-07-23'
   },
@@ -454,7 +454,7 @@ export const articles: Article[] = [
     id: '50',
     title: 'Breakthrough in Dengue Vaccine Development at Pune Lab',
     category: 'Health',
-    content: 'Scientists at the National Institute of Virology in Pune have announced a major breakthrough in the development of a vaccine for dengue fever. The vaccine has shown high efficacy in late-stage clinical trials and could be a game-changer in the fight against the mosquito-borne disease, which affects millions in India every year. The lab is now seeking regulatory approval for public use.',
+    content: 'Scientists at the National Institute of Virology in Pune have announced a major breakthrough in the development of a vaccine for a dengue vaccine. The vaccine has shown high efficacy in late-stage clinical trials and could be a game-changer in the fight against the mosquito-borne disease, which affects millions in India every year. The lab is now seeking regulatory approval for public use.',
     imageId: 'science-lab',
     author: 'Dr. Anish Patel',
     date: '2024-07-29'
@@ -536,7 +536,7 @@ export const articles: Article[] = [
     title: 'Quantum Computing Achieves New Milestone, Breaks Encryption in Seconds',
     category: 'Technology',
     content: 'A team of physicists has demonstrated a quantum computer capable of breaking current industry-standard encryption algorithms in a matter of seconds. The achievement has sent shockwaves through the cybersecurity industry, highlighting the urgent need for "quantum-resistant" security protocols to protect sensitive data in the future.',
-    imageId: 'quantum-computer',
+    imageId: 'cyber-security-threat',
     author: 'Dr. Evelyn Reed',
     date: '2024-07-31'
   },
