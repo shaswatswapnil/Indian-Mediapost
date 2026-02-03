@@ -146,7 +146,7 @@ export const articles: Article[] = [
   },
   {
     id: '16',
-    title: '"Mirage" Becomes Biggest Bollywood Blockbuster of the Year',
+    title: 'Mirage Becomes Biggest Bollywood Blockbuster of the Year',
     category: 'Film',
     content: 'The action-thriller "Mirage" has shattered box office records, becoming the highest-grossing Bollywood film of the year. Starring superstar Aryan Khanna, the film has been praised for its spectacular visual effects and gripping storyline. It has already crossed the ₹500 crore mark worldwide.',
     imageId: 'bollywood-blockbuster',
@@ -536,7 +536,7 @@ export const articles: Article[] = [
     title: 'Quantum Computing Achieves New Milestone, Breaks Encryption in Seconds',
     category: 'Technology',
     content: 'A team of physicists has demonstrated a quantum computer capable of breaking current industry-standard encryption algorithms in a matter of seconds. The achievement has sent shockwaves through the cybersecurity industry, highlighting the urgent need for "quantum-resistant" security protocols to protect sensitive data in the future.',
-    imageId: 'cyber-security-threat',
+    imageId: 'quantum-computer',
     author: 'Dr. Evelyn Reed',
     date: '2024-07-31'
   },
@@ -593,5 +593,140 @@ export const articles: Article[] = [
     imageId: 'solar-panels-india',
     author: 'Mahesh Langa',
     date: '2024-07-25'
+  },
+  {
+    id: '66',
+    title: 'UN General Assembly Calls for Urgent Action on Global Food Crisis',
+    category: 'World',
+    content: 'The UN General Assembly has passed a resolution calling for immediate and coordinated action to address the growing global food crisis. The resolution urges member states to increase funding for humanitarian aid, keep food and agriculture markets open, and invest in sustainable food systems to prevent future shortages.',
+    imageId: 'food-crisis-2',
+    author: 'Fatima Al-Jamil',
+    date: '2024-07-31'
+  },
+  {
+    id: '67',
+    title: 'New Education Policy Focuses on Digital Literacy and Skill Development',
+    category: 'National',
+    content: 'The Ministry of Education has launched a new policy aimed at integrating digital literacy and modern skill development into the national curriculum from the primary school level. The policy emphasizes critical thinking, coding, and vocational training to better prepare students for the future job market.',
+    imageId: 'digital-literacy-2',
+    author: 'Amita Sharma',
+    date: '2024-07-31'
+  },
+  {
+    id: '68',
+    title: 'Gig Economy Under Scrutiny: New Regulations Proposed for Contract Workers',
+    category: 'Business',
+    content: 'Labor ministries are considering new regulations to provide better social security and working conditions for gig economy workers. The proposed rules would classify delivery drivers and other contract workers as employees, entitling them to minimum wage, insurance, and other benefits, a move strongly opposed by platform-based companies.',
+    imageId: 'gig-economy-2',
+    author: 'Rahul Verma',
+    date: '2024-07-30'
+  },
+  {
+    id: '69',
+    title: 'Quantum Computing Achieves New Milestone, Breaks Encryption in Seconds',
+    category: 'Technology',
+    content: 'A team of physicists has demonstrated a quantum computer capable of breaking current industry-standard encryption algorithms in a matter of seconds. The achievement has sent shockwaves through the cybersecurity industry, highlighting the urgent need for "quantum-resistant" security protocols to protect sensitive data in the future.',
+    imageId: 'quantum-computer-2',
+    author: 'Dr. Evelyn Reed',
+    date: '2024-07-31'
+  },
+  {
+    id: '70',
+    title: 'Javelin Thrower Neeraj Chopra Wins Gold at Diamond League Final',
+    category: 'Sports',
+    content: 'Indian javelin star Neeraj Chopra has won the prestigious Diamond League final in Zurich with a massive throw of 89.63 meters. This historic win makes him the first Indian to win the Diamond League trophy, cementing his place as one of the world\'s top athletes in the sport.',
+    imageId: 'javelin-throw-2',
+    author: 'Amit Shah',
+    date: '2024-07-30'
+  },
+  {
+    id: '71',
+    title: 'The Ethical Dilemmas of Artificial Intelligence in Healthcare',
+    category: 'Opinion',
+    content: 'While AI promises to revolutionize medical diagnosis and treatment, it also presents profound ethical challenges. Who is responsible when an AI makes a diagnostic error? How do we ensure patient data privacy? And how can we prevent algorithmic bias from exacerbating existing health disparities? These are critical questions we must address as we integrate AI into medicine.',
+    imageId: 'ai-healthcare-2',
+    author: 'Dr. Arjun Kapoor',
+    date: '2024-07-29'
+  },
+  {
+    id: '72',
+    title: 'Pan-Indian Cinema: The New Wave Dominating the Box Office',
+    category: 'Film',
+    content: 'Films from South India, such as "RRR" and "KGF," are no longer regional successes. They are now pan-Indian blockbusters, breaking box office records across the country and gaining international acclaim. This new wave of cinema is challenging Bollywood\'s dominance with its grand scale, spectacular action, and compelling storytelling that resonates with audiences nationwide.',
+    imageId: 'cinema-projector-2',
+    author: 'Priyanka Sundar',
+    date: '2024-07-28'
+  },
+  {
+    id: '73',
+    title: 'The Return of Vinyl: Retro Music Formats Find New Audience',
+    category: 'Lifestyle',
+    content: 'In a digital age dominated by streaming, vinyl records are making a surprising comeback. Music enthusiasts, both old and new, are drawn to the warm sound, tangible feel, and artistic album covers of LPs. Record stores are re-emerging in cities, and artists are increasingly releasing their music on vinyl, signaling a revival of the classic format.',
+    imageId: 'vinyl-record-2',
+    author: 'Riya Joseph',
+    date: '2024-07-27'
+  },
+  {
+    id: '74',
+    title: 'Experts Warn of "Burnout Epidemic" Among Young Professionals',
+    category: 'Health',
+    content: 'A recent study by the World Health Organization warns of a "burnout epidemic" among professionals under 35. Long working hours, constant connectivity, and high-pressure work environments are contributing to unprecedented levels of chronic stress and exhaustion. Experts are calling for a cultural shift in workplaces to prioritize employee well-being and mental health.',
+    imageId: 'office-burnout-2',
+    author: 'Sanjana Singh',
+    date: '2024-07-26'
+  },
+  {
+    id: '75',
+    title: 'Gujarat\'s Solar Power Push: A Model for Renewable Energy',
+    category: 'State',
+    content: 'The state of Gujarat has become a leader in solar energy production in India. With vast solar parks like the one in Charanka, the state is not only meeting its own energy needs but also contributing surplus power to the national grid. Gujarat\'s success story serves as a model for other states aiming to transition to renewable energy sources.',
+    imageId: 'solar-panels-india-2',
+    author: 'Mahesh Langa',
+    date: '2024-07-25'
+  },
+  {
+    id: '76',
+    title: 'Major Diplomatic Summit Addresses Rising Cyber Threats',
+    category: 'World',
+    content: 'World leaders are gathering for an emergency summit to formulate a joint strategy against the increasing threat of state-sponsored cyberattacks. The meeting aims to establish international norms of behavior in cyberspace and create a framework for collective response to digital aggression. This comes after a series of high-profile attacks on critical infrastructure.',
+    imageId: 'cyber-diplomacy',
+    author: 'Juliana Cross',
+    date: '2024-08-01'
+  },
+  {
+    id: '77',
+    title: 'Supreme Court Delivers Landmark Ruling on Privacy Rights',
+    category: 'National',
+    content: 'India\'s Supreme Court has delivered a landmark judgment, strengthening the fundamental right to privacy. The ruling has wide-ranging implications for data protection laws, government surveillance programs, and the operations of tech companies in the country. Legal experts are calling it a watershed moment for civil liberties in India.',
+    imageId: 'supreme-court-india',
+    author: 'Manoj Mitta',
+    date: '2024-08-01'
+  },
+  {
+    id: '78',
+    title: 'Central Bank Hikes Rates to Curb Persistent Inflation',
+    category: 'Business',
+    content: 'In a bid to combat rising inflation, the central bank has raised its key interest rate by 50 basis points, the third such hike this year. The move is expected to make loans more expensive, potentially cooling down consumer demand and a hot economy. The business community has expressed concerns about the impact on growth.',
+    imageId: 'inflation-hike',
+    author: 'Anirban Lahiri',
+    date: '2024-08-02'
+  },
+  {
+    id: '79',
+    title: 'New Exoplanet with Water Vapor Discovered by Astronomers',
+    category: 'Technology',
+    content: 'An international team of astronomers using the James Webb Space Telescope has discovered a new exoplanet, "K2-18b," with significant amounts of water vapor in its atmosphere. The planet is located in the habitable zone of its star, making it a prime candidate in the search for extraterrestrial life. Further observations are planned to analyze its atmospheric composition.',
+    imageId: 'exoplanet-discovery',
+    author: 'Dr. Mira Joshi',
+    date: '2024-08-02'
+  },
+  {
+    id: '80',
+    title: 'Chess Prodigy Becomes Youngest Grandmaster in History',
+    category: 'Sports',
+    content: 'A 12-year-old chess prodigy from India has made history by becoming the youngest grandmaster ever, breaking a record that stood for over two decades. He achieved his final grandmaster norm at the Budapest First Saturday tournament. The chess world is abuzz with excitement about the young star\'s potential.',
+    imageId: 'chess-prodigy',
+    author: 'Susan Polgar',
+    date: '2024-08-01'
   }
 ];

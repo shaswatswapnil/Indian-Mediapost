@@ -343,64 +343,94 @@
       "imageHint": "formula one"
     },
     {
-      "id": "food-crisis",
+      "id": "food-crisis-2",
       "description": "Volunteers distributing food to people in need.",
       "imageUrl": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmb29kJTIwZG9uYXRpb258ZW58MHx8fHwxNzMyMTAwMDAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "food donation"
     },
     {
-      "id": "digital-literacy",
+      "id": "digital-literacy-2",
       "description": "Students learning on computers in a classroom.",
       "imageUrl": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdHVkZW50JTIwY29tcHV0ZXJ8ZW58MHx8fHwxNzMyMTAwMDMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "student computer"
     },
     {
-      "id": "gig-economy",
+      "id": "gig-economy-2",
       "description": "A delivery driver on a scooter in a busy city.",
       "imageUrl": "https://images.unsplash.com/photo-1621992911382-20412338fec2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkZWxpdmVyeSUyMGRyaXZlcnxlbnwwfHx8fDE3MzIxMDAwNjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "delivery driver"
     },
     {
-      "id": "quantum-computer",
+      "id": "quantum-computer-2",
       "description": "The complex internal wiring of a quantum computer.",
       "imageUrl": "https://images.unsplash.com/photo-1620050514059-e58f0376226c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxxdWFudHVtJTIwY29tcHV0ZXJ8ZW58MHx8fHwxNzMyMTAwMDkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "quantum computer"
     },
     {
-      "id": "javelin-throw",
+      "id": "javelin-throw-2",
       "description": "An athlete in mid-motion during a javelin throw event.",
       "imageUrl": "https://images.unsplash.com/photo-1599558913224-b6a365511394?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxqYXZlbGluJTIwdGhyb3d8ZW58MHx8fHwxNzMyMTAwMTIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "javelin throw"
     },
     {
-      "id": "ai-healthcare",
+      "id": "ai-healthcare-2",
       "description": "A doctor using a tablet with a futuristic AI interface.",
       "imageUrl": "https://images.unsplash.com/photo-1538392192934-0f2c0bce425c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkb2N0b3IlMjB0YWJsZXR8ZW58MHx8fHwxNzMyMTAwMTUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "doctor tablet"
     },
     {
-      "id": "cinema-projector",
+      "id": "cinema-projector-2",
       "description": "A vintage film projector in a dark cinema.",
       "imageUrl": "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmaWxtJTIwcHJvamVjdG9yfGVufDB8fHx8fDE3MzIxMDAxODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "film projector"
     },
     {
-      "id": "vinyl-record",
+      "id": "vinyl-record-2",
       "description": "A close-up of a vinyl record playing on a turntable.",
       "imageUrl": "https://images.unsplash.com/photo-1550021128-2d5f6619f563?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2aW55bCUyMHJlY29yZHxlbnwwfHx8fDE3MzIxMDAyMTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "vinyl record"
     },
     {
-      "id": "office-burnout",
+      "id": "office-burnout-2",
       "description": "A stressed worker with their head in their hands at an office desk.",
       "imageUrl": "https://images.unsplash.com/photo-1554415707-6e8cfc93fe23?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdHJlc3NlZCUyMHdvcmtlcnxlbnwwfHx8fDE3MzIxMDAyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "stressed worker"
     },
     {
-      "id": "solar-panels-india",
+      "id": "solar-panels-india-2",
       "description": "A vast field of solar panels under the Indian sun.",
       "imageUrl": "https://images.unsplash.com/photo-1558495033-5c003251c9c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb2xhciUyMHBhbmVsc3xlbnwwfHx8fDE3MzIxMDAyNzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "solar panels"
+    },
+    {
+      "id": "cyber-diplomacy",
+      "description": "A glowing digital padlock representing cyber security.",
+      "imageUrl": "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjeWJlciUyMHNlY3VyaXR5fGVufDB8fHx8MTczMjEwMTAwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyber security"
+    },
+    {
+      "id": "supreme-court-india",
+      "description": "The Supreme Court of India building in New Delhi.",
+      "imageUrl": "https://images.unsplash.com/photo-1596724335555-523e1b7640f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjBzdXByZW1lJTIwY291cnR8ZW58MHx8fHwxNzMyMTAxMDMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "supreme court"
+    },
+    {
+      "id": "inflation-hike",
+      "description": "A graph showing an upward trend representing inflation.",
+      "imageUrl": "https://images.unsplash.com/photo-1579621970795-87f54f123681?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb25leSUyMGNoYXJ0fGVufDB8fHx8MTczMjEwMTA2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "money chart"
+    },
+    {
+      "id": "exoplanet-discovery",
+      "description": "An artist's impression of a colorful nebula in deep space.",
+      "imageUrl": "https://images.unsplash.com/photo-1506443432602-ac2fcd6f54e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuZWJ1bGF8ZW58MHx8fHwxNzMyMTAxMDkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nebula space"
+    },
+    {
+      "id": "chess-prodigy",
+      "description": "A close-up shot of a chess board during a game.",
+      "imageUrl": "https://images.unsplash.com/photo-1580541832626-2a7131ee809f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaGVzcyUyMGdhbWV8ZW58MHx8fHwxNzMyMTAxMTIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chess game"
     }
   ]
 }
