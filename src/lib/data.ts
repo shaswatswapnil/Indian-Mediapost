@@ -296,5 +296,77 @@ export const articles: Article[] = [
     imageId: 'social-media-impact',
     author: 'Shashi Tharoor',
     date: '2024-07-17'
+  },
+  {
+    id: '33',
+    title: 'Major Administrative Reshuffle in Key Government Departments',
+    category: 'Bureaucracy',
+    content: 'In a significant move, the central government has announced a major reshuffle of senior bureaucrats across several key ministries. The changes, which include the appointment of new secretaries for Finance and Home Affairs, are aimed at improving administrative efficiency and accelerating the implementation of flagship government schemes. The appointments committee of the cabinet approved the transfers late last night.',
+    imageId: 'government-building',
+    author: 'Aditi Singh',
+    date: '2024-07-29'
+  },
+  {
+    id: '34',
+    title: 'Water Scarcity Crisis Looms Over Bangalore',
+    category: 'State',
+    content: 'The state of Karnataka is grappling with a severe water crisis as reservoirs supplying the tech hub of Bangalore have hit record lows. Unprecedented heatwaves and a delayed monsoon have exacerbated the situation. The state government has imposed water rationing in several parts of the city and is exploring emergency measures, including sourcing water from neighboring states and reviving ancient wells.',
+    imageId: 'dry-land',
+    author: 'Naveen Kumar',
+    date: '2024-07-29'
+  },
+  {
+    id: '35',
+    title: 'The Unseen Hand: How Bureaucracy Shapes Our Daily Lives',
+    category: 'Original',
+    content: 'From the roads we drive on to the food we eat, the silent, often-criticized machinery of bureaucracy governs nearly every aspect of modern existence. This deep-dive explores the intricate web of rules, regulations, and public servants that form the backbone of the Indian state. We investigate its historical roots, its contemporary challenges, and the unsung efforts that keep the nation running, often against incredible odds.',
+    imageId: 'office-files',
+    author: 'IMP Original Desk',
+    date: '2024-07-28'
+  },
+  {
+    id: '36',
+    title: '7th Pay Commission Recommendations: State Employees to Protest',
+    category: 'Bureaucracy',
+    content: 'State government employees have announced plans for a massive protest next week, citing dissatisfaction with the implementation of the 7th Pay Commission\'s recommendations. Union leaders claim that the state has not addressed key demands regarding arrears and allowances, leading to widespread discontent among public sector workers. The government has appealed for calm and invited union representatives for another round of talks.',
+    imageId: 'protest-crowd',
+    author: 'Ravi Shankar',
+    date: '2024-07-28'
+  },
+  {
+    id: '37',
+    title: 'Flash Floods in Assam Wreak Havoc, Thousands Displaced',
+    category: 'State',
+    content: 'Relentless monsoon rains have triggered devastating flash floods in several districts of Assam. Over 200,000 people have been displaced, and vast tracts of agricultural land are submerged. The state disaster response force and army personnel are carrying out rescue and relief operations, but access to remote areas remains a major challenge. The Chief Minister has conducted an aerial survey and announced immediate financial aid.',
+    imageId: 'assam-floods',
+    author: 'Pranab Das',
+    date: '2024-07-27'
+  },
+  {
+    id: '38',
+    title: 'New Study Links Ultra-Processed Foods to Increased Cancer Risk',
+    category: 'Health',
+    content: 'A major international study published in The Lancet has found a direct correlation between high consumption of ultra-processed foods and an increased risk of developing several types of cancer. The decade-long study tracked the diets of half a million people. Health experts are calling for clearer food labeling and public health campaigns to raise awareness about the risks associated with these products.',
+    imageId: 'processed-food',
+    author: 'Dr. Priya Mehta',
+    date: '2024-07-27'
+  },
+  {
+    id: '39',
+    title: 'African Union brokers peace deal in Ethiopia',
+    category: 'World',
+    content: 'After weeks of intense negotiations, the African Union has successfully brokered a ceasefire agreement between the Ethiopian government and Tigrayan forces. The deal, signed in Pretoria, aims to end two years of brutal conflict that has led to a devastating humanitarian crisis. The international community has welcomed the agreement and pledged support for the peace process.',
+    imageId: 'peace-deal',
+    author: 'Samuel Gebre',
+    date: '2024-07-26'
+  },
+  {
+    id: '40',
+    title: 'ISRO Successfully Launches New Generation Weather Satellite',
+    category: 'National',
+    content: 'The Indian Space Research Organisation (ISRO) has successfully placed its latest weather satellite, INSAT-4D, into orbit. Launched from the Satish Dhawan Space Centre in Sriharikota, the satellite is equipped with advanced instruments that will provide more accurate and timely data for weather forecasting and disaster management. This marks another significant milestone for India\'s space program.',
+    imageId: 'isro-launch',
+    author: 'T.S. Subramanian',
+    date: '2024-07-25'
   }
 ];

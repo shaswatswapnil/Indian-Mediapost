@@ -48,7 +48,11 @@ export default function ArticlePage({ params }: { params: { id: string } }) {
           
           <div className="lg:col-span-1">
              <aside className="sticky top-8">
-              <h2 className="font-headline text-2xl font-bold border-b-4 border-black pb-2 mb-6">More in {article.category}</h2>
+               <h2 className="font-headline text-2xl font-bold border-b-4 border-black pb-2 mb-6">
+                 <Link href={`/category/${article.category.toLowerCase()}`} className="hover:underline">
+                    More in {article.category}
+                 </Link>
+               </h2>
                <div className="space-y-6">
                  {relatedArticles.map(related => (
                    <ArticleCard key={related.id} article={related} variant="horizontal" showImage={false} />

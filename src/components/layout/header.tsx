@@ -11,21 +11,21 @@ export function Header() {
   });
 
   const categories = [
-    'TOP NEWS',
-    'INTERNATIONAL',
-    'NATIONAL',
-    'STATE',
-    'SPORTS',
-    'BUSINESS',
-    'TECH',
-    'FILM',
-    'LIFESTYLE',
-    'HEALTH',
-    'BUREAUCRACY',
-    'IMP ORIGINAL',
-    'VIEWS AND ANALYSIS',
-    'ORIGINAL VIDEOS',
-    'VIRAL VIDEOS',
+    { name: 'TOP NEWS', href: '/' },
+    { name: 'INTERNATIONAL', href: '/category/world' },
+    { name: 'NATIONAL', href: '/category/national' },
+    { name: 'STATE', href: '/category/state' },
+    { name: 'SPORTS', href: '/category/sports' },
+    { name: 'BUSINESS', href: '/category/business' },
+    { name: 'TECH', href: '/category/technology' },
+    { name: 'FILM', href: '/category/film' },
+    { name: 'LIFESTYLE', href: '/category/lifestyle' },
+    { name: 'HEALTH', href: '/category/health' },
+    { name: 'BUREAUCRACY', href: '/category/bureaucracy' },
+    { name: 'IMP ORIGINAL', href: '/category/original' },
+    { name: 'VIEWS AND ANALYSIS', href: '/category/opinion' },
+    { name: 'ORIGINAL VIDEOS', href: '/' },
+    { name: 'VIRAL VIDEOS', href: '/' },
   ];
 
   return (
@@ -57,7 +57,7 @@ export function Header() {
             <nav className="flex justify-center items-center h-12">
               <ul className="flex gap-x-6 text-sm font-semibold overflow-x-auto">
                 {categories.map(item => (
-                  <li key={item} className='flex-shrink-0'><Link href="/" className="hover:underline">{item}</Link></li>
+                  <li key={item.name} className='flex-shrink-0'><Link href={item.href} className="hover:underline">{item.name}</Link></li>
                 ))}
               </ul>
             </nav>

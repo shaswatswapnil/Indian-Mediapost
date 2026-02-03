@@ -12,13 +12,13 @@ export default function Home() {
   const mainArticle = articles.find(a => a.id === '1') || articles[0];
   const featuredArticles = articles.filter(a => ['2', '5', '4', '21'].includes(a.id));
   
-  const nationalArticles = articles.filter(a => a.category === 'National').slice(0, 4);
-  const worldArticles = articles.filter(a => a.category === 'World' && a.id !== mainArticle.id).slice(0, 3);
+  const nationalArticles = articles.filter(a => a.category === 'National').slice(0, 5);
+  const worldArticles = articles.filter(a => a.category === 'World' && a.id !== mainArticle.id).slice(0, 4);
   
-  const businessArticles = articles.filter(a => a.category === 'Business').slice(0, 3);
-  const techArticles = articles.filter(a => a.category === 'Technology').slice(0, 3);
+  const businessArticles = articles.filter(a => a.category === 'Business').slice(0, 4);
+  const techArticles = articles.filter(a => a.category === 'Technology').slice(0, 4);
   
-  const sportsArticles = articles.filter(a => a.category === 'Sports').slice(0, 3);
+  const sportsArticles = articles.filter(a => a.category === 'Sports').slice(0, 4);
 
   const opinionArticles = articles.filter(a => a.category === 'Opinion');
   const lifestyleAndHealth = articles.filter(a => a.category === 'Lifestyle' || a.category === 'Health' || a.category === 'Film');
@@ -81,7 +81,7 @@ export default function Home() {
                         {businessArticles.slice(0,1).map(article => (
                             <ArticleCard key={article.id} article={article} showImage={true} />
                         ))}
-                        {businessArticles.slice(1,3).map(article => (
+                        {businessArticles.slice(1,4).map(article => (
                             <ArticleCard key={article.id} article={article} variant='small' />
                         ))}
                     </div>
@@ -92,7 +92,7 @@ export default function Home() {
                         {techArticles.slice(0,1).map(article => (
                             <ArticleCard key={article.id} article={article} showImage={true} />
                         ))}
-                        {techArticles.slice(1,3).map(article => (
+                        {techArticles.slice(1,4).map(article => (
                             <ArticleCard key={article.id} article={article} variant='small' />
                         ))}
                     </div>
@@ -121,7 +121,7 @@ export default function Home() {
                     {opinionArticles.slice(0, 2).map(article => (
                        <ArticleCard key={article.id} article={article} variant="horizontal" showImage={false} />
                     ))}
-                    {opinionArticles.slice(2, 5).map(article => (
+                    {opinionArticles.slice(2, 6).map(article => (
                       <ArticleCard key={article.id} article={article} variant="small" showImage={false} />
                     ))}
                 </div>
@@ -130,7 +130,7 @@ export default function Home() {
               <div>
                 <h2 className="font-headline text-2xl font-bold border-b-4 border-black pb-2 mb-6">Lifestyle, Health & Film</h2>
                  <div className="space-y-4">
-                    {lifestyleAndHealth.slice(0, 8).map(article => (
+                    {lifestyleAndHealth.slice(0, 10).map(article => (
                       <ArticleCard key={article.id} article={article} variant="small" showImage={false} />
                     ))}
                  </div>
