@@ -59,6 +59,78 @@
       "description": "Interior of a parliament during a heated debate.",
       "imageUrl": "https://images.unsplash.com/photo-1742252306330-453455bd7526?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYXJsaWFtZW50JTIwZGViYXRlfGVufDB8fHx8MTc3MDAxMDAyMnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "parliament debate"
+    },
+    {
+      "id": "space-mission",
+      "description": "A rocket launching into space for a mission.",
+      "imageUrl": "https://images.unsplash.com/photo-1630584729618-37c2d17ad8a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzcGFjZSUyMG1pc3Npb258ZW58MHx8fHwxNzcyMDM2MjUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "space mission"
+    },
+    {
+      "id": "ai-art",
+      "description": "Abstract, colorful digital art created by AI.",
+      "imageUrl": "https://images.unsplash.com/photo-1683444642459-57a3e3519c5c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhaSUyMGFydHxlbnwwfHx8fDE3NzIwMzYyODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ai art"
+    },
+    {
+      "id": "meditation-app",
+      "description": "A person meditating while looking at a phone screen.",
+      "imageUrl": "https://images.unsplash.com/photo-1601758177266-bc5a256925d6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZWRpdGF0aW9uJTIwYXBwfGVufDB8fHx8MTc3MjAzNjMxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "meditation app"
+    },
+    {
+      "id": "new-delhi-smog",
+      "description": "A hazy, smoggy day in New Delhi with low visibility.",
+      "imageUrl": "https://images.unsplash.com/photo-1588616834870-7a54e4e9657c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuZXclMjBkZWxoaSUyMHNtb2d8ZW58MHx8fHwxNzcyMDM2MzQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city smog"
+    },
+    {
+      "id": "indian-economy",
+      "description": "A bustling market street in India, representing the economy.",
+      "imageUrl": "https://images.unsplash.com/photo-1583337488029-63c86c12c5f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxpbmRpYW4lMjBtYXJrZXR8ZW58MHx8fHwxNzcyMDM2MzY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "indian market"
+    },
+    {
+      "id": "bollywood-blockbuster",
+      "description": "A colorful Bollywood movie poster.",
+      "imageUrl": "https://images.unsplash.com/photo-1626814026160-2237a95fc5a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxib2xseXdvb2R8ZW58MHx8fHwxNzcyMDM2NDAyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bollywood movie"
+    },
+    {
+      "id": "traditional-food",
+      "description": "A vibrant spread of traditional Indian dishes.",
+      "imageUrl": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxpbmRpYW4lMjBmb29kfGVufDB8fHx8MTc3MjAzNjQzMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "indian food"
+    },
+    {
+      "id": "cricket-worldcup",
+      "description": "A cricket stadium packed with fans during a match.",
+      "imageUrl": "https://images.unsplash.com/photo-1594488502263-41b53842c525?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcmlja2V0JTIwc3RhZGl1bXxlbnwwfHx8fDE3NzIwMzY0NTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cricket stadium"
+    },
+    {
+      "id": "election-rally",
+      "description": "A large crowd at a political election rally in India.",
+      "imageUrl": "https://images.unsplash.com/photo-1515289386-3d23b33345ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxpbmRpYW4lMjBlbGVjdGlvbnxlbnwwfHx8fDE3NzIwMzY0ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "election rally"
+    },
+    {
+      "id": "wildlife-sanctuary",
+      "description": "A tiger walking through a lush green forest.",
+      "imageUrl": "https://images.unsplash.com/photo-1585103699103-50325d791217?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0aWdlciUyMGluJTIwamFuZ2xlfGVufDB8fHx8MTc3MjAzNjUxMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tiger jungle"
+    },
+    {
+      "id": "himalayan-trek",
+      "description": "Trekkers on a trail with the Himalayas in the background.",
+      "imageUrl": "https://images.unsplash.com/photo-1616182379364-a821531a894b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHzoaW1hbGF5YW4lMjB0cmVrfGVufDB8fHx8MTc3MjAzNjU0MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "himalayan trek"
+    },
+    {
+      "id": "cyber-security-threat",
+      "description": "A person in a hoodie representing a hacker.",
+      "imageUrl": "https://images.unsplash.com/photo-1548092372-0d1d4007e74d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjeWJlciUyMHNlY3VyaXR5fGVufDB8fHx8MTc3MjAzNjU2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyber security"
     }
   ]
 }

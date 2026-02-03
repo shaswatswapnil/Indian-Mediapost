@@ -12,6 +12,16 @@ export const articles: Article[] = [
     date: '2024-07-28',
   },
   {
+    id: '5',
+    title: 'Parliament Passes Controversial Digital Security Bill',
+    category: 'National',
+    content:
+      'After months of heated debate, the national parliament has passed the Digital Security Bill by a narrow margin. The government argues the law is necessary to combat cybercrime and foreign interference, granting security agencies new powers to monitor online communications. Opposition parties and civil liberties groups have condemned the bill as an unprecedented overreach of state surveillance, warning it could have a chilling effect on free speech.',
+    imageId: 'parliament-debate',
+    author: 'Anna Dubois',
+    date: '2024-07-26',
+  },
+  {
     id: '2',
     title: 'Tech Giants Announce Landmark Merger',
     category: 'Business',
@@ -42,14 +52,22 @@ export const articles: Article[] = [
     date: '2024-07-27',
   },
   {
-    id: '5',
-    title: 'Parliament Passes Controversial Digital Security Bill',
-    category: 'Politics',
-    content:
-      'After months of heated debate, the national parliament has passed the Digital Security Bill by a narrow margin. The government argues the law is necessary to combat cybercrime and foreign interference, granting security agencies new powers to monitor online communications. Opposition parties and civil liberties groups have condemned the bill as an unprecedented overreach of state surveillance, warning it could have a chilling effect on free speech.',
-    imageId: 'parliament-debate',
-    author: 'Anna Dubois',
-    date: '2024-07-26',
+    id: '9',
+    title: 'The Future of Indian Democracy',
+    category: 'Opinion',
+    content: 'As the world\'s largest democracy, India stands at a crossroads. The choices its leaders and citizens make in the coming years will not only shape the nation\'s future but also have profound implications for the global democratic landscape. The vibrant, and often chaotic, nature of its political discourse is both a strength and a challenge.',
+    imageId: 'election-day',
+    author: 'Priya Sharma',
+    date: '2024-07-24'
+  },
+  {
+    id: '10',
+    title: 'Why We Need to Rethink Urban Development',
+    category: 'Opinion',
+    content: 'Our cities are growing at an unsustainable rate. Congestion, pollution, and a lack of affordable housing are problems that cannot be ignored. A radical shift in urban planning is needed, one that prioritizes green spaces, public transportation, and community-centric design over endless expansion.',
+    imageId: 'new-delhi-smog',
+    author: 'Rohan Gupta',
+    date: '2024-07-23'
   },
   {
     id: '6',
@@ -81,4 +99,94 @@ export const articles: Article[] = [
     author: 'Maria Garcia',
     date: '2024-07-25',
   },
+  {
+    id: '11',
+    title: 'New Space Mission to Explore Jupiter\'s Moons',
+    category: 'Technology',
+    content: 'The Indian Space Research Organisation (ISRO) has announced its most ambitious project yet: a robotic mission to explore Europa and Ganymede, two of Jupiter\'s largest moons. The mission will search for signs of subsurface oceans and potential extraterrestrial life. The launch is scheduled for 2028.',
+    imageId: 'space-mission',
+    author: 'Srinivas Reddy',
+    date: '2024-07-22'
+  },
+  {
+    id: '12',
+    title: 'AI-Generated Art Sparks Debate in Creative Community',
+    category: 'Lifestyle',
+    content: 'A new wave of AI tools that can generate stunningly realistic images from text prompts is causing a stir. While some artists embrace the technology as a new creative tool, others fear it could devalue human artistry and lead to job losses. The debate raises fundamental questions about the nature of art and creativity.',
+    imageId: 'ai-art',
+    author: 'Anjali Desai',
+    date: '2024-07-21'
+  },
+  {
+    id: '13',
+    title: 'Mindfulness and Meditation Apps See Surge in Popularity',
+    category: 'Health',
+    content: 'In our fast-paced, high-stress world, more and more people are turning to mindfulness and meditation apps to find calm and improve their mental well-being. Downloads for the top 10 wellness apps have doubled in the past year, reflecting a growing societal focus on mental health.',
+    imageId: 'meditation-app',
+    author: 'Dr. Meera Singh',
+    date: '2024-07-20'
+  },
+  {
+    id: '14',
+    title: 'New Policy Aims to Tackle Air Pollution in Delhi',
+    category: 'National',
+    content: 'The government has unveiled a comprehensive new policy to combat the hazardous levels of air pollution that plague New Delhi each winter. The plan includes stricter emissions standards for vehicles, a ban on crop burning in neighboring states, and the installation of giant air purifiers in public spaces.',
+    imageId: 'new-delhi-smog',
+    author: 'Rajesh Kumar',
+    date: '2024-07-19'
+  },
+  {
+    id: '15',
+    title: 'Indian Economy Shows Signs of Robust Growth',
+    category: 'Business',
+    content: 'Despite global headwinds, the Indian economy grew by 7.8% in the last quarter, according to the latest government figures. The growth was driven by strong consumer demand and a rebound in the manufacturing sector. Economists are optimistic but caution that inflationary pressures remain a concern.',
+    imageId: 'indian-economy',
+    author: 'Suresh Patel',
+    date: '2024-07-18'
+  },
+  {
+    id: '16',
+    title: '"Mirage" Becomes Biggest Bollywood Blockbuster of the Year',
+    category: 'Film',
+    content: 'The action-thriller "Mirage" has shattered box office records, becoming the highest-grossing Bollywood film of the year. Starring superstar Aryan Khanna, the film has been praised for its spectacular visual effects and gripping storyline. It has already crossed the ₹500 crore mark worldwide.',
+    imageId: 'bollywood-blockbuster',
+    author: 'Alia Khan',
+    date: '2024-07-17'
+  },
+  {
+    id: '17',
+    title: 'The Lost Art of Traditional Indian Cuisine',
+    category: 'Lifestyle',
+    content: 'A group of chefs and food historians are on a mission to revive and preserve traditional Indian recipes that are being forgotten in the age of fast food. They are documenting regional cooking techniques and ingredients, hoping to inspire a new generation to appreciate the richness and diversity of India\'s culinary heritage.',
+    imageId: 'traditional-food',
+    author: 'Kavita Iyer',
+    date: '2024-07-16'
+  },
+  {
+    id: '18',
+    title: 'India Lifts Cricket World Cup After 12 Years',
+    category: 'Sports',
+    content: 'The Indian cricket team has won the World Cup in a sensational final against Australia. Led by a brilliant century from captain Virat Sharma, India chased down a record target of 350 with just two balls to spare. The victory sent a billion fans into a frenzy of celebration.',
+    imageId: 'cricket-worldcup',
+    author: 'Harsha Bhogle',
+    date: '2024-07-15'
+  },
+  {
+    id: '19',
+    title: 'State Elections See Record Voter Turnout',
+    category: 'National',
+    content: 'The recent state assembly elections saw a record-breaking voter turnout of over 75%. The high participation is being seen as a sign of a politically engaged citizenry. The results are expected to be close, with major implications for the national political landscape.',
+    imageId: 'election-rally',
+    author: 'Nidhi Razdan',
+    date: '2024-07-14'
+  },
+  {
+    id: '20',
+    title: 'New Wildlife Sanctuary to Protect Endangered Tigers',
+    category: 'Lifestyle',
+    content: 'The government has designated a new wildlife sanctuary in the Western Ghats to protect the region\'s dwindling population of Bengal tigers. The sanctuary, spanning over 500 square kilometers, will be a crucial habitat for the endangered species and other wildlife.',
+    imageId: 'wildlife-sanctuary',
+    author: 'Bittu Sahgal',
+    date: '2024-07-13'
+  }
 ];

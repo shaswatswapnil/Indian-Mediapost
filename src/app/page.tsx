@@ -8,7 +8,17 @@ import Link from 'next/link';
 import { getImageData } from '@/lib/utils';
 
 export default function Home() {
-  const [mainArticle, opinionArticle1, opinionArticle2, ...otherArticles] = articles;
+  // Article selection logic
+  const mainArticle = articles.find(a => a.id === '1') || articles[0];
+  const nationalArticles = articles.filter(a => a.category === 'National').slice(0, 3);
+  const featuredArticles = articles.filter(a => a.id !== mainArticle.id && a.category !== 'Opinion' && a.category !== 'National').slice(0, 2);
+  const opinionArticles = articles.filter(a => a.category === 'Opinion');
+  
+  const businessAndTech = articles.filter(a => a.category === 'Business' || a.category === 'Technology').slice(0, 3);
+  const sports = articles.filter(a => a.category === 'Sports').slice(0, 3);
+  const lifestyleAndHealth = articles.filter(a => a.category === 'Lifestyle' || a.category === 'Health' || a.category === 'Film').slice(0, 6);
+
+
   const { url: mainArticleImageUrl, hint: mainArticleImageHint } = getImageData(mainArticle.imageId);
 
   return (
@@ -30,36 +40,68 @@ export default function Home() {
                  <p className="mt-2 text-xs text-muted-foreground">By {mainArticle.author}</p>
               </div>
 
-              <ArticleCard article={otherArticles[0]} variant="default" showImage={true} />
-              <div className='space-y-4'>
-                <ArticleCard article={otherArticles[1]} variant="small" showImage={false} />
-                <ArticleCard article={otherArticles[2]} variant="small" showImage={false} />
-              </div>
+              {featuredArticles.map(article => (
+                <ArticleCard key={article.id} article={article} variant="default" showImage={true} />
+              ))}
             </section>
             
             <Separator className="my-8" />
             
             <section>
-                <h2 className="font-headline text-2xl font-bold border-b-4 border-black pb-2 mb-6">Latest News</h2>
+                <h2 className="font-headline text-2xl font-bold border-b-4 border-black pb-2 mb-6">National</h2>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    {otherArticles.slice(3, 6).map(article => (
+                    {nationalArticles.map(article => (
                         <ArticleCard key={article.id} article={article} showImage={true} />
                     ))}
                 </div>
             </section>
             
+            <Separator className="my-8" />
+            
+            <section>
+                <h2 className="font-headline text-2xl font-bold border-b-4 border-black pb-2 mb-6">Business & Tech</h2>
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    {businessAndTech.map(article => (
+                        <ArticleCard key={article.id} article={article} showImage={true} />
+                    ))}
+                </div>
+            </section>
+
+            <Separator className="my-8" />
+            
+            <section>
+                <h2 className="font-headline text-2xl font-bold border-b-4 border-black pb-2 mb-6">Sports</h2>
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    {sports.map(article => (
+                        <ArticleCard key={article.id} article={article} showImage={true} />
+                    ))}
+                </div>
+            </section>
+
           </div>
 
           {/* Sidebar */}
           <div className="lg:col-span-1">
-            <aside className="sticky top-8">
-              <h2 className="font-headline text-2xl font-bold border-b-4 border-black pb-2 mb-6">Opinion</h2>
-              <div className="space-y-6">
-                  <ArticleCard article={opinionArticle1} variant="horizontal" showImage={false} />
-                  <ArticleCard article={opinionArticle2} variant="horizontal" showImage={false} />
-                  {articles.slice(5,10).map(article=>(
+            <aside className="sticky top-8 space-y-8">
+              <div>
+                <h2 className="font-headline text-2xl font-bold border-b-4 border-black pb-2 mb-6">Opinion</h2>
+                <div className="space-y-6">
+                    {opinionArticles.slice(0, 2).map(article => (
+                       <ArticleCard key={article.id} article={article} variant="horizontal" showImage={false} />
+                    ))}
+                    {opinionArticles.slice(2, 4).map(article => (
                       <ArticleCard key={article.id} article={article} variant="small" showImage={false} />
-                  ))}
+                    ))}
+                </div>
+              </div>
+
+              <div>
+                <h2 className="font-headline text-2xl font-bold border-b-4 border-black pb-2 mb-6">Lifestyle, Health & Film</h2>
+                 <div className="space-y-4">
+                    {lifestyleAndHealth.map(article => (
+                      <ArticleCard key={article.id} article={article} variant="small" showImage={false} />
+                    ))}
+                 </div>
               </div>
             </aside>
           </div>
