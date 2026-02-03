@@ -368,5 +368,140 @@ export const articles: Article[] = [
     imageId: 'isro-launch',
     author: 'T.S. Subramanian',
     date: '2024-07-25'
+  },
+  {
+    id: '41',
+    title: 'European Parliament Shifts Right After Tense Elections',
+    category: 'World',
+    content: 'Recent elections for the European Parliament have shown a significant shift towards right-leaning and nationalist parties across the 27-nation bloc. While the center-right group remains the largest, the gains by euroskeptic parties are expected to complicate the legislative process, particularly on issues like climate change and immigration policy. Analysts are now closely watching coalition-building efforts in Brussels.',
+    imageId: 'european-parliament',
+    author: 'Katarina Schmidt',
+    date: '2024-07-30'
+  },
+  {
+    id: '42',
+    title: 'By-Election Results in Uttar Pradesh a Bellwether for National Mood',
+    category: 'Politics',
+    content: 'The results of the recent by-elections in Uttar Pradesh are being seen as a crucial indicator of the political climate ahead of the next general election. The ruling party retained its key seats but with reduced margins, while the opposition alliance showed a strong performance in rural areas. The outcome suggests a closely contested battle in the heartland of Indian politics.',
+    imageId: 'indian-politics',
+    author: 'Aditya Menon',
+    date: '2024-07-30'
+  },
+  {
+    id: '43',
+    title: 'Sharma Smashes Records at Wimbledon with Historic Win',
+    category: 'Sports',
+    content: 'Indian tennis ace Rohan Sharma has won the men\'s singles title at Wimbledon, becoming the first Indian player to do so in the Open Era. He defeated the world number one in a grueling five-set final. The historic victory has been hailed as a defining moment for Indian tennis and has inspired millions back home.',
+    imageId: 'tennis-champion',
+    author: 'Rahul Desai',
+    date: '2024-07-29'
+  },
+  {
+    id: '44',
+    title: 'Reserve Bank Holds Interest Rates Steady, Cites Inflation Concerns',
+    category: 'Business',
+    content: 'The Reserve Bank of India\'s Monetary Policy Committee has decided to keep the repo rate unchanged at 6.5%. The central bank cited persistent inflationary pressures and global economic uncertainty as the primary reasons for its cautious stance. The decision was largely in line with market expectations, but the governor warned that the RBI would not hesitate to act if inflation spirals.',
+    imageId: 'rbi-building',
+    author: 'Meera Krishnan',
+    date: '2024-07-30'
+  },
+  {
+    id: '45',
+    title: 'Nationwide 5G Rollout to Begin in December, Promises Gigabit Speeds',
+    category: 'Technology',
+    content: 'The Department of Telecommunications has announced that the much-awaited nationwide rollout of 5G services will commence in December. The initial phase will cover 13 major cities, with a pan-India network expected to be in place by 2026. The new technology is expected to revolutionize everything from mobile browsing to industrial automation with its ultra-low latency and high-speed connectivity.',
+    imageId: '5g-tower',
+    author: 'Nikhil Anand',
+    date: '2024-07-29'
+  },
+  {
+    id: '46',
+    title: 'Kerala Launches Ambitious "Monsoon Tourism" Campaign',
+    category: 'State',
+    content: 'In a bid to attract tourists during the off-season, the Kerala state government has launched a new "Monsoon Tourism" campaign. The initiative will promote the unique beauty of the state during the rains, with special packages for wellness retreats, houseboat cruises in the backwaters, and cultural festivals. The campaign aims to position Kerala as a year-round destination.',
+    imageId: 'kerala-backwaters',
+    author: 'P. T. Bopaiah',
+    date: '2024-07-28'
+  },
+  {
+    id: '47',
+    title: 'India\'s Act East Policy: A Strategic Imperative',
+    category: 'Opinion',
+    content: 'In an increasingly multipolar world, India\'s "Act East" policy has evolved from an economic initiative to a strategic imperative. Deepening ties with ASEAN and other East Asian nations is crucial for countering regional hegemons and ensuring a free and open Indo-Pacific. This requires a sustained diplomatic, economic, and security-focused effort.',
+    imageId: 'shipping-port',
+    author: 'C. Raja Mohan',
+    date: '2024-07-28'
+  },
+  {
+    id: '48',
+    title: '"Mumbai Noir": The Gritty Web Series Redefining Indian Streaming',
+    category: 'Film',
+    content: 'A new web series, "Mumbai Noir," is earning rave reviews for its dark, realistic portrayal of the city\'s underworld. With its complex characters and morally ambiguous plotlines, the show is being hailed as a game-changer for the Indian streaming industry, proving that audiences are hungry for content that goes beyond traditional formulas.',
+    imageId: 'streaming-service',
+    author: 'Shubhra Gupta',
+    date: '2024-07-29'
+  },
+  {
+    id: '49',
+    title: 'Sustainable Fashion: Indian Designers Lead the Way with Eco-Friendly Textiles',
+    category: 'Lifestyle',
+    content: 'A new generation of Indian fashion designers is making waves globally by championing sustainable and eco-friendly practices. From using organic cotton and khadi to reviving ancient dyeing techniques, these designers are proving that style and sustainability can go hand in hand. Their work is putting India at the forefront of the global slow fashion movement.',
+    imageId: 'sustainable-fashion',
+    author: 'Namrata Zakaria',
+    date: '2024-07-26'
+  },
+  {
+    id: '50',
+    title: 'Breakthrough in Dengue Vaccine Development at Pune Lab',
+    category: 'Health',
+    content: 'Scientists at the National Institute of Virology in Pune have announced a major breakthrough in the development of a vaccine for dengue fever. The vaccine has shown high efficacy in late-stage clinical trials and could be a game-changer in the fight against the mosquito-borne disease, which affects millions in India every year. The lab is now seeking regulatory approval for public use.',
+    imageId: 'science-lab',
+    author: 'Dr. Anish Patel',
+    date: '2024-07-29'
+  },
+  {
+    id: '51',
+    title: 'Mission Karmayogi: A Paradigm Shift in Civil Service Training',
+    category: 'Bureaucracy',
+    content: 'The government\'s ambitious "Mission Karmayogi" program aims to fundamentally reform the country\'s bureaucracy by shifting from a rules-based to a roles-based HR management system. The program focuses on continuous, competency-based learning to create a more creative, constructive, and innovative civil service. Experts believe this could be the most significant administrative reform in decades.',
+    imageId: 'training-seminar',
+    author: 'Ashok Malik',
+    date: '2024-07-26'
+  },
+  {
+    id: '52',
+    title: 'The Forgotten Artisans: A Look into the Dying Crafts of Rural India',
+    category: 'Original',
+    content: 'In the villages of Kutch, a generation of artisans struggles to keep their ancestral craft of Rogan art alive. This IMP Original documentary explores the challenges faced by traditional craftspeople in a modernized world, from lack of market access to the younger generation\'s disinterest. It\'s a story of resilience, cultural heritage, and the urgent need for preservation.',
+    imageId: 'indian-artisan',
+    author: 'IMP Original Desk',
+    date: '2024-07-27'
+  },
+  {
+    id: '53',
+    title: 'New Himalayan Highway to Boost Connectivity in Border Regions',
+    category: 'National',
+    content: 'The Border Roads Organisation has completed a new all-weather highway connecting Ladakh to the rest of the country. The strategic Zoji La tunnel is a key part of this project, which will not only enhance military mobility in the sensitive border region but also provide a significant boost to tourism and the local economy. The highway is an engineering marvel at high altitude.',
+    imageId: 'himalayan-road',
+    author: 'Gaurav Sawant',
+    date: '2024-07-27'
+  },
+  {
+    id: '54',
+    title: 'Brazil Pledges to End Amazon Deforestation by 2030 at Global Summit',
+    category: 'World',
+    content: 'In a major policy reversal, Brazil\'s new government has pledged to completely halt deforestation in the Amazon rainforest by 2030. The announcement, made at the World Economic Forum, was met with applause from environmental groups. The plan involves increased surveillance, stricter enforcement against illegal logging, and support for sustainable industries.',
+    imageId: 'amazon-rainforest',
+    author: 'Luciana Carvalho',
+    date: '2024-07-25'
+  },
+  {
+    id: '55',
+    title: 'Indian Grand Prix Returns to the Formula 1 Calendar',
+    category: 'Sports',
+    content: 'Formula 1 has officially announced the return of the Indian Grand Prix for the 2025 season. The race will be held at the Buddh International Circuit, which previously hosted the event from 2011 to 2013. The news has been met with excitement from motorsport fans in the country, who are eager to see the premier racing series return to Indian soil.',
+    imageId: 'formula-one',
+    author: 'Karun Chandhok',
+    date: '2024-07-24'
   }
 ];

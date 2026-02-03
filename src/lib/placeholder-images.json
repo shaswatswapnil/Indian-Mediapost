@@ -251,6 +251,96 @@
       "description": "A rocket launching from ISRO launchpad.",
       "imageUrl": "https://images.unsplash.com/photo-1634582173198-dbe309a4f434?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyb2NrZXQlMjBsYXVuY2h8ZW58MHx8fHwxNzcyMjg1MDgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "rocket launch"
+    },
+    {
+      "id": "european-parliament",
+      "description": "Interior of the European Parliament during a session.",
+      "imageUrl": "https://images.unsplash.com/photo-1590497003423-855a9e3489ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlbGVjdGlvbnxlbnwwfHx8fDE3NzIxOTU2MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "european parliament"
+    },
+    {
+      "id": "indian-politics",
+      "description": "The Indian Parliament building with the national flag.",
+      "imageUrl": "https://images.unsplash.com/photo-1606232247442-e7465a3b378c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjBnb3Zlcm5tZW50fGVufDB8fHx8MTc3MjI4NDkxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "indian politics"
+    },
+    {
+      "id": "tennis-champion",
+      "description": "A tennis player lifting a championship trophy.",
+      "imageUrl": "https://images.unsplash.com/photo-1551624483-34e25e2c83e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZW5uaXMlMjB0cm9waHl8ZW58MHx8fHwxNzcyOTAyMDYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tennis trophy"
+    },
+    {
+      "id": "rbi-building",
+      "description": "The Reserve Bank of India building in Mumbai.",
+      "imageUrl": "https://images.unsplash.com/photo-1679493918534-1dd1e63a8a68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyZXNlcnZlJTIwYmFuayUyMG9mJTIwaW5kaWF8ZW58MHx8fHwxNzcyOTAyMDg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rbi building"
+    },
+    {
+      "id": "5g-tower",
+      "description": "A modern 5G telecommunications tower against a clear sky.",
+      "imageUrl": "https://images.unsplash.com/photo-1628828425134-118123cd52f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx5ZyUyMHRvd2VyfGVufDB8fHx8MTc3MjkwMjExN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "5g tower"
+    },
+    {
+      "id": "kerala-backwaters",
+      "description": "A traditional houseboat floating on the serene Kerala backwaters.",
+      "imageUrl": "https://images.unsplash.com/photo-1602216056096-3b404024c34a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxrZXJhbGElMjBiYWNrd2F0ZXJzfGVufDB8fHx8MTc3MjkwMjE0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kerala backwaters"
+    },
+    {
+      "id": "shipping-port",
+      "description": "A large industrial shipping port with cranes and containers at sunset.",
+      "imageUrl": "https://images.unsplash.com/photo-1573087221946-a4f0043c9118?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzaGlwcGluZyUyMHBvcnR8ZW58MHx8fHwxNzcyOTAyMTcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shipping port"
+    },
+    {
+      "id": "streaming-service",
+      "description": "A person holding a tablet displaying a streaming service interface.",
+      "imageUrl": "https://images.unsplash.com/photo-1616469829935-c2f33342d312?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdHJlYW1pbmclMjBzZXJ2aWNlfGVufDB8fHx8MTc3MjkwMjIwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "streaming service"
+    },
+    {
+      "id": "sustainable-fashion",
+      "description": "Clothing on a rack made from natural, sustainable fabrics.",
+      "imageUrl": "https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdXN0YWluYWJsZSUyMGZhc2hpb258ZW58MHx8fHwxNzcyOTAyMjI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sustainable fashion"
+    },
+    {
+      "id": "science-lab",
+      "description": "A scientist in a white coat working with test tubes in a modern lab.",
+      "imageUrl": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzY2llbmNlJTIwbGFifGVufDB8fHx8MTc3MjkwMjI1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "science lab"
+    },
+    {
+      "id": "training-seminar",
+      "description": "A diverse group of professionals in a modern training seminar.",
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxidXNpbmVzcyUyMHNlbWluYXJ8ZW58MHx8fHwxNzcyOTAyMjc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "business seminar"
+    },
+    {
+      "id": "indian-artisan",
+      "description": "An elderly Indian artisan skillfully working on a traditional craft.",
+      "imageUrl": "https://images.unsplash.com/photo-1605385311213-23d5a5708810?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjBhcnRpc2FufGVufDB8fHx8MTc3MjkwMjMwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "indian artisan"
+    },
+    {
+      "id": "himalayan-road",
+      "description": "A winding asphalt road through the majestic Himalayan mountains.",
+      "imageUrl": "https://images.unsplash.com/photo-1604537443831-27471c8f8b05?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHzoaW1hbGF5YW4lMjByb2FkfGVufDB8fHx8MTc3MjkwMjMyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "himalayan road"
+    },
+    {
+      "id": "amazon-rainforest",
+      "description": "A stunning aerial view of the dense Amazon rainforest canopy.",
+      "imageUrl": "https://images.unsplash.com/photo-1547471080-7cc2d5d88798?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbWF6b24lMjByYWluZm9yZXN0fGVufDB8fHx8MTc3MjkwMjM0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "amazon rainforest"
+    },
+    {
+      "id": "formula-one",
+      "description": "A Formula 1 car speeding down a race track.",
+      "imageUrl": "https://images.unsplash.com/photo-1588665798933-2a6d7f4339e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmb3JtdWxhJTIwb25lfGVufDB8fHx8MTc3MjkwMjM3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "formula one"
     }
   ]
 }
