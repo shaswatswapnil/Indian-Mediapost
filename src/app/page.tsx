@@ -25,7 +25,7 @@ export default function Home() {
   return (
     <div className="flex min-h-screen flex-col">
       <Header />
-      <main className="container mx-auto flex-1 px-4 py-8 md:px-6">
+      <main className="container mx-auto flex-1 bg-white px-4 py-8 md:px-6 shadow-sm">
         
         {/* Top Section */}
         <section className="grid grid-cols-1 lg:grid-cols-3 gap-8 border-b pb-8">
@@ -38,7 +38,7 @@ export default function Home() {
               <h2 className="font-headline text-3xl md:text-4xl font-bold hover:underline">
                 <Link href={`/article/${mainStory.id}`}>{mainStory.title}</Link>
               </h2>
-              <p className="mt-2 text-lg text-muted-foreground">{mainStory.content}</p>
+              <p className="mt-2 text-lg text-muted-foreground line-clamp-3">{mainStory.content}</p>
               <p className="mt-2 text-sm text-muted-foreground">By {mainStory.author}</p>
           </div>
           <div className="space-y-6">

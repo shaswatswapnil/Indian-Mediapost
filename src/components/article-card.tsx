@@ -61,13 +61,14 @@ export function ArticleCard({ article, variant = 'default', showImage = true }: 
     <div>
       {showImage && (
         <div className="relative mb-2 h-48 w-full">
-          <Image src={url} alt={article.title} fill className="object-cover" data-ai-hint={hint} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"/>
+          <Link href={`/article/${article.id}`}>
+            <Image src={url} alt={article.title} fill className="object-cover" data-ai-hint={hint} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"/>
+          </Link>
         </div>
       )}
       <h3 className="font-headline text-xl font-bold hover:underline leading-tight">
         <Link href={`/article/${article.id}`}>{article.title}</Link>
       </h3>
-      <p className="mt-2 text-sm text-muted-foreground line-clamp-3">{article.content}</p>
       <p className="mt-2 text-xs text-muted-foreground">{new Date(article.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric' })}</p>
     </div>
   );

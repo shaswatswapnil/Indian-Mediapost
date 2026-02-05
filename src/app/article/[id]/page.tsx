@@ -21,7 +21,7 @@ export default function ArticlePage({ params }: { params: { id: string } }) {
   return (
     <div className="flex min-h-screen flex-col">
       <Header />
-      <main className="container mx-auto flex-1 px-4 py-8 md:px-6">
+      <main className="container mx-auto flex-1 bg-white px-4 py-8 md:px-6 shadow-sm">
         <div className="mx-auto max-w-3xl">
           <article>
             <h1 className="font-headline text-4xl font-bold md:text-5xl lg:text-6xl">{article.title}</h1>
@@ -37,7 +37,7 @@ export default function ArticlePage({ params }: { params: { id: string } }) {
               <Image src={imageUrl} alt={article.title} fill className="object-cover" data-ai-hint={imageHint} priority sizes="100vw"/>
             </div>
 
-            <div className="prose prose-lg max-w-none text-black">
+            <div className="prose prose-lg max-w-none">
               {article.content.split('\n').map((paragraph, index) => (
                   <p key={index} className="mb-6">{paragraph}</p>
               ))}

@@ -36,7 +36,7 @@ export default function CategoryPage({ params }: { params: { categoryName: strin
     return (
         <div className="flex min-h-screen flex-col">
             <Header />
-            <main className="container mx-auto flex-1 px-4 py-8 md:px-6">
+            <main className="container mx-auto flex-1 bg-white px-4 py-8 md:px-6 shadow-sm">
                 <h1 className="font-headline text-4xl font-bold border-b-4 border-black pb-2 mb-8">
                     {categoryDisplayName}
                 </h1>
