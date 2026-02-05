@@ -3,11 +3,11 @@ import { notFound } from 'next/navigation';
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 import { ArticleCard } from '@/components/article-card';
-import { categories as headerCategories } from '@/components/layout/header';
+import { allCategories } from '@/components/layout/header';
 
 // Helper to format category name for display
 function getCategoryName(slug: string): string {
-    const category = headerCategories.find(c => c.href.endsWith(slug));
+    const category = allCategories.find(c => c.href.endsWith(slug));
     if (category) {
         // Capitalize each word for display
         return category.name

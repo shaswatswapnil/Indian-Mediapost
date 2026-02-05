@@ -28,7 +28,7 @@ const moreCategories = [
   { name: 'VIRAL VIDEOS', href: '/' },
 ];
 
-export const categories = [
+export const allCategories = [
   ...mainCategories,
   ...moreCategories,
 ];
@@ -59,7 +59,7 @@ export function Header() {
         <div className="flex flex-col md:flex-row items-center justify-between py-4">
             <div className="text-sm hidden md:block">{date}<br/>Today’s Paper</div>
             <div className="text-center order-first md:order-none">
-                <h1 className="font-headline text-5xl md:text-6xl font-black tracking-tighter">The Indian Mediapost</h1>
+                <Link href="/"><h1 className="font-headline text-5xl md:text-6xl font-black tracking-tighter">The Indian Mediapost</h1></Link>
             </div>
             <div className="text-sm hidden md:block text-right">
                 <span>32°C</span><br/><span>New Delhi, India</span>
