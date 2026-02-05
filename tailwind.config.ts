@@ -17,8 +17,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        body: ['Source Sans Pro', 'sans-serif'],
-        headline: ['Lora', 'serif'],
+        body: ['Roboto', 'sans-serif'],
+        headline: ['Playfair Display', 'serif'],
         code: ['monospace'],
       },
       colors: {
