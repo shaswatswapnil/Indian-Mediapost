@@ -14,13 +14,15 @@ export default function Home() {
   
   const featuredStories = articles.filter(a => ['2', '3', '4', '8'].includes(a.id));
 
-  const opinionArticles = articles.filter(a => a.category === 'Opinion').slice(0, 5);
-
-  const businessAndTech = articles.filter(a => a.category === 'Business' || a.category === 'Technology').slice(0, 5);
-
-  const moreNews = articles.filter(a => ['14', '23', '34', '37', '41', '54'].includes(a.id));
-
   const { url: mainStoryImageUrl, hint: mainStoryImageHint } = getImageData(mainStory.imageId);
+  
+  // Category selections for the new layout
+  const opinionArticles = articles.filter(a => a.category === 'Opinion').slice(0, 5);
+  const nationalArticles = articles.filter(a => a.category === 'National' && a.id !== '5').slice(0, 3);
+  const worldArticles = articles.filter(a => a.category === 'World').slice(0, 3);
+  const businessTechArticles = articles.filter(a => ['Business', 'Technology'].includes(a.category)).slice(0, 3);
+  const sportsArticles = articles.filter(a => a.category === 'Sports').slice(0, 3);
+  const artsLifestyleArticles = articles.filter(a => ['Film', 'Lifestyle', 'Health'].includes(a.category)).slice(0, 4);
 
   return (
     <div className="flex min-h-screen flex-col">
@@ -61,30 +63,85 @@ export default function Home() {
         {/* Main Content Body */}
         <section className="grid grid-cols-1 lg:grid-cols-3 gap-x-12 py-8">
             {/* Left Rail */}
-            <div className="lg:col-span-2">
-                <h2 className="font-headline text-2xl font-bold border-b-4 border-black pb-2 mb-6">More News</h2>
-                <div className="space-y-8">
-                  {moreNews.map(article => (
-                      <ArticleCard key={article.id} article={article} variant="horizontal" showImage={true} />
-                  ))}
+            <div className="lg:col-span-2 space-y-12">
+                
+                {/* National Section */}
+                <div>
+                  <h2 className="font-headline text-2xl font-bold border-b-4 border-black pb-2 mb-6">
+                    <Link href="/category/national" className="hover:underline">National</Link>
+                  </h2>
+                  <div className="space-y-8">
+                    {nationalArticles.map(article => (
+                        <ArticleCard key={article.id} article={article} variant="horizontal" showImage={true} />
+                    ))}
+                  </div>
                 </div>
+
+                <Separator />
+                
+                {/* World Section */}
+                <div>
+                  <h2 className="font-headline text-2xl font-bold border-b-4 border-black pb-2 mb-6">
+                    <Link href="/category/world" className="hover:underline">International</Link>
+                  </h2>
+                  <div className="space-y-8">
+                    {worldArticles.map(article => (
+                        <ArticleCard key={article.id} article={article} variant="horizontal" showImage={true} />
+                    ))}
+                  </div>
+                </div>
+
+                <Separator />
+
+                {/* Business & Tech Section */}
+                <div>
+                  <h2 className="font-headline text-2xl font-bold border-b-4 border-black pb-2 mb-6">
+                    <Link href="/category/business" className="hover:underline">Business & Tech</Link>
+                  </h2>
+                  <div className="space-y-8">
+                    {businessTechArticles.map(article => (
+                        <ArticleCard key={article.id} article={article} variant="horizontal" showImage={true} />
+                    ))}
+                  </div>
+                </div>
+
+                <Separator />
+                
+                {/* Sports Section */}
+                <div>
+                  <h2 className="font-headline text-2xl font-bold border-b-4 border-black pb-2 mb-6">
+                    <Link href="/category/sports" className="hover:underline">Sports</Link>
+                  </h2>
+                  <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    {sportsArticles.map(article => (
+                        <ArticleCard key={article.id} article={article} showImage={true} />
+                    ))}
+                  </div>
+                </div>
+
             </div>
 
             {/* Right Rail */}
             <div className="mt-8 lg:mt-0">
                 <div className="space-y-8">
+                    {/* Opinion Section */}
                     <div>
-                        <h2 className="font-headline text-2xl font-bold border-b-4 border-black pb-2 mb-6">Opinion</h2>
+                        <h2 className="font-headline text-2xl font-bold border-b-4 border-black pb-2 mb-6">
+                            <Link href="/category/opinion" className="hover:underline">Opinion</Link>
+                        </h2>
                         <div className="space-y-6">
                             {opinionArticles.map(article => (
                                <ArticleCard key={article.id} article={article} variant="minimal" showImage={false} />
                             ))}
                         </div>
                     </div>
+                    {/* Arts & Lifestyle Section */}
                     <div>
-                        <h2 className="font-headline text-2xl font-bold border-b-4 border-black pb-2 mb-6">Business & Tech</h2>
+                        <h2 className="font-headline text-2xl font-bold border-b-4 border-black pb-2 mb-6">
+                           <Link href="/category/lifestyle" className="hover:underline">Arts & Lifestyle</Link>
+                        </h2>
                         <div className="space-y-6">
-                          {businessAndTech.map(article => (
+                          {artsLifestyleArticles.map(article => (
                             <ArticleCard key={article.id} article={article} variant="small" showImage={false} />
                           ))}
                         </div>
