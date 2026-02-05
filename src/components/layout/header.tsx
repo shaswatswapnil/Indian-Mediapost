@@ -29,21 +29,8 @@ const moreCategories = [
 ];
 
 export const categories = [
-  { name: 'TOP NEWS', href: '/' },
-  { name: 'INTERNATIONAL', href: '/category/world' },
-  { name: 'NATIONAL', href: '/category/national' },
-  { name: 'STATE', href: '/category/state' },
-  { name: 'SPORTS', href: '/category/sports' },
-  { name: 'BUSINESS', href: '/category/business' },
-  { name: 'TECH', href: '/category/technology' },
-  { name: 'FILM', href: '/category/film' },
-  { name: 'LIFESTYLE', href: '/category/lifestyle' },
-  { name: 'HEALTH', href: '/category/health' },
-  { name: 'BUREAUCRACY', href: '/category/bureaucracy' },
-  { name: 'IMP ORIGINAL', href: '/category/original' },
-  { name: 'VIEWS AND ANALYSIS', href: '/category/opinion' },
-  { name: 'ORIGINAL VIDEOS', href: '/' },
-  { name: 'VIRAL VIDEOS', href: '/' },
+  ...mainCategories,
+  ...moreCategories,
 ];
 
 export function Header() {
@@ -79,7 +66,7 @@ export function Header() {
             </div>
         </div>
       </div>
-      <div className="border-t">
+      <div className="border-t border-b-2 border-black">
         <div className="container mx-auto px-4 md:px-6">
             <nav className="flex justify-center items-center h-12">
               <ul className="flex items-center gap-x-6 text-sm font-semibold overflow-x-auto">

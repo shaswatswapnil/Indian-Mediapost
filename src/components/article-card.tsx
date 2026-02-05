@@ -6,7 +6,7 @@ import { Separator } from './ui/separator';
 
 type ArticleCardProps = {
   article: Article;
-  variant?: 'default' | 'horizontal' | 'small';
+  variant?: 'default' | 'horizontal' | 'small' | 'minimal';
   showImage?: boolean;
 };
 
@@ -15,16 +15,17 @@ export function ArticleCard({ article, variant = 'default', showImage = true }: 
 
   if (variant === 'horizontal') {
     return (
-      <div className="grid grid-cols-3 gap-4 border-b pb-4">
-        <div className="col-span-2">
-          <p className="text-sm font-semibold">{article.author}</p>
+      <div className="flex gap-4">
+        <div className="flex-1">
           <h3 className="font-headline text-lg font-bold hover:underline">
             <Link href={`/article/${article.id}`}>{article.title}</Link>
           </h3>
+          <p className="mt-1 text-sm text-muted-foreground line-clamp-2">{article.content}</p>
+          <p className="mt-2 text-xs text-muted-foreground">{article.author}</p>
         </div>
         {showImage && (
-          <div className="relative h-24 w-full">
-            <Image src={url} alt={article.title} fill className="object-cover" data-ai-hint={hint} sizes="33vw" />
+          <div className="relative h-24 w-24 flex-shrink-0 md:w-32">
+            <Image src={url} alt={article.title} fill className="object-cover" data-ai-hint={hint} sizes="128px" />
           </div>
         )}
       </div>
@@ -33,15 +34,29 @@ export function ArticleCard({ article, variant = 'default', showImage = true }: 
   
   if (variant === 'small') {
      return (
-        <div className="border-b pb-3">
-           <h3 className="font-headline text-md font-bold hover:underline leading-tight">
+        <div>
+            <h3 className="font-headline text-md font-bold hover:underline leading-tight">
               <Link href={`/article/${article.id}`}>{article.title}</Link>
             </h3>
             <p className="mt-1 text-sm text-muted-foreground line-clamp-2">{article.content}</p>
+            <Separator className="mt-3" />
         </div>
      );
   }
+  
+  if (variant === 'minimal') {
+    return (
+      <div>
+         <p className="text-sm font-semibold">{article.author}</p>
+         <h3 className="font-headline text-lg font-bold hover:underline">
+           <Link href={`/article/${article.id}`}>{article.title}</Link>
+         </h3>
+         <Separator className="mt-3" />
+      </div>
+    )
+  }
 
+  // Default variant
   return (
     <div>
       {showImage && (
