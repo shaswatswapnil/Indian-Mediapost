@@ -3,12 +3,47 @@ import { Separator } from "../ui/separator";
 
 export function Footer() {
   const sections = [
-    { name: "NEWS", items: ["Home Page", "World", "U.S.", "Politics", "New York", "Business", "Tech", "Science", "Sports", "Obituaries", "Today's Paper", "Corrections"] },
-    { name: "OPINION", items: ["Today's Opinion", "Columnists", "Editorials", "Guest Essays", "Letters", "Sunday Opinion"] },
-    { name: "ARTS", items: ["Today's Arts", "Art & Design", "Books", "Dance", "Movies", "Music", "Pop Culture", "Television", "Theater", "Video: Arts"] },
-    { name: "LIVING", items: ["At Home", "Automotive", "Games", "Education", "Food", "Health", "Jobs", "Love", "Magazine", "Parenting", "Real Estate", "Style", "T Magazine", "Travel", "Wellness"] },
-    { name: "MORE", items: ["Reader Center", "The Athletic", "Wirecutter", "Cooking", "Headway", "Live Events", "The Learning Network", "Tools & Services", "Podcasts", "Multimedia", "Photography", "Video", "TimesMachine"] },
-    { name: "SUBSCRIBE", items: ["Home Delivery", "Digital Subscriptions", "Games", "Cooking", "Email Newsletters", "Corporate Subscriptions", "Education Rate"] },
+    { 
+      name: "News", 
+      items: [
+        { name: 'Top News', href: '/' },
+        { name: 'International', href: '/category/world' },
+        { name: 'National', href: '/category/national' },
+        { name: 'State', href: '/category/state' },
+        { name: 'Politics', href: '/category/politics' },
+      ]
+    },
+    {
+      name: "Opinion",
+      items: [
+        { name: 'Views and Analysis', href: '/category/opinion' },
+      ]
+    },
+    { 
+      name: "Business & Tech", 
+      items: [
+        { name: 'Business', href: '/category/business' },
+        { name: 'Technology', href: '/category/technology' },
+      ] 
+    },
+    { 
+      name: "Life & Arts", 
+      items: [
+        { name: 'Sports', href: '/category/sports' },
+        { name: 'Film', href: '/category/film' },
+        { name: 'Lifestyle', href: '/category/lifestyle' },
+        { name: 'Health', href: '/category/health' },
+      ] 
+    },
+    { 
+      name: "More", 
+      items: [
+        { name: 'Bureaucracy', href: '/category/bureaucracy' },
+        { name: 'IMP Original', href: '/category/original' },
+        { name: 'Original Videos', href: '/' },
+        { name: 'Viral Videos', href: '/' },
+      ] 
+    },
   ];
 
   return (
@@ -19,13 +54,13 @@ export function Footer() {
             The Indian Mediapost
           </Link>
         </div>
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 text-sm mb-8">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 text-sm mb-8">
             {sections.map(section => (
                 <div key={section.name}>
-                    <h3 className="font-bold mb-2">{section.name}</h3>
+                    <h3 className="font-bold mb-2 uppercase">{section.name}</h3>
                     <ul className="space-y-2 text-muted-foreground">
                         {section.items.map(item => (
-                            <li key={item}><Link href="/" className="hover:underline">{item}</Link></li>
+                            <li key={item.name}><Link href={item.href} className="hover:underline">{item.name}</Link></li>
                         ))}
                     </ul>
                 </div>
