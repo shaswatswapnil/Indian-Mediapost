@@ -55,6 +55,12 @@
       "imageHint": "voting ballot"
     },
     {
+      "id": "urban-development",
+      "description": "An aerial view of a sprawling cityscape.",
+      "imageUrl": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx1cmJhbiUyMGRldmVsb3BtZW50fGVufDB8fHx8MTc3MjkwMzAwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cityscape aerial"
+    },
+    {
       "id": "parliament-debate",
       "description": "Interior of a parliament during a heated debate.",
       "imageUrl": "https://images.unsplash.com/photo-1742252306330-453455bd7526?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYXJsaWFtZW50JTIwZGViYXRlfGVufDB8fHx8MTc3MDAxMDAyMnww&ixlib=rb-4.1.0&q=80&w=1080",
@@ -341,6 +347,66 @@
       "description": "A Formula 1 car speeding down a race track.",
       "imageUrl": "https://images.unsplash.com/photo-1588665798933-2a6d7f4339e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmb3JtdWxhJTIwb25lfGVufDB8fHx8MTc3MjkwMjM3MXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "formula one"
+    },
+    {
+      "id": "food-crisis",
+      "description": "Empty shelves in a grocery store.",
+      "imageUrl": "https://images.unsplash.com/photo-1650638368159-86da9b5b9557?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmb29kJTIwc2hvcnRhZ2V8ZW58MHx8fHwxNzMyMTAxMjAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "food shortage"
+    },
+    {
+      "id": "digital-literacy",
+      "description": "An elderly person learning to use a computer.",
+      "imageUrl": "https://images.unsplash.com/photo-1516321497487-e288fb19713f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkaWdpdGFsJTIwbGl0ZXJhY3l8ZW58MHx8fHwxNzMyMTAxMjMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital literacy"
+    },
+    {
+      "id": "gig-economy",
+      "description": "A person working on a laptop in a cafe.",
+      "imageUrl": "https://images.unsplash.com/photo-1518655048521-f130df041f66?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnaWclMjBlY29ub215fGVufDB8fHx8MTczMjEwMTI2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "remote work"
+    },
+    {
+      "id": "quantum-computer",
+      "description": "An abstract image representing quantum computing concepts.",
+      "imageUrl": "https://images.unsplash.com/photo-1635070042421-ab2b5a198533?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxxdWFudHVtJTIwY29tcHV0aW5nfGVufDB8fHx8MTczMjEwMTI5MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "quantum computing"
+    },
+    {
+      "id": "javelin-throw",
+      "description": "A close up of a javelin.",
+      "imageUrl": "https://images.unsplash.com/photo-1632733935293-68a1563a6f44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxqYXZlbGlufGVufDB8fHx8MTczMjEwMTMyMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "javelin sport"
+    },
+    {
+      "id": "ai-healthcare",
+      "description": "A brain scan with AI overlays.",
+      "imageUrl": "https://images.unsplash.com/photo-1526253736537-8321b1904124?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhaSUyMGhlYWx0aGNhcmV8ZW58MHx8fHwxNzMyMTAxMzUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ai healthcare"
+    },
+    {
+      "id": "cinema-projector",
+      "description": "A modern cinema hall with red seats.",
+      "imageUrl": "https://images.unsplash.com/photo-1489599849927-2ee91e5a4e62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaW5lbWF8ZW58MHx8fHwxNzMyMTAxMzgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cinema seats"
+    },
+    {
+      "id": "vinyl-record",
+      "description": "A collection of vinyl records on a shelf.",
+      "imageUrl": "https://images.unsplash.com/photo-1549421213-94142f1441b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2aW55bCUyMHJlY29yZHMlMjBzaGVsZnxlbnwwfHx8fDE3MzIxMDE0MTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vinyl records"
+    },
+    {
+      "id": "office-burnout",
+      "description": "An empty office late at night.",
+      "imageUrl": "https://images.unsplash.com/photo-1573496546039-4464c18b87c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxvZmZpY2UlMjBhdCUyMG5pZ2h0fGVufDB8fHx8MTczMjEwMTQ0MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "office night"
+    },
+    {
+      "id": "solar-panels-india",
+      "description": "A small solar panel on a rooftop in a rural Indian village.",
+      "imageUrl": "https://images.unsplash.com/photo-1620786523493-247547d8961c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb2xhciUyMHBhbmVsJTIwaW5kaWElMjBydXJhbHxlbnwwfHx8fDE3MzIxMDE0NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "solar panel"
     },
     {
       "id": "food-crisis-2",
