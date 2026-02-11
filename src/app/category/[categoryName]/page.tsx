@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 import { ArticleCard } from '@/components/article-card';
-import { allCategories } from '@/components/layout/header';
+import { allCategories } from '@/lib/categories';
 
 // Helper to format category name for display
 function getCategoryName(slug: string): string {

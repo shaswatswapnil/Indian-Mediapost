@@ -17,8 +17,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        body: ['Roboto', 'sans-serif'],
-        headline: ['Playfair Display', 'serif'],
+        body: ['"Libre Franklin"', 'sans-serif'],
+        headline: ['"Source Serif 4"', 'serif'],
         code: ['monospace'],
       },
       colors: {

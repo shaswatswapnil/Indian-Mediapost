@@ -6,7 +6,7 @@ import { Separator } from './ui/separator';
 
 type ArticleCardProps = {
   article: Article;
-  variant?: 'default' | 'horizontal' | 'small' | 'minimal';
+  variant?: 'default' | 'horizontal' | 'small' | 'minimal' | 'compact';
   showImage?: boolean;
 };
 
@@ -15,61 +15,114 @@ export function ArticleCard({ article, variant = 'default', showImage = true }: 
 
   if (variant === 'horizontal') {
     return (
-      <div className="flex gap-4">
-        <div className="flex-1">
-          <h3 className="font-headline text-lg font-bold hover:underline">
+      <div className="flex flex-col gap-4 sm:flex-row">
+        <div className="flex-1 space-y-2">
+          <p className="text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
+            {article.category}
+          </p>
+          <h3 className="font-headline text-lg font-bold leading-snug hover:underline">
             <Link href={`/article/${article.id}`}>{article.title}</Link>
           </h3>
-          <p className="mt-1 text-sm text-muted-foreground line-clamp-2">{article.content}</p>
-          <p className="mt-2 text-xs text-muted-foreground">{article.author}</p>
+          <p className="text-sm text-muted-foreground line-clamp-2">{article.content}</p>
+          <p className="text-xs text-muted-foreground">By {article.author}</p>
         </div>
         {showImage && (
-          <div className="relative h-24 w-24 flex-shrink-0 md:w-32">
-            <Image src={url} alt={article.title} fill className="object-cover" data-ai-hint={hint} sizes="128px" />
+          <div className="relative h-36 w-full flex-shrink-0 sm:h-24 sm:w-24 md:w-32">
+            <Image
+              src={url}
+              alt={article.title}
+              fill
+              className="object-cover"
+              data-ai-hint={hint}
+              sizes="(max-width: 640px) 100vw, 128px"
+            />
           </div>
         )}
       </div>
     );
   }
-  
+
   if (variant === 'small') {
-     return (
-        <div>
-            <h3 className="font-headline text-md font-bold hover:underline leading-tight">
-              <Link href={`/article/${article.id}`}>{article.title}</Link>
-            </h3>
-            <p className="mt-1 text-sm text-muted-foreground line-clamp-2">{article.content}</p>
-            <Separator className="mt-3" />
-        </div>
-     );
-  }
-  
-  if (variant === 'minimal') {
     return (
-      <div>
-         <p className="text-sm font-semibold">{article.author}</p>
-         <h3 className="font-headline text-lg font-bold hover:underline">
-           <Link href={`/article/${article.id}`}>{article.title}</Link>
-         </h3>
-         <Separator className="mt-3" />
+      <div className="space-y-2">
+        <p className="text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
+          {article.category}
+        </p>
+        <h3 className="font-headline text-base font-bold leading-tight hover:underline">
+          <Link href={`/article/${article.id}`}>{article.title}</Link>
+        </h3>
+        <p className="text-xs text-muted-foreground line-clamp-2">{article.content}</p>
+        <Separator className="mt-3" />
       </div>
-    )
+    );
   }
 
-  // Default variant
+  if (variant === 'minimal') {
+    return (
+      <div className="space-y-2">
+        <p className="text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
+          {article.author}
+        </p>
+        <h3 className="font-headline text-lg font-bold leading-snug hover:underline">
+          <Link href={`/article/${article.id}`}>{article.title}</Link>
+        </h3>
+        <Separator className="mt-3" />
+      </div>
+    );
+  }
+
+  if (variant === 'compact') {
+    return (
+      <div className="flex gap-3">
+        {showImage && (
+          <div className="relative h-14 w-14 flex-shrink-0 sm:h-16 sm:w-16">
+            <Image
+              src={url}
+              alt={article.title}
+              fill
+              className="object-cover"
+              data-ai-hint={hint}
+              sizes="(max-width: 640px) 56px, 64px"
+            />
+          </div>
+        )}
+        <div className="space-y-1">
+          <p className="text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
+            {article.category}
+          </p>
+          <h3 className="font-headline text-sm font-semibold leading-snug hover:underline">
+            <Link href={`/article/${article.id}`}>{article.title}</Link>
+          </h3>
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div>
       {showImage && (
         <div className="relative mb-2 h-48 w-full">
           <Link href={`/article/${article.id}`}>
-            <Image src={url} alt={article.title} fill className="object-cover" data-ai-hint={hint} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"/>
+            <Image
+              src={url}
+              alt={article.title}
+              fill
+              className="object-cover"
+              data-ai-hint={hint}
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+            />
           </Link>
         </div>
       )}
-      <h3 className="font-headline text-xl font-bold hover:underline leading-tight">
+      <p className="text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
+        {article.category}
+      </p>
+      <h3 className="font-headline text-xl font-bold leading-tight hover:underline">
         <Link href={`/article/${article.id}`}>{article.title}</Link>
       </h3>
-      <p className="mt-2 text-xs text-muted-foreground">{new Date(article.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric' })}</p>
+      <p className="mt-2 text-xs text-muted-foreground">
+        {new Date(article.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric' })}
+      </p>
     </div>
   );
 }
