@@ -51,8 +51,15 @@ export function Footer() {
     <footer className="mt-12 border-t bg-white">
       <div className="container mx-auto px-4 py-8 md:px-6">
         <div className="text-center mb-6 border-b pb-6">
-          <Link href="/" className="font-headline text-3xl font-black tracking-tighter">
-            The Indian Mediapost
+          <Link href="/" className="inline-flex items-center justify-center">
+            <Image
+              src="/branding/logo1.jpeg"
+              alt="The Indian Mediapost"
+              width={420}
+              height={110}
+              sizes="(max-width: 768px) 220px, 320px"
+              className="h-auto w-[220px] md:w-[320px] mix-blend-multiply"
+            />
           </Link>
           <div className="mt-4 flex flex-wrap items-center justify-center gap-4 text-muted-foreground">
             <a href="tel:+911112223333" aria-label="Call">
@@ -91,22 +98,9 @@ export function Footer() {
             ))}
         </div>
         <Separator />
-        <div className="pt-4 text-center text-xs text-muted-foreground">
-          <div className="flex flex-wrap justify-center gap-x-4 gap-y-2">
+        <div className="pt-4 text-xs text-muted-foreground">
+          <div className="flex justify-end">
             <span>&copy; {new Date().getFullYear()} The Indian Mediapost Company</span>
-            <Link href="/" className="hover:underline">NYTCo</Link>
-            <Link href="/" className="hover:underline">Contact Us</Link>
-            <Link href="/" className="hover:underline">Accessibility</Link>
-            <Link href="/" className="hover:underline">Work with us</Link>
-            <Link href="/" className="hover:underline">Advertise</Link>
-            <Link href="/" className="hover:underline">T Brand Studio</Link>
-            <Link href="/" className="hover:underline">Your Ad Choices</Link>
-            <Link href="/" className="hover:underline">Privacy Policy</Link>
-            <Link href="/" className="hover:underline">Terms of Service</Link>
-            <Link href="/" className="hover:underline">Terms of Sale</Link>
-            <Link href="/" className="hover:underline">Site Map</Link>
-            <Link href="/" className="hover:underline">Help</Link>
-            <Link href="/" className="hover:underline">Subscriptions</Link>
           </div>
         </div>
       </div>

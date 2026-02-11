@@ -3,6 +3,7 @@ import { Footer } from '@/components/layout/footer';
 import { Header } from '@/components/layout/header';
 import { articles } from '@/lib/data';
 import { Separator } from '@/components/ui/separator';
+import { FeaturedCarousel } from '@/components/featured-carousel';
 import Image from 'next/image';
 import Link from 'next/link';
 import { getImageData } from '@/lib/utils';
@@ -31,6 +32,11 @@ export default function Home() {
   const filmArticles = articles.filter(a => a.category === 'Film').slice(0, 4);
   const lifestyleHealthArticles = articles.filter(a => ['Lifestyle', 'Health'].includes(a.category)).slice(0, 4);
 
+  const sectionHeadingClass =
+    "font-headline text-2xl font-bold tracking-tight sm:text-3xl relative inline-block pb-1 after:absolute after:left-0 after:bottom-0 after:h-[3px] after:w-12 after:bg-primary after:content-['']";
+  const sectionLabelClass =
+    "inline-flex items-center rounded-full border border-primary/40 bg-accent px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.25em] text-foreground";
+
   const { url: mainStoryImageUrl, hint: mainStoryImageHint } = getImageData(mainStory.imageId);
 
   return (
@@ -40,13 +46,11 @@ export default function Home() {
         <section className="border-b-2 border-black pb-6 sm:pb-8">
           <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
             <div className="order-2 space-y-4 lg:order-none lg:col-span-3">
-              <div className="text-[11px] font-semibold uppercase tracking-[0.2em] text-muted-foreground">
-                Top News
-              </div>
+              <div className={sectionLabelClass}>Top News</div>
               <div className="divide-y divide-border">
                 {topNews.map(article => (
                   <div key={article.id} className="py-4">
-                    <ArticleCard article={article} variant="horizontal" showImage={true} />
+                    <ArticleCard article={article} variant="horizontal" showImage={true} imageFirst={true} />
                   </div>
                 ))}
               </div>
@@ -83,9 +87,7 @@ export default function Home() {
             </div>
 
             <div className="order-3 space-y-4 lg:order-none lg:col-span-3">
-              <div className="text-[11px] font-semibold uppercase tracking-[0.2em] text-muted-foreground">
-                Latest
-              </div>
+              <div className={sectionLabelClass}>Latest</div>
               <div className="divide-y divide-border">
                 {latestUpdates.map(article => (
                   <div key={article.id} className="py-3">
@@ -97,28 +99,20 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="border-b py-6 sm:py-8">
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {featuredStories.map((article, index) => (
-              <div key={article.id} className={`space-y-3 ${index > 0 ? 'lg:border-l lg:border-border lg:pl-6' : ''}`}>
-                <ArticleCard article={article} showImage={true} variant="default" />
-              </div>
-            ))}
-          </div>
-        </section>
+        <FeaturedCarousel articles={featuredStories} />
 
         <section className="grid grid-cols-1 gap-10 py-6 sm:py-8 lg:grid-cols-12">
           <div className="space-y-10 lg:col-span-8">
             <div>
               <div className="flex items-end justify-between border-b-2 border-black pb-2">
-                <h2 className="font-headline text-2xl font-bold tracking-tight">National</h2>
+                <h2 className={sectionHeadingClass}>National</h2>
                 <Link href="/category/national" className="text-[11px] uppercase tracking-[0.2em] text-muted-foreground hover:underline">
                   See all
                 </Link>
               </div>
               <div className="mt-6 space-y-6">
                 {nationalArticles.map(article => (
-                  <ArticleCard key={article.id} article={article} variant="horizontal" showImage={true} />
+                  <ArticleCard key={article.id} article={article} variant="horizontal" showImage={true} imageFirst={true} />
                 ))}
               </div>
             </div>
@@ -127,14 +121,14 @@ export default function Home() {
 
             <div>
               <div className="flex items-end justify-between border-b-2 border-black pb-2">
-                <h2 className="font-headline text-2xl font-bold tracking-tight">International</h2>
+                <h2 className={sectionHeadingClass}>International</h2>
                 <Link href="/category/world" className="text-[11px] uppercase tracking-[0.2em] text-muted-foreground hover:underline">
                   See all
                 </Link>
               </div>
               <div className="mt-6 space-y-6">
                 {worldArticles.map(article => (
-                  <ArticleCard key={article.id} article={article} variant="horizontal" showImage={true} />
+                  <ArticleCard key={article.id} article={article} variant="horizontal" showImage={true} imageFirst={true} />
                 ))}
               </div>
             </div>
@@ -143,14 +137,14 @@ export default function Home() {
 
             <div>
               <div className="flex items-end justify-between border-b-2 border-black pb-2">
-                <h2 className="font-headline text-2xl font-bold tracking-tight">Business & Tech</h2>
+                <h2 className={sectionHeadingClass}>Business & Tech</h2>
                 <Link href="/category/business" className="text-[11px] uppercase tracking-[0.2em] text-muted-foreground hover:underline">
                   See all
                 </Link>
               </div>
               <div className="mt-6 space-y-6">
                 {businessTechArticles.map(article => (
-                  <ArticleCard key={article.id} article={article} variant="horizontal" showImage={true} />
+                  <ArticleCard key={article.id} article={article} variant="horizontal" showImage={true} imageFirst={true} />
                 ))}
               </div>
             </div>
@@ -159,7 +153,7 @@ export default function Home() {
 
             <div>
               <div className="flex items-end justify-between border-b-2 border-black pb-2">
-                <h2 className="font-headline text-2xl font-bold tracking-tight">Sports</h2>
+                <h2 className={sectionHeadingClass}>Sports</h2>
                 <Link href="/category/sports" className="text-[11px] uppercase tracking-[0.2em] text-muted-foreground hover:underline">
                   See all
                 </Link>
@@ -175,7 +169,7 @@ export default function Home() {
           <aside className="space-y-10 lg:col-span-4">
             <div>
               <div className="border-b-2 border-black pb-2">
-                <h2 className="font-headline text-2xl font-bold tracking-tight">Opinion</h2>
+                <h2 className={sectionHeadingClass}>Opinion</h2>
               </div>
               <div className="mt-6 space-y-6">
                 {opinionArticles.map(article => (
@@ -186,7 +180,7 @@ export default function Home() {
 
             <div>
               <div className="border-b-2 border-black pb-2">
-                <h2 className="font-headline text-2xl font-bold tracking-tight">Arts & Lifestyle</h2>
+                <h2 className={sectionHeadingClass}>Arts & Lifestyle</h2>
               </div>
               <div className="mt-6 space-y-6">
                 {artsLifestyleArticles.map(article => (
@@ -197,7 +191,7 @@ export default function Home() {
 
             <div>
               <div className="border-b-2 border-black pb-2">
-                <h2 className="font-headline text-2xl font-bold tracking-tight">Most Read</h2>
+                <h2 className={sectionHeadingClass}>Most Read</h2>
               </div>
               <ol className="mt-6 space-y-4">
                 {mostRead.map((article, index) => {
@@ -235,18 +229,35 @@ export default function Home() {
 
         <section className="border-t-2 border-black py-8 sm:py-10">
           <div className="mb-8 flex items-end justify-between">
-            <h2 className="font-headline text-2xl font-bold tracking-tight">State & Politics</h2>
+            <h2 className={sectionHeadingClass}>State & Politics</h2>
             <div className="text-[11px] uppercase tracking-[0.2em] text-muted-foreground">In Focus</div>
           </div>
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
             <div className="space-y-6">
               {stateArticles.map(article => (
-                <ArticleCard key={article.id} article={article} variant="horizontal" showImage={true} />
+                <ArticleCard key={article.id} article={article} variant="horizontal" showImage={true} imageFirst={true} />
               ))}
             </div>
             <div className="space-y-6">
               {politicsArticles.map(article => (
-                <ArticleCard key={article.id} article={article} variant="horizontal" showImage={true} />
+                <ArticleCard key={article.id} article={article} variant="horizontal" showImage={true} imageFirst={true} />
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section
+          className="border-t py-8 sm:py-10 relative left-1/2 right-1/2 -mx-[50vw] w-screen"
+          style={{ backgroundColor: '#F2A12B' }}
+        >
+          <div className="container mx-auto px-4 md:px-6">
+            <div className="mb-8 flex items-end justify-between">
+              <h2 className={sectionHeadingClass}>Investigations & Originals</h2>
+              <div className="text-[11px] uppercase tracking-[0.2em] text-foreground/80">Deep Dive</div>
+            </div>
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
+              {originalArticles.map(article => (
+                <ArticleCard key={article.id} article={article} showImage={true} />
               ))}
             </div>
           </div>
@@ -254,19 +265,7 @@ export default function Home() {
 
         <section className="border-t py-8 sm:py-10">
           <div className="mb-8 flex items-end justify-between">
-            <h2 className="font-headline text-2xl font-bold tracking-tight">Investigations & Originals</h2>
-            <div className="text-[11px] uppercase tracking-[0.2em] text-muted-foreground">Deep Dive</div>
-          </div>
-          <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
-            {originalArticles.map(article => (
-              <ArticleCard key={article.id} article={article} showImage={true} />
-            ))}
-          </div>
-        </section>
-
-        <section className="border-t py-8 sm:py-10">
-          <div className="mb-8 flex items-end justify-between">
-            <h2 className="font-headline text-2xl font-bold tracking-tight">Bureaucracy Watch</h2>
+            <h2 className={sectionHeadingClass}>Bureaucracy Watch</h2>
             <div className="text-[11px] uppercase tracking-[0.2em] text-muted-foreground">Explainer</div>
           </div>
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
@@ -278,7 +277,7 @@ export default function Home() {
 
         <section className="border-t py-8 sm:py-10">
           <div className="mb-8 flex items-end justify-between">
-            <h2 className="font-headline text-2xl font-bold tracking-tight">Film, Lifestyle & Health</h2>
+            <h2 className={sectionHeadingClass}>Film, Lifestyle & Health</h2>
             <div className="text-[11px] uppercase tracking-[0.2em] text-muted-foreground">Culture</div>
           </div>
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
@@ -289,7 +288,7 @@ export default function Home() {
             </div>
             <div className="space-y-6">
               {lifestyleHealthArticles.map(article => (
-                <ArticleCard key={article.id} article={article} variant="horizontal" showImage={true} />
+                <ArticleCard key={article.id} article={article} variant="horizontal" showImage={true} imageFirst={true} />
               ))}
             </div>
           </div>

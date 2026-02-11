@@ -8,36 +8,44 @@ type ArticleCardProps = {
   article: Article;
   variant?: 'default' | 'horizontal' | 'small' | 'minimal' | 'compact';
   showImage?: boolean;
+  imageFirst?: boolean;
 };
 
-export function ArticleCard({ article, variant = 'default', showImage = true }: ArticleCardProps) {
+export function ArticleCard({
+  article,
+  variant = 'default',
+  showImage = true,
+  imageFirst = false,
+}: ArticleCardProps) {
   const { url, hint } = getImageData(article.imageId);
+  const metaLabelClass =
+    "inline-flex items-center rounded-full border border-primary/35 bg-accent px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.2em] text-muted-foreground";
 
   if (variant === 'horizontal') {
     return (
       <div className="flex flex-col gap-4 sm:flex-row">
-        <div className="flex-1 space-y-2">
-          <p className="text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
-            {article.category}
-          </p>
+        {showImage && (
+          <div className={imageFirst ? 'order-1' : 'order-2'}>
+            <div className="relative h-36 w-full flex-shrink-0 sm:h-24 sm:w-24 md:w-32">
+              <Image
+                src={url}
+                alt={article.title}
+                fill
+                className="object-cover"
+                data-ai-hint={hint}
+                sizes="(max-width: 640px) 100vw, 128px"
+              />
+            </div>
+          </div>
+        )}
+        <div className={`flex-1 space-y-2 ${imageFirst ? 'order-2' : 'order-1'}`}>
+          <p className={metaLabelClass}>{article.category}</p>
           <h3 className="font-headline text-lg font-bold leading-snug hover:underline">
             <Link href={`/article/${article.id}`}>{article.title}</Link>
           </h3>
           <p className="text-sm text-muted-foreground line-clamp-2">{article.content}</p>
           <p className="text-xs text-muted-foreground">By {article.author}</p>
         </div>
-        {showImage && (
-          <div className="relative h-36 w-full flex-shrink-0 sm:h-24 sm:w-24 md:w-32">
-            <Image
-              src={url}
-              alt={article.title}
-              fill
-              className="object-cover"
-              data-ai-hint={hint}
-              sizes="(max-width: 640px) 100vw, 128px"
-            />
-          </div>
-        )}
       </div>
     );
   }
@@ -45,9 +53,7 @@ export function ArticleCard({ article, variant = 'default', showImage = true }: 
   if (variant === 'small') {
     return (
       <div className="space-y-2">
-        <p className="text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
-          {article.category}
-        </p>
+        <p className={metaLabelClass}>{article.category}</p>
         <h3 className="font-headline text-base font-bold leading-tight hover:underline">
           <Link href={`/article/${article.id}`}>{article.title}</Link>
         </h3>
@@ -60,9 +66,7 @@ export function ArticleCard({ article, variant = 'default', showImage = true }: 
   if (variant === 'minimal') {
     return (
       <div className="space-y-2">
-        <p className="text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
-          {article.author}
-        </p>
+        <p className={metaLabelClass}>{article.author}</p>
         <h3 className="font-headline text-lg font-bold leading-snug hover:underline">
           <Link href={`/article/${article.id}`}>{article.title}</Link>
         </h3>
@@ -87,9 +91,7 @@ export function ArticleCard({ article, variant = 'default', showImage = true }: 
           </div>
         )}
         <div className="space-y-1">
-          <p className="text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
-            {article.category}
-          </p>
+          <p className={metaLabelClass}>{article.category}</p>
           <h3 className="font-headline text-sm font-semibold leading-snug hover:underline">
             <Link href={`/article/${article.id}`}>{article.title}</Link>
           </h3>
@@ -114,9 +116,7 @@ export function ArticleCard({ article, variant = 'default', showImage = true }: 
           </Link>
         </div>
       )}
-      <p className="text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
-        {article.category}
-      </p>
+      <p className={metaLabelClass}>{article.category}</p>
       <h3 className="font-headline text-xl font-bold leading-tight hover:underline">
         <Link href={`/article/${article.id}`}>{article.title}</Link>
       </h3>
