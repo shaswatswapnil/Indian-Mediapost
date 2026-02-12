@@ -37,8 +37,6 @@ export default function Home() {
   const sectionLabelClass =
     "inline-flex items-center rounded-full border border-primary/40 bg-accent px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.25em] text-foreground";
 
-  const { url: mainStoryImageUrl, hint: mainStoryImageHint } = getImageData(mainStory.imageId);
-
   return (
     <div className="flex min-h-screen flex-col">
       <Header />
@@ -56,37 +54,67 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="order-1 lg:order-none lg:col-span-6 lg:border-x lg:border-border lg:px-6">
-              <Link href={`/article/${mainStory.id}`}>
-                <div className="relative h-56 w-full sm:h-80 lg:h-96">
-                  <Image
-                    src={mainStoryImageUrl}
-                    alt={mainStory.title}
-                    fill
-                    className="object-cover"
-                    data-ai-hint={mainStoryImageHint}
-                    priority
-                    sizes="(max-width: 1024px) 100vw, 60vw"
-                  />
+            <div className="order-1 lg:order-none lg:col-span-7 lg:border-x lg:border-border lg:px-8">
+              <div className="rounded-3xl border border-border bg-neutral-50/90 p-4 shadow-[0_30px_80px_-50px_rgba(15,23,42,0.6)] sm:p-6">
+                <div className="relative w-full overflow-hidden rounded-2xl bg-black">
+                  <div className="aspect-video">
+                    <video
+                      className="h-full w-full object-cover"
+                      controls
+                      preload="metadata"
+                      playsInline
+                    >
+                      <source src="/video/interview.mp4" type="video/mp4" />
+                    </video>
+                  </div>
                 </div>
-              </Link>
-              <div className="mt-4 space-y-3">
-                <p className="text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
-                  {mainStory.category}
-                </p>
-                <h2 className="font-headline text-3xl font-bold leading-tight md:text-4xl">
-                  <Link href={`/article/${mainStory.id}`} className="hover:underline">
-                    {mainStory.title}
-                  </Link>
-                </h2>
-                <p className="text-base text-muted-foreground line-clamp-3">
-                  {mainStory.content}
-                </p>
-                <p className="text-xs text-muted-foreground">By {mainStory.author}</p>
+                <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+                  <div>
+                    <p className="text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
+                      Main Video
+                    </p>
+                    <h2 className="font-headline text-3xl font-bold leading-tight md:text-4xl">
+                      Parliament Passes Controversial Digital Security Bill
+                    </h2>
+                  </div>
+                  <div className="inline-flex items-center gap-2 rounded-full border border-border bg-white px-3 py-1 text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
+                    Now Playing
+                  </div>
+                </div>
+                <div className="mt-4 grid grid-cols-2 gap-5">
+                  {[
+                    { src: '/video/video1.mp4', label: 'Interview Highlights' },
+                    { src: '/video/video.mp4', label: 'Committee Briefing' },
+                    { src: '/video/interview.mp4', label: 'Floor Debate' },
+                    { src: '/video/video.mp4', label: 'Public Reaction' },
+                  ].map(video => (
+                    <div
+                      key={video.label}
+                      className="group relative overflow-hidden rounded-2xl border border-border bg-white shadow-[0_18px_40px_-28px_rgba(15,23,42,0.6)]"
+                    >
+                      <div className="relative w-full">
+                        <div className="aspect-video">
+                          <video
+                            className="h-full w-full object-cover"
+                            controls
+                            preload="metadata"
+                            playsInline
+                          >
+                            <source src={video.src} type="video/mp4" />
+                          </video>
+                        </div>
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent opacity-70" />
+                      </div>
+                      <div className="px-3 py-2">
+                        <p className="text-xs font-semibold text-foreground line-clamp-2">{video.label}</p>
+                      </div>
+                    </div>
+                  ))}
+                </div>
               </div>
             </div>
 
-            <div className="order-3 space-y-4 lg:order-none lg:col-span-3">
+            <div className="order-3 space-y-4 lg:order-none lg:col-span-2">
               <div className={sectionLabelClass}>Latest</div>
               <div className="divide-y divide-border">
                 {latestUpdates.map(article => (

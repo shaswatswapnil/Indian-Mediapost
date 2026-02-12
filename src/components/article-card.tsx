@@ -23,7 +23,7 @@ export function ArticleCard({
 
   if (variant === 'horizontal') {
     return (
-      <div className="flex flex-col gap-4 sm:flex-row">
+      <div className="flex flex-col gap-4 font-bold sm:flex-row">
         {showImage && (
           <div className={imageFirst ? 'order-1' : 'order-2'}>
             <div className="relative h-36 w-full flex-shrink-0 sm:h-24 sm:w-24 md:w-32">
@@ -52,7 +52,7 @@ export function ArticleCard({
 
   if (variant === 'small') {
     return (
-      <div className="space-y-2">
+      <div className="space-y-2 font-bold">
         <p className={metaLabelClass}>{article.category}</p>
         <h3 className="font-headline text-base font-bold leading-tight hover:underline">
           <Link href={`/article/${article.id}`}>{article.title}</Link>
@@ -65,7 +65,7 @@ export function ArticleCard({
 
   if (variant === 'minimal') {
     return (
-      <div className="space-y-2">
+      <div className="space-y-2 font-bold">
         <p className={metaLabelClass}>{article.author}</p>
         <h3 className="font-headline text-lg font-bold leading-snug hover:underline">
           <Link href={`/article/${article.id}`}>{article.title}</Link>
@@ -77,7 +77,7 @@ export function ArticleCard({
 
   if (variant === 'compact') {
     return (
-      <div className="flex gap-3">
+      <div className="flex gap-3 font-bold">
         {showImage && (
           <div className="relative h-14 w-14 flex-shrink-0 sm:h-16 sm:w-16">
             <Image
@@ -101,7 +101,7 @@ export function ArticleCard({
   }
 
   return (
-    <div>
+    <div className="font-bold">
       {showImage && (
         <div className="relative mb-2 h-48 w-full">
           <Link href={`/article/${article.id}`}>
