@@ -27,7 +27,7 @@ export function VideoStage({ videos }: { videos: Video[] }) {
 
   return (
     <div>
-      <div className="group relative overflow-hidden bg-black ring-1 ring-border">
+      <div className="group relative overflow-hidden bg-black">
         <video
           key={active.src}
           ref={videoRef}
@@ -67,7 +67,7 @@ export function VideoStage({ videos }: { videos: Video[] }) {
                   onClick={() => select(index)}
                   aria-current={isActive || undefined}
                   className={cn(
-                    'flex w-full items-center gap-3 border-l-4 bg-card p-2 text-left transition-colors hover:bg-accent',
+                    'flex w-full items-center gap-3 border-l-4 bg-secondary p-2 text-left transition-colors hover:bg-accent',
                     isActive ? 'border-brand' : 'border-transparent',
                   )}
                 >

@@ -29,7 +29,7 @@
     --radius: 0rem;
   }
 
-  /* Also applied to single sections (header, top stage, footer) that are dark in both themes. */
+  /* Also applied to single sections (Originals, footer) that are dark in both themes. */
   .dark {
     --background: 240 5% 5%;
     --foreground: 240 5% 96%;

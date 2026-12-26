@@ -65,7 +65,7 @@ export default function Home() {
     <div className="flex min-h-screen flex-col">
       <Header />
       <main className="flex-1 space-y-14 sm:space-y-20">
-        <div className="dark bg-background pb-10 pt-6 text-foreground sm:pb-14">
+        <div className="pt-6 sm:pt-8">
           <div className="container mx-auto grid gap-10 px-4 md:grid-cols-2 md:px-6 lg:grid-cols-12 lg:gap-8">
             <article id="videos" className="scroll-mt-16 md:col-span-2 lg:order-2 lg:col-span-6">
               <VideoStage videos={videos} />
