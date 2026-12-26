@@ -60,7 +60,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
           <article>
             <Link
               href={categoryHref}
-              className="inline-block border-b-2 border-primary pb-0.5 text-sm font-bold uppercase tracking-wider hover:border-foreground"
+              className="inline-block text-sm font-bold uppercase tracking-wide text-primary hover:underline"
             >
               {article.category}
             </Link>
@@ -122,7 +122,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {relatedArticles.map(related => (
-                <ArticleCard key={related.id} article={related} variant="default" showImage={true} />
+                <ArticleCard key={related.id} article={related} showCategory={false} />
               ))}
             </div>
           </aside>

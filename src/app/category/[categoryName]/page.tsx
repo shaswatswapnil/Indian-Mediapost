@@ -42,7 +42,7 @@ export default function CategoryPage({ params }: { params: { categoryName: strin
                 </h1>
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
                     {categoryArticles.map((article) => (
-                        <ArticleCard key={article.id} article={article} showImage={true} />
+                        <ArticleCard key={article.id} article={article} showCategory={false} />
                     ))}
                 </div>
             </main>

@@ -5,24 +5,25 @@
 @layer base {
   :root {
     --background: 0 0% 100%;
-    --foreground: 20 20% 12%;
+    --foreground: 0 0% 7%;
     --card: 0 0% 100%;
-    --card-foreground: 20 20% 12%;
+    --card-foreground: 0 0% 7%;
     --popover: 0 0% 100%;
-    --popover-foreground: 20 20% 12%;
-    --primary: 36 100% 55%;
-    --primary-foreground: 20 20% 12%;
-    --secondary: 36 70% 95%;
-    --secondary-foreground: 20 20% 12%;
-    --muted: 36 40% 92%;
-    --muted-foreground: 24 12% 40%;
-    --accent: 36 100% 94%;
-    --accent-foreground: 20 20% 12%;
+    --popover-foreground: 0 0% 7%;
+    --primary: 0 100% 41%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 7%;
+    --highlight: 36 89% 56%;
+    --muted: 0 0% 94%;
+    --muted-foreground: 0 0% 35%;
+    --accent: 0 0% 95%;
+    --accent-foreground: 0 0% 7%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 36 60% 80%;
-    --input: 36 50% 88%;
-    --ring: 36 100% 55%;
+    --border: 0 0% 85%;
+    --input: 0 0% 80%;
+    --ring: 0 100% 41%;
     --radius: 0rem;
   }
 }
@@ -33,35 +34,5 @@
   }
   body {
     @apply bg-background text-foreground;
-  }
-}
-
-@keyframes ticker-marquee {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
-}
-
-.ticker-track {
-  width: max-content;
-  animation: ticker-marquee 28s linear infinite;
-}
-
-.ticker-track[data-paused='true'],
-.ticker:hover .ticker-track,
-.ticker:focus-within .ticker-track {
-  animation-play-state: paused;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .ticker {
-    overflow-x: auto;
-  }
-
-  .ticker-track {
-    animation: none;
   }
 }

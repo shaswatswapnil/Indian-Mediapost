@@ -18,3 +18,12 @@ export function getSummaryAndBody(article: Article): { summary: string | null; b
 export function getReadingMinutes(content: string): number {
   return Math.max(1, Math.round(content.trim().split(/\s+/).length / WORDS_PER_MINUTE));
 }
+
+export function formatShortDate(date: string): string {
+  return new Date(date).toLocaleDateString('en-US', {
+    year: 'numeric',
+    month: 'short',
+    day: 'numeric',
+    timeZone: 'UTC',
+  });
+}

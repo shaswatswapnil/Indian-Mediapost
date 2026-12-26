@@ -49,7 +49,7 @@ export function Footer() {
   ];
 
   return (
-    <footer className="mt-12 border-t bg-white">
+    <footer className="mt-14 border-t-4 border-foreground bg-white">
       <div className="container mx-auto px-4 py-8 md:px-6">
         <div className="text-center mb-6 border-b pb-6">
           <Link href="/" className="inline-flex items-center justify-center">

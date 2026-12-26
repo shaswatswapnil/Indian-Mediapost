@@ -1,130 +1,119 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import type { Article } from '@/lib/types';
-import { getImageData } from '@/lib/utils';
-import { Separator } from './ui/separator';
+import { formatShortDate, getSummaryAndBody } from '@/lib/article';
+import { cn, getImageData } from '@/lib/utils';
 
 type ArticleCardProps = {
   article: Article;
-  variant?: 'default' | 'horizontal' | 'small' | 'minimal' | 'compact';
-  showImage?: boolean;
-  imageFirst?: boolean;
-  imageClassName?: string;
+  /** default: image on top. lead: larger, with summary. text: headline only. opinion: author first. */
+  variant?: 'default' | 'lead' | 'text' | 'opinion';
+  /** Lead only: image beside the text from the md breakpoint up. */
+  horizontal?: boolean;
+  /** Lead only: small thumbnail and no summary on phones, to keep long pages short. */
+  compactOnPhone?: boolean;
+  showCategory?: boolean;
 };
+
+function CardImage({ article, sizes, className }: { article: Article; sizes: string; className?: string }) {
+  const { url, hint } = getImageData(article.imageId);
+
+  // The headline next to it is the real link, so this one is skipped by keyboards and screen readers.
+  return (
+    <Link
+      href={`/article/${article.id}`}
+      tabIndex={-1}
+      aria-hidden
+      className={cn('relative block aspect-[3/2] w-full overflow-hidden bg-muted', className)}
+    >
+      <Image src={url} alt="" fill className="object-cover" data-ai-hint={hint} sizes={sizes} />
+    </Link>
+  );
+}
 
 export function ArticleCard({
   article,
   variant = 'default',
-  showImage = true,
-  imageFirst = false,
-  imageClassName = 'h-48',
+  horizontal = false,
+  compactOnPhone = false,
+  showCategory = true,
 }: ArticleCardProps) {
-  const { url, hint } = getImageData(article.imageId);
-  const metaLabelClass =
-    "inline-flex items-center rounded-full border border-primary/35 bg-accent px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.2em] text-muted-foreground";
+  const href = `/article/${article.id}`;
+  const date = (
+    <time dateTime={article.date} className="text-xs text-muted-foreground">
+      {formatShortDate(article.date)}
+    </time>
+  );
+  const category = showCategory && (
+    <p className="mb-1 text-xs font-bold uppercase tracking-wide text-primary">{article.category}</p>
+  );
 
-  if (variant === 'horizontal') {
+  if (variant === 'text') {
     return (
-      <div className="flex gap-4 font-bold">
-        {showImage && (
-          <div className={imageFirst ? 'order-1' : 'order-2'}>
-            <div className="relative h-24 w-24 flex-shrink-0 md:w-32">
-              <Image
-                src={url}
-                alt={article.title}
-                fill
-                className="object-cover"
-                data-ai-hint={hint}
-                sizes="128px"
-              />
-            </div>
-          </div>
-        )}
-        <div className={`flex-1 space-y-2 ${imageFirst ? 'order-2' : 'order-1'}`}>
-          <p className={metaLabelClass}>{article.category}</p>
-          <h3 className="font-headline text-lg font-bold leading-snug hover:underline">
-            <Link href={`/article/${article.id}`}>{article.title}</Link>
-          </h3>
-          <p className="text-sm text-muted-foreground line-clamp-2 max-sm:hidden">{article.content}</p>
-          <p className="text-xs text-muted-foreground">By {article.author}</p>
-        </div>
-      </div>
-    );
-  }
-
-  if (variant === 'small') {
-    return (
-      <div className="space-y-2 font-bold">
-        <p className={metaLabelClass}>{article.category}</p>
-        <h3 className="font-headline text-base font-bold leading-tight hover:underline">
-          <Link href={`/article/${article.id}`}>{article.title}</Link>
+      <div>
+        {category}
+        <h3 className="font-headline text-lg font-semibold leading-snug">
+          <Link href={href} className="hover:underline">{article.title}</Link>
         </h3>
-        <p className="text-xs text-muted-foreground line-clamp-2">{article.content}</p>
-        <Separator className="mt-3" />
+        <p className="mt-1">{date}</p>
       </div>
     );
   }
 
-  if (variant === 'minimal') {
+  if (variant === 'opinion') {
     return (
-      <div className="space-y-2 font-bold">
-        <p className={metaLabelClass}>{article.author}</p>
-        <h3 className="font-headline text-lg font-bold leading-snug hover:underline">
-          <Link href={`/article/${article.id}`}>{article.title}</Link>
+      <div className="border-t border-foreground/30 pt-3">
+        <p className="text-sm font-bold text-primary">{article.author}</p>
+        <h3 className="mt-1 font-headline text-xl font-semibold leading-snug">
+          <Link href={href} className="hover:underline">{article.title}</Link>
         </h3>
-        <Separator className="mt-3" />
+        <p className="mt-2">{date}</p>
       </div>
     );
   }
 
-  if (variant === 'compact') {
+  if (variant === 'lead') {
+    const summary = getSummaryAndBody(article).summary ?? article.content;
     return (
-      <div className="flex gap-3 font-bold">
-        {showImage && (
-          <div className="relative h-14 w-14 flex-shrink-0 sm:h-16 sm:w-16">
-            <Image
-              src={url}
-              alt={article.title}
-              fill
-              className="object-cover"
-              data-ai-hint={hint}
-              sizes="(max-width: 640px) 56px, 64px"
-            />
-          </div>
+      <div
+        className={cn(
+          horizontal && 'grid gap-4 md:grid-cols-2 md:gap-6',
+          compactOnPhone && 'max-sm:grid max-sm:grid-cols-[7rem_1fr] max-sm:items-start max-sm:gap-4',
         )}
-        <div className="space-y-1">
-          <p className={metaLabelClass}>{article.category}</p>
-          <h3 className="font-headline text-sm font-semibold leading-snug hover:underline">
-            <Link href={`/article/${article.id}`}>{article.title}</Link>
+      >
+        <CardImage
+          article={article}
+          sizes={horizontal ? '(max-width: 768px) 100vw, 450px' : '(max-width: 768px) 100vw, 50vw'}
+          className={cn(!horizontal && 'mb-3', compactOnPhone && 'max-sm:mb-0')}
+        />
+        <div>
+          {category}
+          <h3 className={cn(
+              'font-headline text-2xl font-bold leading-tight',
+              horizontal && 'md:text-3xl',
+              compactOnPhone && 'max-sm:text-lg max-sm:leading-snug',
+            )}>
+            <Link href={href} className="hover:underline">{article.title}</Link>
           </h3>
+          <p className={cn('mt-2 line-clamp-3 leading-relaxed text-muted-foreground', compactOnPhone && 'max-sm:hidden')}>
+            {summary}
+          </p>
+          <p className="mt-2 text-xs text-muted-foreground">
+            By {article.author} · {date}
+          </p>
         </div>
       </div>
     );
   }
 
   return (
-    <div className="font-bold">
-      {showImage && (
-        <div className={`relative mb-2 w-full ${imageClassName}`}>
-          <Link href={`/article/${article.id}`}>
-            <Image
-              src={url}
-              alt={article.title}
-              fill
-              className="object-cover"
-              data-ai-hint={hint}
-              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-            />
-          </Link>
-        </div>
-      )}
-      <p className={metaLabelClass}>{article.category}</p>
-      <h3 className="font-headline text-xl font-bold leading-tight hover:underline">
-        <Link href={`/article/${article.id}`}>{article.title}</Link>
+    <div>
+      <CardImage article={article} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" className="mb-3" />
+      {category}
+      <h3 className="font-headline text-lg font-bold leading-snug sm:text-xl sm:leading-tight">
+        <Link href={href} className="hover:underline">{article.title}</Link>
       </h3>
-      <p className="mt-2 text-xs text-muted-foreground">
-        {new Date(article.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric' })}
-      </p>
+      <p className="mt-1">{date}</p>
     </div>
   );
 }
