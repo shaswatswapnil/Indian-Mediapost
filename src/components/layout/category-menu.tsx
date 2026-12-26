@@ -20,13 +20,13 @@ export function CategoryMenu({ pathname }: { pathname: string }) {
     <Sheet open={open} onOpenChange={setOpen}>
       <SheetTrigger
         aria-label="Open menu"
-        className="flex h-11 w-11 items-center justify-center hover:text-foreground"
+        className="flex h-11 w-11 items-center justify-center hover:text-primary"
       >
         <Menu className="h-5 w-5" />
       </SheetTrigger>
       <SheetContent side="left" className="overflow-y-auto">
         <SheetHeader className="text-left">
-          <SheetTitle className="font-headline text-2xl">Sections</SheetTitle>
+          <SheetTitle className="font-headline text-3xl font-black">Sections</SheetTitle>
           <SheetDescription className="sr-only">Browse news by category</SheetDescription>
         </SheetHeader>
         <nav aria-label="All sections" className="mt-4">
@@ -37,7 +37,7 @@ export function CategoryMenu({ pathname }: { pathname: string }) {
                   href={item.href}
                   onClick={() => setOpen(false)}
                   aria-current={pathname === item.href ? 'page' : undefined}
-                  className="block py-3 text-sm font-semibold hover:underline aria-[current=page]:underline"
+                  className="block py-3 font-headline text-lg font-extrabold hover:text-primary aria-[current=page]:text-primary"
                 >
                   {item.name}
                 </Link>

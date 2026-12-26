@@ -3,46 +3,54 @@ import { cn } from '@/lib/utils';
 import { ArticleCard } from './article-card';
 import { SectionHeading } from './section-heading';
 
-type NewsSectionProps = {
-  title: string;
-  href: string;
-  articles: Article[];
-  /** wide: headlines beside the lead story. column: headlines below it. */
-  layout?: 'wide' | 'column';
-};
+type NewsSectionProps = { title: string; href: string; articles: Article[] };
 
-export function NewsSection({ title, href, articles, layout = 'column' }: NewsSectionProps) {
+/** One lead story with text-only headlines below it. */
+export function NewsSection({ title, href, articles }: NewsSectionProps) {
   const [lead, ...rest] = articles;
   if (!lead) return null;
 
-  const wide = layout === 'wide';
-  // Phones show only the first headlines; "See all" leads to the rest.
-  const phoneHeadlines = wide ? 2 : 1;
+  return (
+    <section className="rise-in">
+      <SectionHeading title={title} href={href} />
+      <ArticleCard article={lead} variant="lead" showCategory={false} />
+      <ul className="mt-4 divide-y divide-border border-t border-border">
+        {rest.map((article, index) => (
+          <li key={article.id} className={cn('py-3', index >= 1 && 'max-sm:hidden')}>
+            <ArticleCard article={article} variant="text" showCategory={false} />
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+/** A large photo story beside a grid of four smaller ones. */
+export function FeatureSection({ title, href, articles, flip = false }: NewsSectionProps & { flip?: boolean }) {
+  const [lead, ...rest] = articles;
+  if (!lead) return null;
 
   return (
-    <section>
+    <section className="rise-in container mx-auto px-4 md:px-6">
       <SectionHeading title={title} href={href} />
-      <div className={cn(wide && 'grid gap-5 lg:grid-cols-12 lg:gap-8')}>
-        <div className={cn(wide && 'lg:col-span-8')}>
-          <ArticleCard article={lead} variant="lead" horizontal={wide} compactOnPhone={!wide} showCategory={false} />
+      <div className="grid gap-6 lg:grid-cols-12">
+        <ArticleCard
+          article={lead}
+          variant="overlay"
+          size="lg"
+          showCategory={false}
+          className={cn('min-h-[26rem] lg:col-span-7', flip && 'lg:order-2')}
+        />
+        <div className="grid grid-cols-2 gap-x-4 gap-y-6 sm:gap-6 lg:col-span-5">
+          {rest.map((article, index) => (
+            <ArticleCard
+              key={article.id}
+              article={article}
+              showCategory={false}
+              className={cn(index >= 2 && 'max-sm:hidden')}
+            />
+          ))}
         </div>
-        {rest.length > 0 && (
-          <ul
-            className={cn(
-              'divide-y divide-border',
-              wide ? 'max-lg:border-t lg:col-span-4 lg:border-l lg:pl-8' : 'mt-4 border-t border-border',
-            )}
-          >
-            {rest.map((article, index) => (
-              <li
-                key={article.id}
-                className={cn('py-3', wide && 'lg:first:pt-0', index >= phoneHeadlines && 'max-sm:hidden')}
-              >
-                <ArticleCard article={article} variant="text" showCategory={false} />
-              </li>
-            ))}
-          </ul>
-        )}
       </div>
     </section>
   );

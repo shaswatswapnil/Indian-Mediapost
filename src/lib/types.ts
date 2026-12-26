@@ -9,5 +9,4 @@ export type Article = {
   breaking?: boolean;
   summary?: string;
   imageCaption?: string;
-  imageCredit?: string;
 };

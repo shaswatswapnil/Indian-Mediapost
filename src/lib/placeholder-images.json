@@ -4,499 +4,484 @@
       "id": "world-summit",
       "description": "Leaders at a world summit.",
       "imageUrl": "https://images.unsplash.com/photo-1670998837853-22e9d1a286ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3b3JsZCUyMHN1bW1pdHxlbnwwfHx8fDE3NzAwMTAwMjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "world summit"
-    },
-    {
-      "id": "global-protest",
-      "description": "A large crowd at a peaceful protest.",
-      "imageUrl": "https://images.unsplash.com/photo-1660305637761-2fac69ca49fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwZWFjZWZ1bCUyMHByb3Rlc3R8ZW58MHx8fHwxNzcwMDEwMDIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "peaceful protest"
+      "imageHint": "world summit",
+      "credit": "Unsplash",
+      "creditUrl": "https://unsplash.com"
     },
     {
       "id": "stock-market",
       "description": "A screen showing stock market data.",
       "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdG9jayUyMG1hcmtldHxlbnwwfHx8fDE3Njk5NTExMzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "stock market"
+      "imageHint": "stock market",
+      "credit": "Unsplash",
+      "creditUrl": "https://unsplash.com"
     },
     {
       "id": "corporate-merger",
       "description": "Business people shaking hands.",
       "imageUrl": "https://images.unsplash.com/photo-1612550761236-e813928f7271?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxidXNpbmVzcyUyMGhhbmRzaGFrZXxlbnwwfHx8fDE3Njk5MDQ5NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "business handshake"
+      "imageHint": "business handshake",
+      "credit": "Unsplash",
+      "creditUrl": "https://unsplash.com"
     },
     {
       "id": "ai-chip",
       "description": "A close-up of a new AI processor.",
       "imageUrl": "https://images.unsplash.com/photo-1750365919878-2735d30fa3d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJvY2Vzc29yJTIwY2hpcHxlbnwwfHx8fDE3Njk5MjQ0ODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "processor chip"
+      "imageHint": "processor chip",
+      "credit": "Unsplash",
+      "creditUrl": "https://unsplash.com"
     },
     {
       "id": "vr-headset",
       "description": "A person using a futuristic VR headset.",
       "imageUrl": "https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2ciUyMGhlYWRzZXR8ZW58MHx8fHwxNzY5OTc4OTA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "vr headset"
+      "imageHint": "vr headset",
+      "credit": "Unsplash",
+      "creditUrl": "https://unsplash.com"
     },
     {
       "id": "basketball-finals",
       "description": "A basketball player scoring a slam dunk.",
       "imageUrl": "https://images.unsplash.com/photo-1525914813433-886dc018469d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxiYXNrZXRiYWxsJTIwZHVua3xlbnwwfHx8fDE3Njk5NTk3MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "basketball dunk"
+      "imageHint": "basketball dunk",
+      "credit": "Unsplash",
+      "creditUrl": "https://unsplash.com"
     },
     {
       "id": "soccer-champion",
       "description": "A soccer team celebrating with a trophy.",
       "imageUrl": "https://images.unsplash.com/photo-1607417307259-afd87bdf92a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzb2NjZXIlMjBjZWxlYnJhdGlvbnxlbnwwfHx8fDE3Njk5NjcxNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "soccer celebration"
-    },
-    {
-      "id": "election-day",
-      "description": "A person casting a vote in a ballot box.",
-      "imageUrl": "https://images.unsplash.com/photo-1604525925032-c28f963e8cbd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx2b3RpbmclMjBiYWxsb3R8ZW58MHx8fHwxNzcwMDEwMDIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "voting ballot"
+      "imageHint": "soccer celebration",
+      "credit": "Unsplash",
+      "creditUrl": "https://unsplash.com"
     },
     {
       "id": "urban-development",
       "description": "An aerial view of a sprawling cityscape.",
       "imageUrl": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx1cmJhbiUyMGRldmVsb3BtZW50fGVufDB8fHx8MTc3MjkwMzAwMHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "cityscape aerial"
-    },
-    {
-      "id": "parliament-debate",
-      "description": "Interior of a parliament during a heated debate.",
-      "imageUrl": "https://images.unsplash.com/photo-1742252306330-453455bd7526?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYXJsaWFtZW50JTIwZGViYXRlfGVufDB8fHx8MTc3MDAxMDAyMnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "parliament debate"
-    },
-    {
-      "id": "space-mission",
-      "description": "A rocket launching into space for a mission.",
-      "imageUrl": "https://images.unsplash.com/photo-1630584729618-37c2d17ad8a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzcGFjZSUyMG1pc3Npb258ZW58MHx8fHwxNzcyMDM2MjUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "space mission"
-    },
-    {
-      "id": "ai-art",
-      "description": "Abstract, colorful digital art created by AI.",
-      "imageUrl": "https://images.unsplash.com/photo-1683444642459-57a3e3519c5c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhaSUyMGFydHxlbnwwfHx8fDE3NzIwMzYyODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "ai art"
-    },
-    {
-      "id": "meditation-app",
-      "description": "A person meditating while looking at a phone screen.",
-      "imageUrl": "https://images.unsplash.com/photo-1601758177266-bc5a256925d6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZWRpdGF0aW9uJTIwYXBwfGVufDB8fHx8MTc3MjAzNjMxNHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "meditation app"
-    },
-    {
-      "id": "new-delhi-smog",
-      "description": "A hazy, smoggy day in New Delhi with low visibility.",
-      "imageUrl": "https://images.unsplash.com/photo-1588616834870-7a54e4e9657c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuZXclMjBkZWxoaSUyMHNtb2d8ZW58MHx8fHwxNzcyMDM2MzQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "city smog"
-    },
-    {
-      "id": "indian-economy",
-      "description": "A bustling market street in India, representing the economy.",
-      "imageUrl": "https://images.unsplash.com/photo-1583337488029-63c86c12c5f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxpbmRpYW4lMjBtYXJrZXR8ZW58MHx8fHwxNzcyMDM2MzY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "indian market"
-    },
-    {
-      "id": "bollywood-blockbuster",
-      "description": "A colorful Bollywood movie poster.",
-      "imageUrl": "https://images.unsplash.com/photo-1626814026160-2237a95fc5a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxib2xseXdvb2R8ZW58MHx8fHwxNzcyMDM2NDAyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "bollywood movie"
+      "imageHint": "cityscape aerial",
+      "credit": "Unsplash",
+      "creditUrl": "https://unsplash.com"
     },
     {
       "id": "traditional-food",
       "description": "A vibrant spread of traditional Indian dishes.",
       "imageUrl": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxpbmRpYW4lMjBmb29kfGVufDB8fHx8MTc3MjAzNjQzMHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "indian food"
-    },
-    {
-      "id": "cricket-worldcup",
-      "description": "A cricket stadium packed with fans during a match.",
-      "imageUrl": "https://images.unsplash.com/photo-1594488502263-41b53842c525?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcmlja2V0JTIwc3RhZGl1bXxlbnwwfHx8fDE3NzIwMzY0NTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "cricket stadium"
-    },
-    {
-      "id": "election-rally",
-      "description": "A large crowd at a political election rally in India.",
-      "imageUrl": "https://images.unsplash.com/photo-1515289386-3d23b33345ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxpbmRpYW4lMjBlbGVjdGlvbnxlbnwwfHx8fDE3NzIwMzY0ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "election rally"
-    },
-    {
-      "id": "wildlife-sanctuary",
-      "description": "A tiger walking through a lush green forest.",
-      "imageUrl": "https://images.unsplash.com/photo-1585103699103-50325d791217?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0aWdlciUyMGluJTIwamFuZ2xlfGVufDB8fHx8MTc3MjAzNjUxMXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "tiger jungle"
-    },
-    {
-      "id": "himalayan-trek",
-      "description": "Trekkers on a trail with the Himalayas in the background.",
-      "imageUrl": "https://images.unsplash.com/photo-1616182379364-a821531a894b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHzoaW1hbGF5YW4lMjB0cmVrfGVufDB8fHx8MTc3MjAzNjU0MHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "himalayan trek"
-    },
-    {
-      "id": "cyber-security-threat",
-      "description": "A person in a hoodie representing a hacker.",
-      "imageUrl": "https://images.unsplash.com/photo-1548092372-0d1d4007e74d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjeWJlciUyMHNlY3VyaXR5fGVufDB8fHx8fDE3NzIwMzY1NjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "cyber security"
-    },
-    {
-      "id": "political-rally-2",
-      "description": "Politician speaking at a rally.",
-      "imageUrl": "https://images.unsplash.com/photo-1541872335991-331289b4b0a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwb2xpdGljYWwlMjByYWxseXxlbnwwfHx8fDE3NzIxOTU1NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "political rally"
-    },
-    {
-      "id": "delhi-metro",
-      "description": "A metro train at a station in Delhi.",
-      "imageUrl": "https://images.unsplash.com/photo-1621280126294-f2a44f23b726?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkZWxoaSUyMG1ldHJvfGVufDB8fHx8fDE3NzIxOTU1ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "delhi metro"
-    },
-    {
-      "id": "european-politics",
-      "description": "The European Parliament building.",
-      "imageUrl": "https://images.unsplash.com/photo-1590497003423-855a9e3489ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlbGVjdGlvbnxlbnwwfHx8fDE3NzIxOTU2MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "election government"
+      "imageHint": "indian food",
+      "credit": "Unsplash",
+      "creditUrl": "https://unsplash.com"
     },
     {
       "id": "startup-funding",
       "description": "People in a modern office collaborating.",
       "imageUrl": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdGFydHVwJTIwb2ZmaWNlfGVufDB8fHx8fDE3NzIxOTU2NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "startup office"
-    },
-    {
-      "id": "data-privacy",
-      "description": "A padlock on a keyboard symbolizing data privacy.",
-      "imageUrl": "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwcml2YWN5fGVufDB8fHx8fDE3NzIxOTU2Njd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "privacy security"
-    },
-    {
-      "id": "women-cricket",
-      "description": "A female cricketer batting during a match.",
-      "imageUrl": "https://images.unsplash.com/photo-1629280164220-c69584314a53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b21lbiUyMGNyaWNrZXR8ZW58MHx8fHwxNzcyMTk1NjkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "women cricket"
-    },
-    {
-      "id": "political-cartoon",
-      "description": "A hand drawing a political cartoon.",
-      "imageUrl": "https://images.unsplash.com/photo-1589792945199-69319b7f5733?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwb2xpdGljYWwlMjBjYXJ0b29ufGVufDB8fHx8fDE3NzIxOTU3MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "political cartoon"
-    },
-    {
-      "id": "indian-wedding",
-      "description": "An Indian bride and groom during a wedding ceremony.",
-      "imageUrl": "https://images.unsplash.com/photo-1616164282229-87a7d79b441a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjB3ZWRkaW5nfGVufDB8fHx8fDE3NzIxOTU3NDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "indian wedding"
+      "imageHint": "startup office",
+      "credit": "Unsplash",
+      "creditUrl": "https://unsplash.com"
     },
     {
       "id": "yoga-retreat",
       "description": "People doing yoga outdoors in a serene location.",
       "imageUrl": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx5b2dhfGVufDB8fHx8fDE3NzIxOTU3Njh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "yoga health"
+      "imageHint": "yoga health",
+      "credit": "Unsplash",
+      "creditUrl": "https://unsplash.com"
     },
     {
       "id": "indie-cinema",
       "description": "An old-style cinema marquee.",
       "imageUrl": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaW5lbWF8ZW58MHx8fHwxNzcyMTk1Nzk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "cinema film"
-    },
-    {
-      "id": "ganges-river",
-      "description": "Boats on the Ganges river in Varanasi at sunrise.",
-      "imageUrl": "https://images.unsplash.com/photo-1567425486515-a745c9115b74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2YXJhbmFzaXxlbnwwfHx8fDE3NzIxOTU4MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "varanasi ganges"
+      "imageHint": "cinema film",
+      "credit": "Unsplash",
+      "creditUrl": "https://unsplash.com"
     },
     {
       "id": "social-media-impact",
       "description": "A person scrolling through a social media feed on a phone.",
       "imageUrl": "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb2NpYWwlMjBtZWRpYXxlbnwwfHx8fDE3NzIxOTU4NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "social media"
-    },
-    {
-      "id": "government-building",
-      "description": "A grand government building with pillars.",
-      "imageUrl": "https://images.unsplash.com/photo-1606232247442-e7465a3b378c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjBnb3Zlcm5tZW50fGVufDB8fHx8MTc3MjI4NDkxMnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "government building"
-    },
-    {
-      "id": "dry-land",
-      "description": "Cracked, dry earth from a drought.",
-      "imageUrl": "https://images.unsplash.com/photo-1447433589623-1008c2f1f413?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkcm91Z2h0fGVufDB8fHx8MTc3MjI4NDkzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "drought land"
-    },
-    {
-      "id": "office-files",
-      "description": "Stacks of files and folders in an office.",
-      "imageUrl": "https://images.unsplash.com/photo-1529149959957-c335c43d254f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxvZmZpY2UlMjBmaWxlc3xlbnwwfHx8fDE3NzIyODQ5NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "office files"
-    },
-    {
-      "id": "protest-crowd",
-      "description": "A large crowd of people protesting.",
-      "imageUrl": "https://images.unsplash.com/photo-1574717092809-91a7f9202027?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcm90ZXN0JTIwY3Jvd2R8ZW58MHx8fHwxNzcyMjg0OTgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "protest crowd"
-    },
-    {
-      "id": "assam-floods",
-      "description": "A village partially submerged in floodwaters.",
-      "imageUrl": "https://images.unsplash.com/photo-1567595876029-6e5a0759325e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmbG9vZHxlbnwwfHx8fDE3NzIyODUwMDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "flood disaster"
-    },
-    {
-      "id": "processed-food",
-      "description": "A variety of packaged and processed foods.",
-      "imageUrl": "https://images.unsplash.com/photo-1553787499-6f93d8526963?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx1bHRyYS1wcm9jZXNzZWQlMjBmb29kfGVufDB8fHx8MTc3MjI4NTAzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "processed food"
-    },
-    {
-      "id": "peace-deal",
-      "description": "Two hands shaking in agreement.",
-      "imageUrl": "https://images.unsplash.com/photo-1568013444937-2b3657d48455?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZWFjZSUyMGRlYWx8ZW58MHx8fHwxNzcyMjg1MDU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "peace deal"
-    },
-    {
-      "id": "isro-launch",
-      "description": "A rocket launching from ISRO launchpad.",
-      "imageUrl": "https://images.unsplash.com/photo-1634582173198-dbe309a4f434?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyb2NrZXQlMjBsYXVuY2h8ZW58MHx8fHwxNzcyMjg1MDgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "rocket launch"
-    },
-    {
-      "id": "european-parliament",
-      "description": "Interior of the European Parliament during a session.",
-      "imageUrl": "https://images.unsplash.com/photo-1590497003423-855a9e3489ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlbGVjdGlvbnxlbnwwfHx8fDE3NzIxOTU2MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "european parliament"
-    },
-    {
-      "id": "indian-politics",
-      "description": "The Indian Parliament building with the national flag.",
-      "imageUrl": "https://images.unsplash.com/photo-1606232247442-e7465a3b378c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjBnb3Zlcm5tZW50fGVufDB8fHx8MTc3MjI4NDkxMnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "indian politics"
-    },
-    {
-      "id": "tennis-champion",
-      "description": "A tennis player lifting a championship trophy.",
-      "imageUrl": "https://images.unsplash.com/photo-1551624483-34e25e2c83e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZW5uaXMlMjB0cm9waHl8ZW58MHx8fHwxNzcyOTAyMDYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "tennis trophy"
-    },
-    {
-      "id": "rbi-building",
-      "description": "The Reserve Bank of India building in Mumbai.",
-      "imageUrl": "https://images.unsplash.com/photo-1679493918534-1dd1e63a8a68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyZXNlcnZlJTIwYmFuayUyMG9mJTIwaW5kaWF8ZW58MHx8fHwxNzcyOTAyMDg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "rbi building"
-    },
-    {
-      "id": "5g-tower",
-      "description": "A modern 5G telecommunications tower against a clear sky.",
-      "imageUrl": "https://images.unsplash.com/photo-1628828425134-118123cd52f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx5ZyUyMHRvd2VyfGVufDB8fHx8MTc3MjkwMjExN3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "5g tower"
-    },
-    {
-      "id": "kerala-backwaters",
-      "description": "A traditional houseboat floating on the serene Kerala backwaters.",
-      "imageUrl": "https://images.unsplash.com/photo-1602216056096-3b404024c34a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxrZXJhbGElMjBiYWNrd2F0ZXJzfGVufDB8fHx8MTc3MjkwMjE0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "kerala backwaters"
-    },
-    {
-      "id": "shipping-port",
-      "description": "A large industrial shipping port with cranes and containers at sunset.",
-      "imageUrl": "https://images.unsplash.com/photo-1573087221946-a4f0043c9118?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzaGlwcGluZyUyMHBvcnR8ZW58MHx8fHwxNzcyOTAyMTcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "shipping port"
-    },
-    {
-      "id": "streaming-service",
-      "description": "A person holding a tablet displaying a streaming service interface.",
-      "imageUrl": "https://images.unsplash.com/photo-1616469829935-c2f33342d312?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdHJlYW1pbmclMjBzZXJ2aWNlfGVufDB8fHx8MTc3MjkwMjIwMXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "streaming service"
+      "imageHint": "social media",
+      "credit": "Unsplash",
+      "creditUrl": "https://unsplash.com"
     },
     {
       "id": "sustainable-fashion",
       "description": "Clothing on a rack made from natural, sustainable fabrics.",
       "imageUrl": "https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdXN0YWluYWJsZSUyMGZhc2hpb258ZW58MHx8fHwxNzcyOTAyMjI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "sustainable fashion"
+      "imageHint": "sustainable fashion",
+      "credit": "Unsplash",
+      "creditUrl": "https://unsplash.com"
     },
     {
       "id": "science-lab",
       "description": "A scientist in a white coat working with test tubes in a modern lab.",
       "imageUrl": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzY2llbmNlJTIwbGFifGVufDB8fHx8MTc3MjkwMjI1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "science lab"
+      "imageHint": "science lab",
+      "credit": "Unsplash",
+      "creditUrl": "https://unsplash.com"
     },
     {
       "id": "training-seminar",
       "description": "A diverse group of professionals in a modern training seminar.",
       "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxidXNpbmVzcyUyMHNlbWluYXJ8ZW58MHx8fHwxNzcyOTAyMjc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "business seminar"
-    },
-    {
-      "id": "indian-artisan",
-      "description": "An elderly Indian artisan skillfully working on a traditional craft.",
-      "imageUrl": "https://images.unsplash.com/photo-1605385311213-23d5a5708810?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjBhcnRpc2FufGVufDB8fHx8MTc3MjkwMjMwNHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "indian artisan"
-    },
-    {
-      "id": "himalayan-road",
-      "description": "A winding asphalt road through the majestic Himalayan mountains.",
-      "imageUrl": "https://images.unsplash.com/photo-1604537443831-27471c8f8b05?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHzoaW1hbGF5YW4lMjByb2FkfGVufDB8fHx8MTc3MjkwMjMyNnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "himalayan road"
-    },
-    {
-      "id": "amazon-rainforest",
-      "description": "A stunning aerial view of the dense Amazon rainforest canopy.",
-      "imageUrl": "https://images.unsplash.com/photo-1547471080-7cc2d5d88798?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbWF6b24lMjByYWluZm9yZXN0fGVufDB8fHx8MTc3MjkwMjM0OHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "amazon rainforest"
-    },
-    {
-      "id": "formula-one",
-      "description": "A Formula 1 car speeding down a race track.",
-      "imageUrl": "https://images.unsplash.com/photo-1588665798933-2a6d7f4339e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmb3JtdWxhJTIwb25lfGVufDB8fHx8MTc3MjkwMjM3MXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "formula one"
-    },
-    {
-      "id": "food-crisis",
-      "description": "Empty shelves in a grocery store.",
-      "imageUrl": "https://images.unsplash.com/photo-1650638368159-86da9b5b9557?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmb29kJTIwc2hvcnRhZ2V8ZW58MHx8fHwxNzMyMTAxMjAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "food shortage"
+      "imageHint": "business seminar",
+      "credit": "Unsplash",
+      "creditUrl": "https://unsplash.com"
     },
     {
       "id": "digital-literacy",
       "description": "An elderly person learning to use a computer.",
       "imageUrl": "https://images.unsplash.com/photo-1516321497487-e288fb19713f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkaWdpdGFsJTIwbGl0ZXJhY3l8ZW58MHx8fHwxNzMyMTAxMjMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "digital literacy"
+      "imageHint": "digital literacy",
+      "credit": "Unsplash",
+      "creditUrl": "https://unsplash.com"
     },
     {
       "id": "gig-economy",
       "description": "A person working on a laptop in a cafe.",
       "imageUrl": "https://images.unsplash.com/photo-1518655048521-f130df041f66?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnaWclMjBlY29ub215fGVufDB8fHx8MTczMjEwMTI2MHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "remote work"
-    },
-    {
-      "id": "quantum-computer",
-      "description": "An abstract image representing quantum computing concepts.",
-      "imageUrl": "https://images.unsplash.com/photo-1635070042421-ab2b5a198533?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxxdWFudHVtJTIwY29tcHV0aW5nfGVufDB8fHx8MTczMjEwMTI5MHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "quantum computing"
-    },
-    {
-      "id": "javelin-throw",
-      "description": "A close up of a javelin.",
-      "imageUrl": "https://images.unsplash.com/photo-1632733935293-68a1563a6f44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxqYXZlbGlufGVufDB8fHx8MTczMjEwMTMyMHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "javelin sport"
-    },
-    {
-      "id": "ai-healthcare",
-      "description": "A brain scan with AI overlays.",
-      "imageUrl": "https://images.unsplash.com/photo-1526253736537-8321b1904124?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhaSUyMGhlYWx0aGNhcmV8ZW58MHx8fHwxNzMyMTAxMzUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "ai healthcare"
-    },
-    {
-      "id": "cinema-projector",
-      "description": "A modern cinema hall with red seats.",
-      "imageUrl": "https://images.unsplash.com/photo-1489599849927-2ee91e5a4e62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaW5lbWF8ZW58MHx8fHwxNzMyMTAxMzgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "cinema seats"
-    },
-    {
-      "id": "vinyl-record",
-      "description": "A collection of vinyl records on a shelf.",
-      "imageUrl": "https://images.unsplash.com/photo-1549421213-94142f1441b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2aW55bCUyMHJlY29yZHMlMjBzaGVsZnxlbnwwfHx8fDE3MzIxMDE0MTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "vinyl records"
-    },
-    {
-      "id": "office-burnout",
-      "description": "An empty office late at night.",
-      "imageUrl": "https://images.unsplash.com/photo-1573496546039-4464c18b87c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxvZmZpY2UlMjBhdCUyMG5pZ2h0fGVufDB8fHx8MTczMjEwMTQ0MHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "office night"
-    },
-    {
-      "id": "solar-panels-india",
-      "description": "A small solar panel on a rooftop in a rural Indian village.",
-      "imageUrl": "https://images.unsplash.com/photo-1620786523493-247547d8961c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb2xhciUyMHBhbmVsJTIwaW5kaWElMjBydXJhbHxlbnwwfHx8fDE3MzIxMDE0NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "solar panel"
-    },
-    {
-      "id": "food-crisis-2",
-      "description": "Volunteers distributing food to people in need.",
-      "imageUrl": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmb29kJTIwZG9uYXRpb258ZW58MHx8fHwxNzMyMTAwMDAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "food donation"
-    },
-    {
-      "id": "digital-literacy-2",
-      "description": "Students learning on computers in a classroom.",
-      "imageUrl": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdHVkZW50JTIwY29tcHV0ZXJ8ZW58MHx8fHwxNzMyMTAwMDMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "student computer"
-    },
-    {
-      "id": "gig-economy-2",
-      "description": "A delivery driver on a scooter in a busy city.",
-      "imageUrl": "https://images.unsplash.com/photo-1621992911382-20412338fec2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkZWxpdmVyeSUyMGRyaXZlcnxlbnwwfHx8fDE3MzIxMDAwNjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "delivery driver"
-    },
-    {
-      "id": "quantum-computer-2",
-      "description": "The complex internal wiring of a quantum computer.",
-      "imageUrl": "https://images.unsplash.com/photo-1620050514059-e58f0376226c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxxdWFudHVtJTIwY29tcHV0ZXJ8ZW58MHx8fHwxNzMyMTAwMDkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "quantum computer"
-    },
-    {
-      "id": "javelin-throw-2",
-      "description": "An athlete in mid-motion during a javelin throw event.",
-      "imageUrl": "https://images.unsplash.com/photo-1599558913224-b6a365511394?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxqYXZlbGluJTIwdGhyb3d8ZW58MHx8fHwxNzMyMTAwMTIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "javelin throw"
-    },
-    {
-      "id": "ai-healthcare-2",
-      "description": "A doctor using a tablet with a futuristic AI interface.",
-      "imageUrl": "https://images.unsplash.com/photo-1538392192934-0f2c0bce425c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkb2N0b3IlMjB0YWJsZXR8ZW58MHx8fHwxNzMyMTAwMTUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "doctor tablet"
-    },
-    {
-      "id": "cinema-projector-2",
-      "description": "A vintage film projector in a dark cinema.",
-      "imageUrl": "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmaWxtJTIwcHJvamVjdG9yfGVufDB8fHx8MTczIxMDAxODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "film projector"
-    },
-    {
-      "id": "vinyl-record-2",
-      "description": "A close-up of a vinyl record playing on a turntable.",
-      "imageUrl": "https://images.unsplash.com/photo-1550021128-2d5f6619f563?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2aW55bCUyMHJlY29yZHxlbnwwfHx8fDE3MzIxMDAyMTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "vinyl record"
-    },
-    {
-      "id": "office-burnout-2",
-      "description": "A stressed worker with their head in their hands at an office desk.",
-      "imageUrl": "https://images.unsplash.com/photo-1554415707-6e8cfc93fe23?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdHJlc3NlZCUyMHdvcmtlcnxlbnwwfHx8fDE3MzIxMDAyNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "stressed worker"
-    },
-    {
-      "id": "solar-panels-india-2",
-      "description": "A vast field of solar panels under the Indian sun.",
-      "imageUrl": "https://images.unsplash.com/photo-1558495033-5c003251c9c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb2xhciUyMHBhbmVsc3xlbnwwfHx8fDE3MzIxMDAyNzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "solar panels"
+      "imageHint": "remote work",
+      "credit": "Unsplash",
+      "creditUrl": "https://unsplash.com"
     },
     {
       "id": "cyber-diplomacy",
       "description": "A glowing digital padlock representing cyber security.",
       "imageUrl": "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjeWJlciUyMHNlY3VyaXR5fGVufDB8fHx8MTczMjEwMTAwMHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "cyber security"
-    },
-    {
-      "id": "supreme-court-india",
-      "description": "The Supreme Court of India building in New Delhi.",
-      "imageUrl": "https://images.unsplash.com/photo-1596724335555-523e1b7640f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjBzdXByZW1lJTIwY291cnR8ZW58MHx8fHwxNzMyMTAxMDMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "supreme court"
-    },
-    {
-      "id": "inflation-hike",
-      "description": "A graph showing an upward trend representing inflation.",
-      "imageUrl": "https://images.unsplash.com/photo-1579621970795-87f54f123681?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb25leSUyMGNoYXJ0fGVufDB8fHx8MTczMjEwMTA2MHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "money chart"
+      "imageHint": "cyber security",
+      "credit": "Unsplash",
+      "creditUrl": "https://unsplash.com"
     },
     {
       "id": "exoplanet-discovery",
       "description": "An artist's impression of a colorful nebula in deep space.",
       "imageUrl": "https://images.unsplash.com/photo-1506443432602-ac2fcd6f54e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuZWJ1bGF8ZW58MHx8fHwxNzMyMTAxMDkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "nebula space"
+      "imageHint": "nebula space",
+      "credit": "Unsplash",
+      "creditUrl": "https://unsplash.com"
     },
     {
       "id": "chess-prodigy",
       "description": "A close-up shot of a chess board during a game.",
       "imageUrl": "https://images.unsplash.com/photo-1580541832626-2a7131ee809f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaGVzcyUyMGdhbWV8ZW58MHx8fHwxNzMyMTAxMTIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "chess game"
+      "imageHint": "chess game",
+      "credit": "Unsplash",
+      "creditUrl": "https://unsplash.com"
+    },
+    {
+      "id": "ai-art",
+      "description": "Computer-generated fractal art",
+      "imageUrl": "/photos/ai-art.webp",
+      "imageHint": "ai art",
+      "caption": "Computer-generated fractal art",
+      "credit": "PantheraLeo1359531 / CC BY-SA 4.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Frame_0000000_28052019.jpg"
+    },
+    {
+      "id": "assam-floods",
+      "description": "Flooding in Assam",
+      "imageUrl": "/photos/assam-floods.webp",
+      "imageHint": "assam floods",
+      "caption": "Flooding in Assam (file photo)",
+      "credit": "EU Civil Protection and Humanitarian Aid / CC BY-SA 2.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:EU_Civil_Protection_and_Humanitarian_Aid,_India_-_Assam_floods,_aug_2012.jpg"
+    },
+    {
+      "id": "election-rally",
+      "description": "An ink mark after voting, Mumbai civic election, 2012",
+      "imageUrl": "/photos/election-rally.webp",
+      "imageHint": "election rally",
+      "caption": "An ink mark after voting, Mumbai civic election, 2012 (file photo)",
+      "credit": "Yogesh Mhatre / CC BY 2.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:BMC_Election_2012_-_Ink_mark_after_voting_(6886404209).jpg"
+    },
+    {
+      "id": "european-parliament",
+      "description": "The European Parliament chamber in Strasbourg",
+      "imageUrl": "/photos/european-parliament.webp",
+      "imageHint": "european parliament",
+      "caption": "The European Parliament chamber in Strasbourg (file photo)",
+      "credit": "Diliff / CC BY-SA 3.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg"
+    },
+    {
+      "id": "food-crisis",
+      "description": "The United Nations General Assembly hall, New York",
+      "imageUrl": "/photos/food-crisis.webp",
+      "imageHint": "food crisis",
+      "caption": "The United Nations General Assembly hall, New York (file photo)",
+      "credit": "Mojnsen / CC BY-SA 4.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_2024.jpg"
+    },
+    {
+      "id": "formula-one",
+      "description": "Buddh International Circuit, Greater Noida, 2013",
+      "imageUrl": "/photos/formula-one.webp",
+      "imageHint": "formula one",
+      "caption": "Buddh International Circuit, Greater Noida, 2013 (file photo)",
+      "credit": "Shobhit Gosain / CC BY-SA 3.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Paddock_Club_of_Buddh_International_Circuit,_Oct_2013.jpg"
+    },
+    {
+      "id": "ganges-river",
+      "description": "Boats at sunrise on the Ganges in Varanasi",
+      "imageUrl": "/photos/ganges-river.webp",
+      "imageHint": "ganges river",
+      "caption": "Boats at sunrise on the Ganges in Varanasi (file photo)",
+      "credit": "Schwiki / CC BY-SA 4.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Boats_at_sunrise_Ganges_River_Varanasi_Uttar_Pradesh_Schwiki.jpg"
+    },
+    {
+      "id": "himalayan-road",
+      "description": "A narrow stretch of highway in Ladakh",
+      "imageUrl": "/photos/himalayan-road.webp",
+      "imageHint": "himalayan road",
+      "caption": "A narrow stretch of highway in Ladakh (file photo)",
+      "credit": "McKay Savage / CC BY 2.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:India_-_Ladakh_-_Travel_-_029_-_narrow_highway_section_(3909080347).jpg"
+    },
+    {
+      "id": "indian-artisan",
+      "description": "Rogan painting",
+      "imageUrl": "/photos/indian-artisan.webp",
+      "imageHint": "indian artisan",
+      "caption": "Rogan painting (file photo)",
+      "credit": "Rick Bradley / CC BY 2.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Rogan_painting.jpg"
+    },
+    {
+      "id": "indian-wedding",
+      "description": "Bridal mehndi",
+      "imageUrl": "/photos/indian-wedding.webp",
+      "imageHint": "indian wedding",
+      "caption": "Bridal mehndi (file photo)",
+      "credit": "Iramuthusamy / CC BY-SA 3.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Bridal_Mehndi.JPG"
+    },
+    {
+      "id": "inflation-hike",
+      "description": "Indian 100 and 2,000 rupee notes",
+      "imageUrl": "/photos/inflation-hike.webp",
+      "imageHint": "inflation hike",
+      "caption": "Indian 100 and 2,000 rupee notes (file photo)",
+      "credit": "Monito - Money Transfer Comparison / CC BY 2.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Indian_100_and_2000_rupee_notes_(32190943222).jpg"
+    },
+    {
+      "id": "office-burnout",
+      "description": "Lit office windows at night",
+      "imageUrl": "/photos/office-burnout.webp",
+      "imageHint": "office burnout",
+      "caption": "Lit office windows at night (file photo)",
+      "credit": "Wilfredo Rodríguez (Wilfredor) / CC BY-SA 4.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Office_building_facade_with_lit_windows_at_night,_Quebec_City.jpg"
+    },
+    {
+      "id": "rbi-building",
+      "description": "The Reserve Bank of India, Mumbai",
+      "imageUrl": "/photos/rbi-building.webp",
+      "imageHint": "rbi building",
+      "caption": "The Reserve Bank of India, Mumbai (file photo)",
+      "credit": "Sailko / CC BY 3.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Mumbai,_reserve_bank_of_india_02.jpg"
+    },
+    {
+      "id": "solar-panels-india",
+      "description": "A solar power plant",
+      "imageUrl": "/photos/solar-panels-india.webp",
+      "imageHint": "solar panels india",
+      "caption": "A solar power plant (file photo)",
+      "credit": "Ggn77 / Public domain, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Solar_Power_Plant.jpg"
+    },
+    {
+      "id": "supreme-court-india",
+      "description": "The Supreme Court of India, New Delhi",
+      "imageUrl": "/photos/supreme-court-india.webp",
+      "imageHint": "supreme court india",
+      "caption": "The Supreme Court of India, New Delhi (file photo)",
+      "credit": "Subhashish Panigrahi / CC BY-SA 4.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
+    },
+    {
+      "id": "tennis-champion",
+      "description": "Centre Court at Wimbledon",
+      "imageUrl": "/photos/tennis-champion.webp",
+      "imageHint": "tennis champion",
+      "caption": "Centre Court at Wimbledon (file photo)",
+      "credit": "Bonoahx / CC BY-SA 4.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Far_shot_of_Wimbledon_Centre_Court.jpg"
+    },
+    {
+      "id": "vinyl-record",
+      "description": "A record on a turntable",
+      "imageUrl": "/photos/vinyl-record.webp",
+      "imageHint": "vinyl record",
+      "caption": "A record on a turntable (file photo)",
+      "credit": "Sulamith Sallmann / CC BY-SA 4.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Das_Vinyl_dreht_sich.jpg"
+    },
+    {
+      "id": "wildlife-sanctuary",
+      "description": "A Bengal tiger in Ranthambore National Park",
+      "imageUrl": "/photos/wildlife-sanctuary.webp",
+      "imageHint": "wildlife sanctuary",
+      "caption": "A Bengal tiger in Ranthambore National Park (file photo)",
+      "credit": "Thomas Fuhrmann / CC BY-SA 4.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_in_Ranthambore_National_Park.jpg"
+    },
+    {
+      "id": "women-cricket",
+      "description": "A cricket bat and ball",
+      "imageUrl": "/photos/women-cricket.webp",
+      "imageHint": "women cricket",
+      "caption": "A cricket bat and ball (file photo)",
+      "credit": "Marie-Lan Nguyen / CC BY 2.5, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:GandM_Flare_DXM_bat-Purist_156g_ball.jpg"
+    },
+    {
+      "id": "office-files",
+      "description": "Government offices in New Delhi",
+      "imageUrl": "/photos/office-files.webp",
+      "imageHint": "office files",
+      "caption": "Government offices in New Delhi (file photo)",
+      "credit": "David Castor (dcastor) / Public domain, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Indian_Ministry_of_Defence-1.jpg"
+    },
+    {
+      "id": "parliament-debate",
+      "description": "Government buildings in New Delhi",
+      "imageUrl": "/photos/parliament-debate.webp",
+      "imageHint": "parliament debate",
+      "caption": "Government buildings in New Delhi (file photo)",
+      "credit": "Rahul0n1ine / CC BY-SA 4.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:JanpathDelhi.jpg"
+    },
+    {
+      "id": "political-rally-2",
+      "description": "Vidhana Soudha, seat of the Karnataka legislature, Bengaluru",
+      "imageUrl": "/photos/political-rally-2.webp",
+      "imageHint": "political rally 2",
+      "caption": "Vidhana Soudha, seat of the Karnataka legislature, Bengaluru (file photo)",
+      "credit": "Moheen Reeyad / CC BY-SA 4.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Vidhana_Soudha,_front_(01).jpg"
+    },
+    {
+      "id": "indian-politics",
+      "description": "Vidhan Bhawan, Lucknow",
+      "imageUrl": "/photos/indian-politics.webp",
+      "imageHint": "indian politics",
+      "caption": "Vidhan Bhawan, Lucknow (file photo)",
+      "credit": "ArmouredCyborg / CC BY-SA 4.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Lucknow_Vidhan_Bhawan.jpg"
+    },
+    {
+      "id": "delhi-metro",
+      "description": "A Japanese E5 series Shinkansen",
+      "imageUrl": "/photos/delhi-metro.webp",
+      "imageHint": "delhi metro",
+      "caption": "A Japanese E5 series Shinkansen (file photo)",
+      "credit": "MaedaAkihiko / CC BY-SA 4.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Series-E5-U15_Yamabiko-50.jpg"
+    },
+    {
+      "id": "european-politics",
+      "description": "A Chinese Navy Luda II class destroyer",
+      "imageUrl": "/photos/european-politics.webp",
+      "imageHint": "european politics",
+      "caption": "A Chinese Navy Luda II class destroyer (file photo)",
+      "credit": "US Department of Defense / Public domain, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:A_starboard_side_view_of_the_Chinese_Navy_Luda_II_class_destroyer_ZHUHAI_(D-166)_underway_-_DPLA.jpeg"
+    },
+    {
+      "id": "indian-economy",
+      "description": "The Mumbai skyline",
+      "imageUrl": "/photos/indian-economy.webp",
+      "imageHint": "indian economy",
+      "caption": "The Mumbai skyline (file photo)",
+      "credit": "Rakeshpate / CC BY-SA 3.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Almost..Tallest_and_costliest.JPG"
+    },
+    {
+      "id": "kerala-backwaters",
+      "description": "A houseboat in Alappuzha, Kerala",
+      "imageUrl": "/photos/kerala-backwaters.webp",
+      "imageHint": "kerala backwaters",
+      "caption": "A houseboat in Alappuzha, Kerala (file photo)",
+      "credit": "Augustus Binu / CC BY-SA 3.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Alappuzha_Boat_Beauty_W.jpg"
+    },
+    {
+      "id": "streaming-service",
+      "description": "Mumbai at night",
+      "imageUrl": "/photos/streaming-service.webp",
+      "imageHint": "streaming service",
+      "caption": "Mumbai at night (file photo)",
+      "credit": "Gannu03 / CC BY-SA 4.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Mumbai_at_Night_4.jpg"
+    },
+    {
+      "id": "quantum-computer",
+      "description": "A wafer of D-Wave quantum processors",
+      "imageUrl": "/photos/quantum-computer.webp",
+      "imageHint": "quantum computer",
+      "caption": "A wafer of D-Wave quantum processors (file photo)",
+      "credit": "Steve Jurvetson / CC BY 2.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:A_Wafer_of_the_Latest_D-Wave_Quantum_Computers_(39188583425).jpg"
+    },
+    {
+      "id": "cinema-projector",
+      "description": "A cinema auditorium",
+      "imageUrl": "/photos/cinema-projector.webp",
+      "imageHint": "cinema projector",
+      "caption": "A cinema auditorium (file photo)",
+      "credit": "Back ache / CC0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Alhambra_Cinema_Keswick_main_auditorium.jpg"
+    },
+    {
+      "id": "processed-food",
+      "description": "Packaged food on supermarket shelves",
+      "imageUrl": "/photos/processed-food.webp",
+      "imageHint": "processed food",
+      "caption": "Packaged food on supermarket shelves (file photo)",
+      "credit": "Nandaro / CC BY-SA 4.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:20140909-0251_Costa_Mesa_Mitsuwa.JPG"
+    },
+    {
+      "id": "5g-tower",
+      "description": "Cell towers at dusk",
+      "imageUrl": "/photos/5g-tower.webp",
+      "imageHint": "5g tower",
+      "caption": "Cell towers at dusk (file photo)",
+      "credit": "Satyam Shukla 28 / CC0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Cell_towers.jpg"
+    },
+    {
+      "id": "cricket-worldcup",
+      "description": "Cricket balls",
+      "imageUrl": "/photos/cricket-worldcup.webp",
+      "imageHint": "cricket worldcup",
+      "caption": "Cricket balls (file photo)",
+      "credit": "Marie-Lan Nguyen / CC BY 2.5, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:GandM_Purist-Grace_match_cricket_balls.jpg"
+    },
+    {
+      "id": "new-delhi-smog",
+      "description": "Satellite measurement of airborne particles over India, 15 November 2023",
+      "imageUrl": "/photos/new-delhi-smog.webp",
+      "imageHint": "new delhi smog",
+      "caption": "Satellite measurement of airborne particles over India, 15 November 2023",
+      "credit": "NASA / Public domain, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Aerosol_optical_depth_(AOD)_over_India_on_15_November_2023.jpg"
+    },
+    {
+      "id": "government-building",
+      "description": "Government buildings in New Delhi",
+      "imageUrl": "/photos/parliament-debate.webp",
+      "imageHint": "government building",
+      "caption": "Government buildings in New Delhi (file photo)",
+      "credit": "Rahul0n1ine / CC BY-SA 4.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:JanpathDelhi.jpg"
     }
   ]
 }

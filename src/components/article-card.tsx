@@ -1,60 +1,85 @@
-import Image from 'next/image';
 import Link from 'next/link';
 import type { Article } from '@/lib/types';
 import { formatShortDate, getSummaryAndBody } from '@/lib/article';
-import { cn, getImageData } from '@/lib/utils';
+import { cn } from '@/lib/utils';
+import { StoryImage } from './story-image';
 
 type ArticleCardProps = {
   article: Article;
-  /** default: image on top. lead: larger, with summary. text: headline only. opinion: author first. */
-  variant?: 'default' | 'lead' | 'text' | 'opinion';
-  /** Lead only: image beside the text from the md breakpoint up. */
-  horizontal?: boolean;
-  /** Lead only: small thumbnail and no summary on phones, to keep long pages short. */
-  compactOnPhone?: boolean;
+  /**
+   * default: photo on top. text: headline only. opinion: author and serif headline.
+   * lead: photo, headline and summary; a small thumbnail row on phones.
+   * overlay: headline on top of the photo, filling the height it is given.
+   */
+  variant?: 'default' | 'lead' | 'text' | 'opinion' | 'overlay';
+  size?: 'md' | 'lg';
   showCategory?: boolean;
+  className?: string;
 };
 
-function CardImage({ article, sizes, className }: { article: Article; sizes: string; className?: string }) {
-  const { url, hint } = getImageData(article.imageId);
-
-  // The headline next to it is the real link, so this one is skipped by keyboards and screen readers.
-  return (
-    <Link
-      href={`/article/${article.id}`}
-      tabIndex={-1}
-      aria-hidden
-      className={cn('relative block aspect-[3/2] w-full overflow-hidden bg-muted', className)}
-    >
-      <Image src={url} alt="" fill className="object-cover" data-ai-hint={hint} sizes={sizes} />
-    </Link>
-  );
-}
+const zoomClass = 'transition-transform duration-500 ease-out motion-safe:group-hover:scale-105';
 
 export function ArticleCard({
   article,
   variant = 'default',
-  horizontal = false,
-  compactOnPhone = false,
+  size = 'md',
   showCategory = true,
+  className,
 }: ArticleCardProps) {
   const href = `/article/${article.id}`;
+  const headline = (
+    <Link href={href} className="headline-link after:absolute after:inset-0">
+      {article.title}
+    </Link>
+  );
   const date = (
     <time dateTime={article.date} className="text-xs text-muted-foreground">
       {formatShortDate(article.date)}
     </time>
   );
   const category = showCategory && (
-    <p className="mb-1 text-xs font-bold uppercase tracking-wide text-primary">{article.category}</p>
+    <p className="mb-1.5 text-xs font-bold uppercase tracking-wide text-primary">{article.category}</p>
   );
+
+  if (variant === 'overlay') {
+    return (
+      <div className={cn('dark group relative isolate flex items-end overflow-hidden bg-background text-white', className)}>
+        <StoryImage
+          article={article}
+          sizes={size === 'lg' ? '(max-width: 1024px) 100vw, 800px' : '(max-width: 640px) 80vw, 400px'}
+          className={cn('-z-20', zoomClass)}
+        />
+        <span aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-t from-black via-black/55 to-transparent" />
+        <div className={cn('w-full', size === 'lg' ? 'p-5 sm:p-8' : 'p-5')}>
+          {showCategory && (
+            <p className="mb-3 inline-block bg-brand px-2 py-1 text-xs font-bold uppercase tracking-wide">
+              {article.category}
+            </p>
+          )}
+          <h3
+            className={cn(
+              'font-headline font-extrabold leading-[1.08]',
+              size === 'lg' ? 'text-3xl sm:text-4xl xl:text-5xl' : 'text-2xl',
+            )}
+          >
+            {headline}
+          </h3>
+          {size === 'lg' && (
+            <p className="mt-3 line-clamp-2 max-w-prose text-white/85">
+              {getSummaryAndBody(article).summary ?? article.content}
+            </p>
+          )}
+          <p className="mt-3 text-xs text-white/80">{formatShortDate(article.date)}</p>
+        </div>
+      </div>
+    );
+  }
 
   if (variant === 'text') {
     return (
-      <div>
+      <div className={cn('group relative', className)}>
         {category}
-        <h3 className="font-headline text-lg font-semibold leading-snug">
-          <Link href={href} className="hover:underline">{article.title}</Link>
-        </h3>
+        <h3 className="font-headline text-lg font-bold leading-snug">{headline}</h3>
         <p className="mt-1">{date}</p>
       </div>
     );
@@ -62,58 +87,40 @@ export function ArticleCard({
 
   if (variant === 'opinion') {
     return (
-      <div className="border-t border-foreground/30 pt-3">
-        <p className="text-sm font-bold text-primary">{article.author}</p>
-        <h3 className="mt-1 font-headline text-xl font-semibold leading-snug">
-          <Link href={href} className="hover:underline">{article.title}</Link>
-        </h3>
-        <p className="mt-2">{date}</p>
+      <div className={cn('group relative flex h-full flex-col border-t-2 border-primary pt-4', className)}>
+        <h3 className="font-serif text-2xl font-medium italic leading-tight">{headline}</h3>
+        <p className="mt-auto pt-4 text-sm font-bold">{article.author}</p>
+        <p>{date}</p>
       </div>
     );
   }
 
   if (variant === 'lead') {
-    const summary = getSummaryAndBody(article).summary ?? article.content;
     return (
-      <div
-        className={cn(
-          horizontal && 'grid gap-4 md:grid-cols-2 md:gap-6',
-          compactOnPhone && 'max-sm:grid max-sm:grid-cols-[7rem_1fr] max-sm:items-start max-sm:gap-4',
-        )}
-      >
-        <CardImage
-          article={article}
-          sizes={horizontal ? '(max-width: 768px) 100vw, 450px' : '(max-width: 768px) 100vw, 50vw'}
-          className={cn(!horizontal && 'mb-3', compactOnPhone && 'max-sm:mb-0')}
-        />
+      <div className={cn('group relative max-sm:grid max-sm:grid-cols-[7rem_1fr] max-sm:items-start max-sm:gap-4', className)}>
+        <div className="relative aspect-[3/2] overflow-hidden bg-muted sm:mb-4">
+          <StoryImage article={article} sizes="(max-width: 640px) 112px, (max-width: 768px) 100vw, 430px" className={zoomClass} />
+        </div>
         <div>
           {category}
-          <h3 className={cn(
-              'font-headline text-2xl font-bold leading-tight',
-              horizontal && 'md:text-3xl',
-              compactOnPhone && 'max-sm:text-lg max-sm:leading-snug',
-            )}>
-            <Link href={href} className="hover:underline">{article.title}</Link>
-          </h3>
-          <p className={cn('mt-2 line-clamp-3 leading-relaxed text-muted-foreground', compactOnPhone && 'max-sm:hidden')}>
-            {summary}
+          <h3 className="font-headline text-lg font-extrabold leading-tight sm:text-2xl">{headline}</h3>
+          <p className="mt-2 line-clamp-3 font-serif leading-relaxed text-muted-foreground max-sm:hidden">
+            {getSummaryAndBody(article).summary ?? article.content}
           </p>
-          <p className="mt-2 text-xs text-muted-foreground">
-            By {article.author} · {date}
-          </p>
+          <p className="mt-2">{date}</p>
         </div>
       </div>
     );
   }
 
   return (
-    <div>
-      <CardImage article={article} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" className="mb-3" />
+    <div className={cn('group relative', className)}>
+      <div className="relative mb-3 aspect-[3/2] overflow-hidden bg-muted">
+        <StoryImage article={article} sizes="(max-width: 768px) 50vw, 340px" className={zoomClass} />
+      </div>
       {category}
-      <h3 className="font-headline text-lg font-bold leading-snug sm:text-xl sm:leading-tight">
-        <Link href={href} className="hover:underline">{article.title}</Link>
-      </h3>
-      <p className="mt-1">{date}</p>
+      <h3 className="font-headline text-lg font-extrabold leading-tight sm:text-xl">{headline}</h3>
+      <p className="mt-1.5">{date}</p>
     </div>
   );
 }

@@ -10,7 +10,7 @@ export function BreakingBar() {
   if (!story) return null;
 
   return (
-    <div className="bg-primary text-primary-foreground">
+    <div className="bg-brand text-white">
       <div className="container mx-auto flex items-baseline gap-3 px-4 py-2 md:px-6">
         <span className="text-xs font-bold uppercase tracking-wide">Breaking</span>
         <Link href={`/article/${story.id}`} className="font-semibold leading-snug hover:underline">

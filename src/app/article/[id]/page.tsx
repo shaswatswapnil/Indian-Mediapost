@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import Image from 'next/image';
 import Link from 'next/link';
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
@@ -10,7 +9,9 @@ import { siteName } from '@/lib/site';
 import { getImageData } from '@/lib/utils';
 import { Separator } from '@/components/ui/separator';
 import { ArticleCard } from '@/components/article-card';
+import { ListenButton } from '@/components/listen-button';
 import { ShareButtons } from '@/components/share-buttons';
+import { StoryImage } from '@/components/story-image';
 
 type ArticlePageProps = { params: Promise<{ id: string }> };
 
@@ -20,7 +21,8 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
   if (!article) return { title: 'Story not found' };
 
   const description = getSummaryAndBody(article).summary ?? article.content;
-  const image = getImageData(article.imageId).url;
+  const image = getImageData(article.imageId)?.url;
+  const images = image ? [image] : undefined;
 
   return {
     title: article.title,
@@ -33,9 +35,9 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
       publishedTime: article.date,
       authors: [article.author],
       section: article.category,
-      images: [image],
+      images,
     },
-    twitter: { card: 'summary_large_image', title: article.title, description, images: [image] },
+    twitter: { card: 'summary_large_image', title: article.title, description, images },
   };
 }
 
@@ -47,7 +49,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
     notFound();
   }
 
-  const { url: imageUrl, hint: imageHint } = getImageData(article.imageId);
+  const image = getImageData(article.imageId);
   const { summary, body } = getSummaryAndBody(article);
   const categoryHref = `/category/${article.category.toLowerCase()}`;
   const relatedArticles = articles.filter(a => a.category === article.category && a.id !== article.id).slice(0, 3);
@@ -55,8 +57,9 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
   return (
     <div className="flex min-h-screen flex-col">
       <Header />
-      <main className="container mx-auto flex-1 bg-white px-4 py-8 md:px-6 shadow-sm">
-        <div className="mx-auto max-w-3xl">
+      <div aria-hidden className="reading-progress fixed inset-x-0 top-0 z-50 h-1 bg-brand" />
+      <main className="container mx-auto flex-1 px-4 py-8 md:px-6 md:py-12">
+        <div className="mx-auto max-w-4xl">
           <article>
             <Link
               href={categoryHref}
@@ -64,10 +67,10 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
             >
               {article.category}
             </Link>
-            <h1 className="mt-4 font-headline text-4xl font-bold md:text-5xl lg:text-6xl">{article.title}</h1>
-            {summary && <p className="mt-4 text-xl leading-relaxed text-foreground/80">{summary}</p>}
+            <h1 className="mt-4 font-headline text-4xl font-black leading-[1.02] md:text-6xl lg:text-7xl">{article.title}</h1>
+            {summary && <p className="mt-5 font-serif text-xl leading-relaxed text-muted-foreground md:text-2xl">{summary}</p>}
 
-            <div className="mt-6 flex flex-col gap-4 border-y border-border py-4 sm:flex-row sm:items-center sm:justify-between">
+            <div className="mt-6 flex flex-col gap-4 border-y border-border py-4 lg:flex-row lg:items-center lg:justify-between">
               <div>
                 <p className="font-semibold">By {article.author}</p>
                 <p className="text-sm text-muted-foreground">
@@ -84,28 +87,28 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
                   {getReadingMinutes(article.content)} min read
                 </p>
               </div>
-              <ShareButtons title={article.title} />
+              <div className="flex flex-wrap items-center gap-2">
+                <ListenButton text={`${article.title}. ${article.content}`} />
+                <ShareButtons title={article.title} />
+              </div>
             </div>
 
-            <figure className="my-8">
-              <div className="relative h-56 w-full sm:h-[24rem] md:h-[28rem]">
-                <Image
-                  src={imageUrl}
-                  alt={article.imageCaption ?? ''}
-                  fill
-                  className="object-cover"
-                  data-ai-hint={imageHint}
-                  priority
-                  sizes="(max-width: 768px) 100vw, 768px"
-                />
-              </div>
-              <figcaption className="mt-2 text-sm text-muted-foreground">
-                {article.imageCaption ?? 'Representational image'}
-                {article.imageCredit && ` | Photo: ${article.imageCredit}`}
-              </figcaption>
-            </figure>
+            {image && (
+              <figure className="my-8">
+                <div className="relative aspect-[3/2] w-full overflow-hidden bg-muted">
+                  <StoryImage article={article} priority sizes="(max-width: 896px) 100vw, 896px" />
+                </div>
+                <figcaption className="mt-2 text-sm text-muted-foreground">
+                  {article.imageCaption ?? image.caption ?? 'Representational image'}
+                  {' | Photo: '}
+                  <a href={image.creditUrl} target="_blank" rel="noopener noreferrer" className="underline hover:text-foreground">
+                    {image.credit}
+                  </a>
+                </figcaption>
+              </figure>
+            )}
 
-            <div className="prose prose-lg max-w-[42.5rem] text-foreground md:prose-xl">
+            <div className="prose prose-lg mx-auto mt-8 max-w-[40rem] font-serif text-foreground md:prose-xl">
               {body.split('\n').map((paragraph, index) => (
                 <p key={index} className="mb-6">{paragraph}</p>
               ))}
@@ -115,8 +118,8 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
           <Separator className="my-12" />
 
           <aside>
-            <h2 className="font-headline text-2xl font-bold border-b-4 border-black pb-2 mb-6">
-              <Link href={categoryHref} className="hover:underline">
+            <h2 className="mb-6 border-b-2 border-foreground pb-3 font-headline text-3xl font-black">
+              <Link href={categoryHref} className="hover:text-primary">
                 More in {article.category}
               </Link>
             </h2>

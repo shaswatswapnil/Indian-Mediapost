@@ -20,8 +20,8 @@ function getCategoryName(slug: string): string {
     return slug.charAt(0).toUpperCase() + slug.slice(1);
 }
 
-export default function CategoryPage({ params }: { params: { categoryName: string } }) {
-    const categorySlug = params.categoryName.toLowerCase();
+export default async function CategoryPage({ params }: { params: Promise<{ categoryName: string }> }) {
+    const categorySlug = (await params).categoryName.toLowerCase();
     
     const categoryArticles = articles.filter(
         (article) => article.category.toLowerCase() === categorySlug
@@ -36,14 +36,26 @@ export default function CategoryPage({ params }: { params: { categoryName: strin
     return (
         <div className="flex min-h-screen flex-col">
             <Header />
-            <main className="container mx-auto flex-1 bg-white px-4 py-8 md:px-6 shadow-sm">
-                <h1 className="font-headline text-4xl font-bold border-b-4 border-black pb-2 mb-8">
+            <main className="container mx-auto flex-1 px-4 py-8 md:px-6 md:py-12">
+                <h1 className="mb-8 border-b-2 border-foreground pb-4 font-headline text-5xl font-black leading-none md:text-7xl">
                     {categoryDisplayName}
+                    <span aria-hidden className="text-primary">.</span>
                 </h1>
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                    {categoryArticles.map((article) => (
-                        <ArticleCard key={article.id} article={article} showCategory={false} />
-                    ))}
+                    {categoryArticles.map((article, index) =>
+                        index === 0 ? (
+                            <ArticleCard
+                                key={article.id}
+                                article={article}
+                                variant="overlay"
+                                size="lg"
+                                showCategory={false}
+                                className="min-h-[26rem] md:col-span-2 lg:row-span-2"
+                            />
+                        ) : (
+                            <ArticleCard key={article.id} article={article} showCategory={false} />
+                        ),
+                    )}
                 </div>
             </main>
             <Footer />

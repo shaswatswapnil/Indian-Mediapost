@@ -5,6 +5,9 @@ export type ImagePlaceholder = {
   description: string;
   imageUrl: string;
   imageHint: string;
+  caption?: string;
+  credit: string;
+  creditUrl: string;
 };
 
 export const PlaceHolderImages: ImagePlaceholder[] = data.placeholderImages;

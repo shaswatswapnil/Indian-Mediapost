@@ -14,50 +14,45 @@ import { mainCategories, moreCategories } from '@/lib/categories';
 import { cn } from '@/lib/utils';
 import { BreakingBar } from './breaking-bar';
 import { CategoryMenu } from './category-menu';
+import { LiveClock } from './live-clock';
 import { SearchDialog } from './search-dialog';
+import { ThemeToggle } from './theme-toggle';
 
-const navItemClass = 'flex h-11 items-center border-b-[3px] border-transparent pt-[3px] hover:border-foreground';
+const navItemClass = 'flex h-11 items-center border-b-[3px] border-transparent pt-[3px] hover:border-foreground transition-colors';
 
 export function Header() {
   const pathname = usePathname();
-  const date = new Date().toLocaleDateString('en-US', {
-    weekday: 'long',
-    year: 'numeric',
-    month: 'long',
-    day: 'numeric',
-  });
 
   return (
     <>
-      <header className="bg-white">
-        <div className="container mx-auto grid grid-cols-[1fr_auto_1fr] items-center px-4 py-2 md:px-6 md:py-3">
+      <header className="dark bg-background text-foreground">
+        <div className="container mx-auto grid grid-cols-[1fr_auto_1fr] items-center gap-2 px-4 py-3 md:px-6 md:py-5">
           <div className="-ml-3 flex items-center">
             <CategoryMenu pathname={pathname} />
             <SearchDialog />
           </div>
           <Link href="/">
             <Image
-              src="/branding/logo1.jpeg"
+              src="/branding/logo-dark.png"
               alt="The Indian Mediapost"
-              width={895}
-              height={248}
+              width={792}
+              height={242}
               priority
-              sizes="(max-width: 768px) 160px, 250px"
-              className="h-auto w-[160px] md:w-[250px]"
+              sizes="(max-width: 768px) 150px, 270px"
+              className="h-auto w-[150px] md:w-[270px]"
             />
           </Link>
-          <p className="hidden text-right text-sm leading-snug text-muted-foreground md:block">
-            {date}
-            <br />
-            New Delhi, India
-          </p>
+          <div className="-mr-3 flex items-center justify-end gap-3">
+            <LiveClock className="hidden text-right md:block" />
+            <ThemeToggle />
+          </div>
         </div>
       </header>
 
       {/* Outside <header> so it can stay visible for the whole page, not just the masthead. */}
-      <nav aria-label="Main sections" className="sticky top-0 z-40 border-y border-foreground bg-white">
+      <nav aria-label="Main sections" className="dark sticky top-0 z-40 border-y border-border bg-background text-foreground">
         <div className="container mx-auto flex justify-center px-4 md:px-6">
-          <ul className="flex items-center gap-x-6 overflow-x-auto text-sm font-semibold">
+          <ul className="flex items-center gap-x-6 overflow-x-auto text-sm font-bold">
             {mainCategories.map(item => {
               const isCurrent = pathname === item.href;
               return (

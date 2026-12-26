@@ -17,8 +17,9 @@ export default {
     },
     extend: {
       fontFamily: {
-        body: ['"Libre Franklin"', 'sans-serif'],
-        headline: ['"Source Serif 4"', 'serif'],
+        body: ['var(--font-archivo)', 'sans-serif'],
+        headline: ['var(--font-archivo)', 'sans-serif'],
+        serif: ['var(--font-source-serif)', 'serif'],
         code: ['monospace'],
       },
       colors: {
@@ -52,7 +53,7 @@ export default {
           DEFAULT: 'hsl(var(--destructive))',
           foreground: 'hsl(var(--destructive-foreground))',
         },
-        highlight: 'hsl(var(--highlight))',
+        brand: 'hsl(var(--brand))',
         border: 'hsl(var(--border))',
         input: 'hsl(var(--input))',
         ring: 'hsl(var(--ring))',

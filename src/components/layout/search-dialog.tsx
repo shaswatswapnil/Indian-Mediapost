@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, type FormEvent } from 'react';
+import { useEffect, useState, type FormEvent } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { Search } from 'lucide-react';
@@ -32,6 +32,17 @@ export function SearchDialog() {
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState('');
 
+  useEffect(() => {
+    const openOnShortcut = (event: KeyboardEvent) => {
+      if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
+        event.preventDefault();
+        setOpen(true);
+      }
+    };
+    window.addEventListener('keydown', openOnShortcut);
+    return () => window.removeEventListener('keydown', openOnShortcut);
+  }, []);
+
   const matches = searchArticles(query);
   const results = matches.slice(0, MAX_RESULTS);
 
@@ -58,9 +69,13 @@ export function SearchDialog() {
     <Dialog open={open} onOpenChange={handleOpenChange}>
       <DialogTrigger
         aria-label="Search stories"
-        className="flex h-11 w-11 items-center justify-center hover:text-foreground"
+        aria-keyshortcuts="Meta+K Control+K"
+        className="flex h-11 min-w-11 items-center justify-center gap-2 hover:text-primary"
       >
-        <Search className="h-5 w-5" />
+        <Search className="h-5 w-5" aria-hidden />
+        <span aria-hidden className="hidden text-sm font-bold lg:inline">
+          Search <kbd className="ml-1 border border-border px-1.5 py-0.5 font-body text-xs text-muted-foreground">Ctrl K</kbd>
+        </span>
       </DialogTrigger>
       <DialogContent className="max-h-[85vh] overflow-y-auto">
         <DialogHeader className="text-left">

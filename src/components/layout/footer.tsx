@@ -49,17 +49,17 @@ export function Footer() {
   ];
 
   return (
-    <footer className="mt-14 border-t-4 border-foreground bg-white">
+    <footer className="dark mt-16 border-t-4 border-brand bg-background text-foreground">
       <div className="container mx-auto px-4 py-8 md:px-6">
         <div className="text-center mb-6 border-b pb-6">
           <Link href="/" className="inline-flex items-center justify-center">
             <Image
-              src="/branding/logo1.jpeg"
+              src="/branding/logo-dark.png"
               alt="The Indian Mediapost"
-              width={420}
-              height={110}
+              width={792}
+              height={242}
               sizes="(max-width: 768px) 220px, 320px"
-              className="h-auto w-[220px] md:w-[320px] mix-blend-multiply"
+              className="h-auto w-[220px] md:w-[320px]"
             />
           </Link>
           <SocialLinks className="mt-4 flex-wrap justify-center" />
@@ -67,7 +67,7 @@ export function Footer() {
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 text-sm mb-8">
             {sections.map(section => (
                 <div key={section.name}>
-                    <h3 className="font-bold mb-2 uppercase">{section.name}</h3>
+                    <h3 className="mb-3 font-headline text-base font-extrabold">{section.name}</h3>
                     <ul className="space-y-2 text-muted-foreground">
                         {section.items.map(item => (
                             <li key={item.name}><Link href={item.href} className="hover:underline">{item.name}</Link></li>
