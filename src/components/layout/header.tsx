@@ -1,7 +1,6 @@
 'use client';
 
 import { ChevronDown } from 'lucide-react';
-import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import {
@@ -15,6 +14,7 @@ import { cn } from '@/lib/utils';
 import { BreakingBar } from './breaking-bar';
 import { CategoryMenu } from './category-menu';
 import { LiveClock } from './live-clock';
+import { MastheadLogo } from './masthead-logo';
 import { SearchDialog } from './search-dialog';
 import { ThemeToggle } from './theme-toggle';
 
@@ -25,30 +25,14 @@ export function Header() {
 
   return (
     <>
-      <header className="bg-background">
+      <header className="overflow-hidden bg-background">
         <div className="container mx-auto grid grid-cols-[1fr_auto_1fr] items-center gap-2 px-4 py-3 md:px-6 md:py-5">
           <div className="-ml-3 flex items-center">
             <CategoryMenu pathname={pathname} />
             <SearchDialog />
           </div>
           <Link href="/">
-            <Image
-              src="/branding/logo-light.png"
-              alt="The Indian Mediapost"
-              width={792}
-              height={242}
-              priority
-              sizes="(max-width: 768px) 150px, 270px"
-              className="h-auto w-[150px] md:w-[270px] dark:hidden"
-            />
-            <Image
-              src="/branding/logo-dark.png"
-              alt="The Indian Mediapost"
-              width={792}
-              height={242}
-              sizes="(max-width: 768px) 150px, 270px"
-              className="hidden h-auto w-[150px] md:w-[270px] dark:block"
-            />
+            <MastheadLogo />
           </Link>
           <div className="-mr-3 flex items-center justify-end gap-3">
             <LiveClock className="hidden text-right md:block" />
