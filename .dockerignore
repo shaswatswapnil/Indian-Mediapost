@@ -1,0 +1,18 @@
+.git
+.gitignore
+.next
+.genkit
+.idx
+.vscode
+node_modules
+out
+docs
+Dockerfile
+compose.yaml
+README.md
+.env*
+*.log
+*.tsbuildinfo
+.DS_Store
+# Loose videos in the project root; the site uses the ones in public/video
+/*.mp4

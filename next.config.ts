@@ -1,7 +1,8 @@
 import type {NextConfig} from 'next';
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // The Docker build needs a self-contained server; `npm start` and other hosts do not.
+  output: process.env.BUILD_STANDALONE === 'true' ? 'standalone' : undefined,
   typescript: {
     ignoreBuildErrors: true,
   },
