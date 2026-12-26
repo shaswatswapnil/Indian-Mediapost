@@ -1,6 +1,6 @@
 'use client';
 
-import { Search, Menu, ChevronDown } from 'lucide-react';
+import { ChevronDown } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
@@ -12,6 +12,10 @@ import {
 } from '@/components/ui/dropdown-menu';
 import { mainCategories, moreCategories } from '@/lib/categories';
 import { articles } from '@/lib/data';
+import { SocialLinks } from '@/components/social-links';
+import { CategoryMenu } from './category-menu';
+import { NewsTicker } from './news-ticker';
+import { SearchDialog } from './search-dialog';
 
 export function Header() {
   const pathname = usePathname();
@@ -29,52 +33,12 @@ export function Header() {
   return (
     <header className="border-b">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="flex items-center justify-between py-2 text-xs text-muted-foreground">
-          <div className="flex items-center gap-4">
-            <button><Menu className="h-5 w-5" /></button>
-            <button><Search className="h-5 w-5" /></button>
+        <div className="flex items-center justify-between text-xs text-muted-foreground">
+          <div className="-ml-3 flex items-center">
+            <CategoryMenu pathname={pathname} />
+            <SearchDialog />
           </div>
-          <div className="hidden md:flex items-center gap-4">
-            <DropdownMenu>
-              <DropdownMenuTrigger className="flex items-center gap-1 hover:underline focus:outline-none">
-                Language <ChevronDown className="h-4 w-4" />
-              </DropdownMenuTrigger>
-              <DropdownMenuContent>
-                <DropdownMenuItem asChild>
-                  <Link href="/">English</Link>
-                </DropdownMenuItem>
-                <DropdownMenuItem asChild>
-                  <Link href="/">Hindi</Link>
-                </DropdownMenuItem>
-                <DropdownMenuItem asChild>
-                  <Link href="/">International</Link>
-                </DropdownMenuItem>
-              </DropdownMenuContent>
-            </DropdownMenu>
-            <div className="flex items-center gap-3 text-muted-foreground">
-              <a href="tel:+911112223333" aria-label="Call">
-                <Image src="/branding/telephone.png" alt="Phone" width={20} height={20} className="h-5 w-5" />
-              </a>
-              <a href="mailto:info@indianmediapost.com" aria-label="Email">
-                <Image src="/branding/email.png" alt="Email" width={20} height={20} className="h-5 w-5" />
-              </a>
-              <a href="#" aria-label="Facebook">
-                <Image src="/branding/facebook.png" alt="Facebook" width={20} height={20} className="h-5 w-5" />
-              </a>
-              <a href="#" aria-label="Instagram">
-                <Image src="/branding/instagram.png" alt="Instagram" width={20} height={20} className="h-5 w-5" />
-              </a>
-              <a href="#" aria-label="X (Twitter)">
-                <Image src="/branding/twitter.png" alt="X (Twitter)" width={20} height={20} className="h-5 w-5" />
-              </a>
-              <a href="#" aria-label="YouTube">
-                <Image src="/branding/youtube.png" alt="YouTube" width={20} height={20} className="h-5 w-5" />
-              </a>
-              <a href="#" aria-label="LinkedIn">
-                <Image src="/branding/linkedin.png" alt="LinkedIn" width={20} height={20} className="h-5 w-5" />
-              </a>
-            </div>
-          </div>
+          <SocialLinks className="hidden md:flex" />
         </div>
         <div className="flex flex-col md:flex-row items-center justify-between py-4">
             <div className="hidden md:block text-sm font-semibold text-foreground">
@@ -94,13 +58,13 @@ export function Header() {
               </Link>
             </div>
             <div className="hidden md:block text-right text-sm font-semibold text-foreground">
-                <span>32°C</span><br/><span>New Delhi, India</span>
+                New Delhi, India
             </div>
         </div>
       </div>
       <div className="border-t border-b-2 border-border" style={{ backgroundColor: '#F2A12B' }}>
         <div className="container mx-auto px-4 md:px-6">
-            <nav className="flex justify-center items-center h-12 text-white">
+            <nav className="flex justify-center items-center h-12 text-foreground">
               <ul className="flex items-center gap-x-6 text-sm font-semibold overflow-x-auto">
                 {mainCategories.map(item => (
                   <li key={item.name} className="flex-shrink-0">
@@ -108,8 +72,8 @@ export function Header() {
                       href={item.href}
                       className={
                         pathname === item.href
-                          ? 'text-white font-bold underline underline-offset-4'
-                          : 'text-white/90 hover:text-white hover:underline'
+                          ? 'font-bold underline underline-offset-4'
+                          : 'hover:underline'
                       }
                       aria-current={pathname === item.href ? 'page' : undefined}
                     >
@@ -119,7 +83,7 @@ export function Header() {
                 ))}
                 <li className="flex-shrink-0">
                   <DropdownMenu>
-                    <DropdownMenuTrigger className="flex items-center gap-1 font-semibold text-sm hover:underline focus:outline-none">
+                    <DropdownMenuTrigger className="flex items-center gap-1 font-semibold text-sm hover:underline">
                       MORE <ChevronDown className="h-4 w-4" />
                     </DropdownMenuTrigger>
                     <DropdownMenuContent>
@@ -137,23 +101,7 @@ export function Header() {
             </nav>
         </div>
       </div>
-      <div className="border-b bg-white ticker">
-        <div className="container mx-auto px-4 md:px-6">
-          <div className="relative overflow-hidden py-2">
-            <div className="ticker-track flex items-center gap-6 pr-6">
-              {[...marqueeItems, ...marqueeItems].map((item, index) => (
-                <Link
-                  key={`${item.id}-${index}`}
-                  href={`/article/${item.id}`}
-                  className="rounded-full border border-border/60 bg-secondary/70 px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-foreground hover:bg-accent"
-                >
-                  <span className="normal-case font-semibold line-clamp-1">{item.title}</span>
-                </Link>
-              ))}
-            </div>
-          </div>
-        </div>
-      </div>
+      <NewsTicker items={marqueeItems} />
     </header>
   );
 }

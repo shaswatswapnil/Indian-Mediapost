@@ -9,6 +9,7 @@ type ArticleCardProps = {
   variant?: 'default' | 'horizontal' | 'small' | 'minimal' | 'compact';
   showImage?: boolean;
   imageFirst?: boolean;
+  imageClassName?: string;
 };
 
 export function ArticleCard({
@@ -16,6 +17,7 @@ export function ArticleCard({
   variant = 'default',
   showImage = true,
   imageFirst = false,
+  imageClassName = 'h-48',
 }: ArticleCardProps) {
   const { url, hint } = getImageData(article.imageId);
   const metaLabelClass =
@@ -23,17 +25,17 @@ export function ArticleCard({
 
   if (variant === 'horizontal') {
     return (
-      <div className="flex flex-col gap-4 font-bold sm:flex-row">
+      <div className="flex gap-4 font-bold">
         {showImage && (
           <div className={imageFirst ? 'order-1' : 'order-2'}>
-            <div className="relative h-36 w-full flex-shrink-0 sm:h-24 sm:w-24 md:w-32">
+            <div className="relative h-24 w-24 flex-shrink-0 md:w-32">
               <Image
                 src={url}
                 alt={article.title}
                 fill
                 className="object-cover"
                 data-ai-hint={hint}
-                sizes="(max-width: 640px) 100vw, 128px"
+                sizes="128px"
               />
             </div>
           </div>
@@ -43,7 +45,7 @@ export function ArticleCard({
           <h3 className="font-headline text-lg font-bold leading-snug hover:underline">
             <Link href={`/article/${article.id}`}>{article.title}</Link>
           </h3>
-          <p className="text-sm text-muted-foreground line-clamp-2">{article.content}</p>
+          <p className="text-sm text-muted-foreground line-clamp-2 max-sm:hidden">{article.content}</p>
           <p className="text-xs text-muted-foreground">By {article.author}</p>
         </div>
       </div>
@@ -103,7 +105,7 @@ export function ArticleCard({
   return (
     <div className="font-bold">
       {showImage && (
-        <div className="relative mb-2 h-48 w-full">
+        <div className={`relative mb-2 w-full ${imageClassName}`}>
           <Link href={`/article/${article.id}`}>
             <Image
               src={url}

@@ -1,8 +1,9 @@
 import type { Metadata } from 'next';
 import './globals.css';
+import { siteName } from '@/lib/site';
 
 export const metadata: Metadata = {
-  title: 'The Indian Mediapost',
+  title: { default: siteName, template: `%s | ${siteName}` },
   description: 'Your daily dose of news.',
 };
 

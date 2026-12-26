@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Separator } from "../ui/separator";
+import { SocialLinks } from "../social-links";
 
 export function Footer() {
   const sections = [
@@ -41,8 +42,8 @@ export function Footer() {
       items: [
         { name: 'Bureaucracy', href: '/category/bureaucracy' },
         { name: 'IMP Original', href: '/category/original' },
-        { name: 'Original Videos', href: '/' },
-        { name: 'Viral Videos', href: '/' },
+        { name: 'Original Videos', href: '/#videos' },
+        { name: 'Viral Videos', href: '/#videos' },
       ] 
     },
   ];
@@ -61,29 +62,7 @@ export function Footer() {
               className="h-auto w-[220px] md:w-[320px] mix-blend-multiply"
             />
           </Link>
-          <div className="mt-4 flex flex-wrap items-center justify-center gap-4 text-muted-foreground">
-            <a href="tel:+911112223333" aria-label="Call">
-              <Image src="/branding/telephone.png" alt="Phone" width={20} height={20} className="h-5 w-5" />
-            </a>
-            <a href="mailto:info@indianmediapost.com" aria-label="Email">
-              <Image src="/branding/email.png" alt="Email" width={20} height={20} className="h-5 w-5" />
-            </a>
-            <a href="#" aria-label="Facebook">
-              <Image src="/branding/facebook.png" alt="Facebook" width={20} height={20} className="h-5 w-5" />
-            </a>
-            <a href="#" aria-label="Instagram">
-              <Image src="/branding/instagram.png" alt="Instagram" width={20} height={20} className="h-5 w-5" />
-            </a>
-            <a href="#" aria-label="X (Twitter)">
-              <Image src="/branding/twitter.png" alt="X (Twitter)" width={20} height={20} className="h-5 w-5" />
-            </a>
-            <a href="#" aria-label="YouTube">
-              <Image src="/branding/youtube.png" alt="YouTube" width={20} height={20} className="h-5 w-5" />
-            </a>
-            <a href="#" aria-label="LinkedIn">
-              <Image src="/branding/linkedin.png" alt="LinkedIn" width={20} height={20} className="h-5 w-5" />
-            </a>
-          </div>
+          <SocialLinks className="mt-4 flex-wrap justify-center" />
         </div>
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 text-sm mb-8">
             {sections.map(section => (

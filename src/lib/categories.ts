@@ -15,8 +15,8 @@ export const moreCategories = [
   { name: 'HEALTH', href: '/category/health' },
   { name: 'BUREAUCRACY', href: '/category/bureaucracy' },
   { name: 'IMP ORIGINAL', href: '/category/original' },
-  { name: 'ORIGINAL VIDEOS', href: '/' },
-  { name: 'VIRAL VIDEOS', href: '/' },
+  { name: 'ORIGINAL VIDEOS', href: '/#videos' },
+  { name: 'VIRAL VIDEOS', href: '/#videos' },
 ];
 
 export const allCategories = [

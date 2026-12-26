@@ -50,15 +50,17 @@
   animation: ticker-marquee 28s linear infinite;
 }
 
-.ticker-track:hover {
-  animation-play-state: paused;
-}
-
-.ticker:hover .ticker-track {
+.ticker-track[data-paused='true'],
+.ticker:hover .ticker-track,
+.ticker:focus-within .ticker-track {
   animation-play-state: paused;
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .ticker {
+    overflow-x: auto;
+  }
+
   .ticker-track {
     animation: none;
   }

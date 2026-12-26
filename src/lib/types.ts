@@ -6,4 +6,7 @@ export type Article = {
   imageId: string;
   author: string;
   date: string;
+  summary?: string;
+  imageCaption?: string;
+  imageCredit?: string;
 };
