@@ -1,4 +1,3 @@
-import Image from 'next/image';
 import Link from 'next/link';
 import { ArticleCard } from '@/components/article-card';
 import { Footer } from '@/components/layout/footer';
@@ -8,15 +7,29 @@ import { SectionHeading } from '@/components/section-heading';
 import { formatShortDate, getSummaryAndBody } from '@/lib/article';
 import { articles } from '@/lib/data';
 import type { Article } from '@/lib/types';
-import { cn, getImageData } from '@/lib/utils';
+import { cn } from '@/lib/utils';
 
 const LEAD_ID = '5';
 const EDITORS_PICK_IDS = ['2', '3', '4', '8'];
 
-const videos = [
-  { src: '/video/interview.mp4', title: 'The Interview' },
-  { src: '/video/video1.mp4', title: 'Earth at Night' },
-];
+type Video = { src: string; title: string };
+
+const mainVideo: Video = { src: '/video/interview.mp4', title: 'The Interview' };
+const moreVideos: Video[] = [{ src: '/video/video1.mp4', title: 'Earth at Night' }];
+
+function VideoPlayer({ video }: { video: Video }) {
+  return (
+    <video
+      className="aspect-video w-full bg-black object-contain"
+      aria-label={video.title}
+      controls
+      preload="metadata"
+      playsInline
+    >
+      <source src={video.src} type="video/mp4" />
+    </video>
+  );
+}
 
 export default function Home() {
   const leadStory = articles.find(a => a.id === LEAD_ID) || articles[0];
@@ -40,7 +53,6 @@ export default function Home() {
   const opinion = pick(articles, 4, 'Opinion');
   const originals = pick(articles, 2, 'Original');
 
-  const leadImage = getImageData(leadStory.imageId);
   const leadSummary = getSummaryAndBody(leadStory).summary;
 
   return (
@@ -48,43 +60,53 @@ export default function Home() {
       <Header />
       <main className="flex-1 space-y-10 pt-6 sm:space-y-14">
         <div className="container mx-auto grid gap-8 px-4 md:grid-cols-2 md:px-6 lg:grid-cols-12 lg:gap-0">
-          <article className="md:col-span-2 lg:col-span-6 lg:pr-8">
-            <Link
-              href={`/article/${leadStory.id}`}
-              tabIndex={-1}
-              aria-hidden
-              className="relative block aspect-[3/2] w-full overflow-hidden bg-muted"
-            >
-              <Image
-                src={leadImage.url}
-                alt=""
-                fill
-                priority
-                className="object-cover"
-                data-ai-hint={leadImage.hint}
-                sizes="(max-width: 1024px) 100vw, 680px"
-              />
-            </Link>
-            <p className="mt-4 text-sm font-bold uppercase tracking-wide text-primary">{leadStory.category}</p>
-            <h1 className="mt-1 font-headline text-3xl font-bold leading-[1.1] tracking-tight sm:text-4xl xl:text-5xl">
-              <Link href={`/article/${leadStory.id}`} className="hover:underline">
-                {leadStory.title}
-              </Link>
-            </h1>
-            {leadSummary && <p className="mt-3 text-lg leading-relaxed text-muted-foreground">{leadSummary}</p>}
-            <p className="mt-3 text-sm text-muted-foreground">
-              By {leadStory.author} · <time dateTime={leadStory.date}>{formatShortDate(leadStory.date)}</time>
-            </p>
+          <article
+            id="videos"
+            className="scroll-mt-16 md:col-span-2 lg:order-2 lg:col-span-6 lg:border-x lg:px-6"
+          >
+            <figure>
+              <VideoPlayer video={mainVideo} />
+              <figcaption className="mt-2 text-sm text-muted-foreground">
+                <span className="font-bold uppercase tracking-wide text-primary">Video</span> {mainVideo.title}
+              </figcaption>
+            </figure>
+
+            <div className="mt-4 border-t border-border pt-4">
+              <p className="text-sm font-bold uppercase tracking-wide text-primary">{leadStory.category}</p>
+              <h1 className="mt-1 font-headline text-3xl font-bold leading-[1.1] tracking-tight sm:text-4xl">
+                <Link href={`/article/${leadStory.id}`} className="hover:underline">
+                  {leadStory.title}
+                </Link>
+              </h1>
+              {leadSummary && <p className="mt-3 text-lg leading-relaxed text-muted-foreground">{leadSummary}</p>}
+              <p className="mt-3 text-sm text-muted-foreground">
+                By {leadStory.author} · <time dateTime={leadStory.date}>{formatShortDate(leadStory.date)}</time>
+              </p>
+            </div>
+
+            <div className="mt-4 space-y-4 border-t border-border pt-4">
+              {moreVideos.map(video => (
+                <figure key={video.src} className="grid grid-cols-2 items-center gap-4">
+                  <VideoPlayer video={video} />
+                  <figcaption>
+                    <p className="text-xs font-bold uppercase tracking-wide text-primary">Video</p>
+                    <p className="mt-1 font-headline text-xl font-semibold leading-snug">{video.title}</p>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
           </article>
 
-          <section className="grid content-start gap-6 max-sm:grid-cols-2 max-sm:gap-4 lg:col-span-3 lg:border-l lg:px-6">
-            <h2 className="sr-only">Top stories</h2>
+          <section className="grid content-start gap-6 max-sm:grid-cols-2 max-sm:gap-4 lg:order-1 lg:col-span-3 lg:pr-6">
+            <div className="-mb-5 max-sm:col-span-2 max-sm:-mb-4">
+              <SectionHeading title="Top News" />
+            </div>
             {topStories.map(article => (
               <ArticleCard key={article.id} article={article} />
             ))}
           </section>
 
-          <section className="lg:col-span-3 lg:border-l lg:pl-6">
+          <section className="lg:order-3 lg:col-span-3 lg:pl-6">
             <SectionHeading title="Latest" />
             <ul className="-mt-3 divide-y divide-border">
               {latest.map((article, index) => (
@@ -140,28 +162,6 @@ export default function Home() {
         <div className="container mx-auto px-4 md:px-6">
           <NewsSection title="Sports" href="/category/sports" articles={pick(articles, 5, 'Sports')} layout="wide" />
         </div>
-
-        <section id="videos" className="scroll-mt-11 bg-foreground py-8 text-background sm:py-10">
-          <div className="container mx-auto px-4 md:px-6">
-            <SectionHeading title="Videos" />
-            <div className="grid gap-6 md:grid-cols-2">
-              {videos.map(video => (
-                <figure key={video.src}>
-                  <video
-                    className="aspect-video w-full bg-black object-contain"
-                    aria-label={video.title}
-                    controls
-                    preload="metadata"
-                    playsInline
-                  >
-                    <source src={video.src} type="video/mp4" />
-                  </video>
-                  <figcaption className="mt-2 font-headline text-xl font-semibold">{video.title}</figcaption>
-                </figure>
-              ))}
-            </div>
-          </div>
-        </section>
 
         <div className="container mx-auto grid gap-10 px-4 md:grid-cols-3 md:gap-8 md:px-6">
           <NewsSection title="State" href="/category/state" articles={pick(articles, 4, 'State')} />
