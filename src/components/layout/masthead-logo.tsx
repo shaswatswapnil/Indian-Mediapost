@@ -44,7 +44,7 @@ export function MastheadLogo() {
     <span className="relative block">
       <Image
         src="/branding/logo-light.png"
-        alt="The Indian Mediapost"
+        alt="Mediapost"
         width={792}
         height={242}
         priority
@@ -56,7 +56,7 @@ export function MastheadLogo() {
       />
       <Image
         src="/branding/logo-dark.png"
-        alt="The Indian Mediapost"
+        alt="Mediapost"
         width={792}
         height={242}
         sizes="(max-width: 768px) 150px, 270px"

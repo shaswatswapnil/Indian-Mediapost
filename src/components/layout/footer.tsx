@@ -55,7 +55,7 @@ export function Footer() {
           <Link href="/" className="inline-flex items-center justify-center">
             <Image
               src="/branding/logo-dark.png"
-              alt="The Indian Mediapost"
+              alt="Mediapost"
               width={792}
               height={242}
               sizes="(max-width: 768px) 220px, 320px"
@@ -79,7 +79,7 @@ export function Footer() {
         <Separator />
         <div className="pt-4 text-xs text-muted-foreground">
           <div className="flex justify-end">
-            <span>&copy; {new Date().getFullYear()} The Indian Mediapost Company</span>
+            <span>&copy; {new Date().getFullYear()} Mediapost</span>
           </div>
         </div>
       </div>

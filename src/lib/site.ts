@@ -1,4 +1,4 @@
-export const siteName = 'The Indian Mediapost';
+export const siteName = 'Mediapost';
 
 type SocialLink = { name: string; icon: string; href: string };
 
